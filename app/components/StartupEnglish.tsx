@@ -90,6 +90,18 @@ export default function StartupEnglish() {
         </div>
       </nav>
 
+      <section aria-label="Interactive product demonstration" style={{background:"#103c36",color:"#ffffff",padding:"clamp(24px, 4vw, 48px) 0",borderBottom:"4px solid #50cbb0"}}>
+        <div className="wrap" style={{display:"flex",alignItems:"center",justifyContent:"space-between",flexWrap:"wrap",gap:"24px"}}>
+          <div style={{flex:"1 1 380px",minWidth:0}}>
+            <p style={{color:"#a6efdc",fontSize:"0.8rem",fontWeight:700,letterSpacing:"0.12em",margin:"0 0 10px"}}>MARKETING STUDIO · EXPLORE THE PRODUCT</p>
+            <h2 style={{color:"#ffffff",fontSize:"clamp(1.8rem, 4vw, 3rem)",lineHeight:1.12,margin:"0 0 12px",fontWeight:750}}>Try the interactive product demo.</h2>
+            <p style={{color:"#e3f2ef",fontSize:"1.05rem",lineHeight:1.5,margin:"0 0 8px"}}>Explore a sample company workspace, research, strategy, planning, budgeting and performance control.</p>
+            <p style={{color:"#bde0d8",fontSize:"0.85rem",margin:0}}>English · No login required · Illustrative data and prepared research; live AI execution is not yet integrated.</p>
+          </div>
+          <a href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer" style={{display:"flex",alignItems:"center",justifyContent:"center",gap:"12px",flex:"1 1 250px",maxWidth:"420px",boxSizing:"border-box",background:"#d2fae9",color:"#103c36",textDecoration:"none",fontSize:"clamp(1.15rem, 2.2vw, 1.5rem)",fontWeight:800,textAlign:"center",padding:"24px 28px",borderRadius:"8px",lineHeight:1.25}}>LAUNCH INTERACTIVE DEMO <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
       <header className="startup-hero en-hero" id="intro">
         <div className="wrap">
           <a className="founder-intro" href="#founder" aria-label="About the founder Vladimir Shashkov">
@@ -124,13 +136,6 @@ export default function StartupEnglish() {
                 <a className="founder-secondary" href="#architecture">Explore the system <span aria-hidden="true">↓</span></a>
               </div>
             </div>
-            <aside aria-label="Interactive product demo" style={{margin:"24px 0",padding:"22px",border:"2px solid currentColor",borderRadius:"12px"}}>
-              <div className="eyebrow">EXPLORE THE PRODUCT · INTERACTIVE PROTOTYPE</div>
-              <h2 style={{fontSize:"clamp(1.4rem, 3vw, 2rem)",margin:"10px 0"}}>See Marketing Studio in action.</h2>
-              <p>Explore an example company workspace, marketing self-assessment, prepared research, evidence-based decisions, strategy, annual planning, budgeting and management control.</p>
-              <div className="founder-action"><a className="founder-primary" href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer" style={{fontSize:"1.15rem",padding:"18px 28px",fontWeight:700}}>Open interactive product demo <span aria-hidden="true">↗</span></a></div>
-              <p style={{fontSize:"0.9rem",marginTop:"12px"}}>English-language prototype · No login required · Illustrative company data and prepared research; live AI execution is not yet integrated.</p>
-            </aside>
             <div className="hero-proof">
               <span>DEVELOPMENT STATUS</span>
               <strong>
