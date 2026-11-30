@@ -78,6 +78,7 @@ export default function StartupEnglish() {
           </a>
           <div className="nav-end">
             <div className="links">
+              <a href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Interactive demo ↗</a>
               <a href="#architecture">Product</a>
               <a href="#map">Marketing Map</a>
               <a href="#management">Management</a>
@@ -118,10 +119,18 @@ export default function StartupEnglish() {
                 Marketing Studio is being developed to organize professional marketing work around a company's specific business question or self-assessment. Owners need not choose the methods themselves: the planned system connects research, evidence, decisions, plans and budgets, while owners retain control.
               </p>
               <div className="founder-action">
-                <a className="founder-primary" href="#pilot">Discuss a pilot <span aria-hidden="true">→</span></a>
+                <a className="founder-primary" href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer" style={{fontSize:"1.15rem",padding:"18px 28px",fontWeight:700}}>Launch interactive product demo <span aria-hidden="true">↗</span></a>
+                <a className="founder-secondary" href="#pilot">Discuss a pilot <span aria-hidden="true">→</span></a>
                 <a className="founder-secondary" href="#architecture">Explore the system <span aria-hidden="true">↓</span></a>
               </div>
             </div>
+            <aside aria-label="Interactive product demo" style={{margin:"24px 0",padding:"22px",border:"2px solid currentColor",borderRadius:"12px"}}>
+              <div className="eyebrow">EXPLORE THE PRODUCT · INTERACTIVE PROTOTYPE</div>
+              <h2 style={{fontSize:"clamp(1.4rem, 3vw, 2rem)",margin:"10px 0"}}>See Marketing Studio in action.</h2>
+              <p>Explore an example company workspace, marketing self-assessment, prepared research, evidence-based decisions, strategy, annual planning, budgeting and management control.</p>
+              <div className="founder-action"><a className="founder-primary" href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer" style={{fontSize:"1.15rem",padding:"18px 28px",fontWeight:700}}>Open interactive product demo <span aria-hidden="true">↗</span></a></div>
+              <p style={{fontSize:"0.9rem",marginTop:"12px"}}>English-language prototype · No login required · Illustrative company data and prepared research; live AI execution is not yet integrated.</p>
+            </aside>
             <div className="hero-proof">
               <span>DEVELOPMENT STATUS</span>
               <strong>
