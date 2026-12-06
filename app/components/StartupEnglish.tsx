@@ -207,7 +207,7 @@ export default function StartupEnglish() {
             </article>
           </div>
           <div style={{marginTop:32}} aria-label="Proposed methodological and technological architecture">
-            <div className="sectionhead" style={{marginBottom:16}}><div className="eyebrow">METHODOLOGICAL &amp; TECHNOLOGICAL INNOVATION</div><h2>Professional knowledge governs professional work.</h2><p>Two distinct knowledge layers are connected by a proposed execution system. The general methodology defines the work; the company model preserves its context and results.</p></div>
+            <div className="sectionhead" style={{marginBottom:16}}><div className="eyebrow">METHODOLOGICAL &amp; TECHNOLOGICAL INNOVATION</div><h2>Professional knowledge governs professional work.</h2><p>Our original methodological development synthesises and formalises academic marketing knowledge and professional practice. Marketing Map and MASTER describe the discipline and its methods; a separate company model preserves the context and results of professional work. A proposed execution system connects the two.</p></div>
             <div style={{display:"grid",gap:12,border:"1px solid #cbd8cd",padding:"clamp(14px,3vw,28px)",background:"#f7f8f3"}}>
               <div style={{textAlign:"center",padding:12,background:"#e5efe3",color:"#173e32",fontWeight:700}}>Business question or self-assessment</div>
               <div aria-hidden="true" style={{textAlign:"center",color:"#317554"}}>↓</div>
@@ -221,7 +221,7 @@ export default function StartupEnglish() {
               <div style={{border:"1px solid #a9c4b0",padding:16,background:"#e5efe3",textAlign:"center"}}><strong>Marketing State · company-specific knowledge</strong><p style={{margin:"6px 0 0"}}>Facts, hypotheses, evidence, decisions and dependencies · reuse valid knowledge · flag affected decisions for review.</p></div>
               <div aria-hidden="true" style={{textAlign:"center",color:"#317554"}}>↕</div>
               <div style={{textAlign:"center",padding:12,background:"#fff",border:"1px solid #cbd8cd"}}><strong>Professional results · strategy · plan · budget · control</strong><p style={{margin:"6px 0 0"}}>New observations feed back into knowledge and decisions.</p></div>
-              <small>Target functional architecture, not an implemented runtime. The routing role of the domain model and the integration of the components require validation.</small>
+              <small>Target functional architecture. The routing role of the domain model and integrated execution require validation.</small>
             </div>
           </div>
           <div className="en-stage-grid" style={{marginTop:22}}>
@@ -230,11 +230,11 @@ export default function StartupEnglish() {
             <article><span className="en-stage-mark">03</span><h3>Progressive Professional Disclosure</h3><p>Owners can seek a result or learn through their own business work. Optional access to methods, evidence, alternatives and decision grounds is designed to support understanding without making a marketing course a prerequisite. Explanations should reflect recorded professional work, not merely a generated justification.</p><b>User experience hypothesis</b></article>
             <article><span className="en-stage-mark">04</span><h3>Methodology, AI, software and human judgement</h3><p>The professional domain model and operation rules are intended to guide AI independently of a particular language model. Software coordinates checks and state; AI assists intellectual operations; people provide context and approve decisions.</p><b>Proposed execution architecture</b></article>
           </div>
-          <div className="en-company-book"><strong>Learn through real work</strong><p>Learning by doing is an optional capability across the product: understand why a research question matters, how evidence is assessed, why a strategy is chosen and how execution is reviewed. The demonstration includes contextual learning pathways. This is neither a separate mandatory course nor autonomous AI self-learning.</p></div>
+          <div className="en-company-book"><strong>Learn through real work</strong><p>Learning by doing is an optional capability across the product: understand why a research question matters, how evidence is assessed, why a strategy is chosen and how execution is reviewed. The demonstration includes contextual learning pathways. Learning is optional, not a prerequisite for obtaining a professional result.</p></div>
           <div className="en-architecture-note">
-            <strong>MASTER · the methodological core</strong>
+            <strong>Our methodological foundation · Marketing Map &amp; MASTER</strong>
             <p>
-              The current MASTER draft documents 21 professional operations with inputs, dependencies and quality gates. The planned execution engine will select relevant work, track facts, hypotheses and evidence, withhold unsupported conclusions and identify dependent decisions for review when evidence changes. The integrated engine is not yet operational.
+              Marketing Map structures 13 domains of professional marketing knowledge. MASTER formalises professional work: its current draft documents 21 operations with inputs, methods, outputs, dependencies and quality gates. These are documented intellectual assets, developed through synthesis, specification and experimental refinement. The proposed execution layer builds on them.
             </p>
           </div>
         </div>
@@ -307,9 +307,9 @@ export default function StartupEnglish() {
           <div className="sectionhead">
             <div className="eyebrow">PRODUCT PROGRESS</div>
             <h2>Start with a business question or a self-assessment.</h2>
-            <p>The working web self-assessment prototype guides initial checks through five business scenarios or a general review of 13 marketing areas. It uses predefined routes and questions, not automated verification of external evidence. The separate research, strategy, annual planning and budget tools illustrate the components to be integrated during the next development stage.</p>
+            <p>The working web self-assessment prototype guides initial checks through five business scenarios or a general review of 13 marketing areas. It uses predefined routes and questions, not automated verification of external evidence. The research protocols and management instruments provide methodological and algorithmic foundations, including spreadsheet-based tools, for the next integration stage.</p>
           </div>
-          <div className="en-architecture-note"><strong>Current product status</strong><p>The research protocols and management instruments are methodological and algorithmic assets, including spreadsheets. The interactive demo illustrates the intended workflow; it is not an integrated MVP.</p></div>
+          <div className="en-architecture-note"><strong>Explore the current demonstration</strong><p>Follow a prepared company scenario from a business question to research, a strategic choice, a plan and a review. <a href="#stage" style={{color:"inherit",textDecoration:"underline"}}>See the development status and research evidence →</a></p></div>
         </div>
       </section>
 
@@ -369,7 +369,7 @@ export default function StartupEnglish() {
           <div className="en-stage-grid">
             <article><span className="en-stage-mark">01</span><h3>Methodological foundations</h3><p>Marketing Map, MASTER, documented research protocols, strategy, annual planning and budget methodologies and spreadsheet-based instruments. A web self-assessment demonstration illustrates predefined routes.</p><b>Developed / documented</b></article>
             <article><span className="en-stage-mark">02</span><h3>Research and analytical experiments</h3><p>Ten simulated cases tested the methodology. Manually guided research experiments using real company information revealed evidence gaps; these were not tests of autonomous Research Harness software. An independent industrial B2B marketing expert reviewed research outputs and product concepts; feedback informed improvements.</p><b>Developed / tested experimentally</b></article>
-            <article><span className="en-stage-mark">03</span><h3>Integrated product</h3><p>Connecting research, Marketing Map and management tools into one company-specific workflow, with reusable data and consistent decisions.</p><b>In development</b></article>
+            <article><span className="en-stage-mark">03</span><h3>Integrated product</h3><p>The next engineering milestone is one bounded workflow connecting professional research, explicit evidence checks and reusable company knowledge. Broader integration follows validation.</p><b>Planned implementation</b></article>
             <article><span className="en-stage-mark">04</span><h3>Commercial validation</h3><p>Customer discovery, pilot testing, willingness-to-pay research and refinement of the business model with SMEs.</p><b>Next validation stage</b></article>
           </div>
           <div className="en-company-book"><strong>Research informs the design</strong><p>Manually guided competitive research exposed missed competitors, late discovery of relevant product records, differences between search paths and persistent errors. These observations motivate proposed coverage checks, adaptive search, evidence tracking and independent verification. They are diagnostic findings, not performance benchmarks for an autonomous product.</p></div>
@@ -385,7 +385,7 @@ export default function StartupEnglish() {
           <div className="en-company-book en-commercial-model">
             <strong>Product-led commercial model</strong>
             <p>
-              The primary business-model hypothesis is scalable B2B software access, with individual professional results, connected work and optional ongoing management. Reusable methods and accumulated company knowledge are intended to support repeat use without assigning a consultant to every company. Pricing, demand, human effort and delivery costs still need validation. There are no paying software customers or confirmed pilots yet.
+              The first commercial hypothesis is a bounded competitive research service for small technical and industrial B2B firms: identify relevant competitors, compare their offers against customer needs, and deliver a source-linked report with findings, limitations and decision implications. Validate this paid result before expanding to connected work and optional ongoing software access. Reusable methods and accumulated company knowledge are intended to support repeat use without assigning a consultant to every company. Pricing, demand, human effort and delivery costs still need validation. There are no paying software customers or confirmed pilots yet.
             </p>
           </div>
         </div>
@@ -431,7 +431,7 @@ export default function StartupEnglish() {
             <article><span>02 / PROFESSIONALS</span><h3>For marketers and consultants</h3><p>Review the methodology, challenge the analytical logic and identify what would be needed for professional use.</p><a href="mailto:vladimir.v.shashkov@gmail.com?subject=Marketing%20Studio%20-%20Professional%20feedback">Share professional feedback →</a></article>
             <article><span>03 / PARTNERS</span><h3>For ecosystem and technology partners</h3><p>Explore collaboration around product development, access to SMEs, research and market validation.</p><a href="mailto:vladimir.v.shashkov@gmail.com?subject=Marketing%20Studio%20-%20Partnership">Explore collaboration →</a></article>
           </div>
-          <div className="en-company-book" id="research-collaboration" style={{marginTop:28,scrollMarginTop:24}}><strong>Professional &amp; research collaboration</strong><p>Marketing Studio welcomes independent assessment of its proposed innovation, methodological research, technical collaboration and validation of user and economic value. We are open to dialogue with the scientific, professional, technology and entrepreneurial communities. An initial expert discussion can focus on the innovation hypothesis, documented methodology, prototype and the next validation steps. <a href="mailto:vladimir.v.shashkov@gmail.com?subject=Marketing%20Studio%20-%20Research%20collaboration">Discuss research and expert collaboration →</a></p></div>
+          <div className="en-company-book" id="research-collaboration" style={{marginTop:28,scrollMarginTop:24}}><strong>Professional &amp; research collaboration</strong><p>Marketing Studio welcomes independent assessment of its proposed innovation, methodological research, technical collaboration and validation of user and economic value. We are open to dialogue with the scientific, professional, technology and entrepreneurial communities. For an initial assessment, we welcome requests for selected methodological operation specifications, research examples and technical demonstration materials, alongside a discussion of the innovation hypothesis and validation plan. <a href="mailto:vladimir.v.shashkov@gmail.com?subject=Marketing%20Studio%20-%20Research%20collaboration">Discuss research and expert collaboration →</a></p><p><a href="mailto:vladimir.v.shashkov@gmail.com?subject=Marketing%20Studio%20-%20Expert%20review%20materials">Request materials for expert review →</a></p></div>
           <div className="en-pilot-footer">
             <strong>Start with one real business question.</strong>
             <span>Direct contact with the founder · No purchase commitment</span>
