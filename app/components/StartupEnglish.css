@@ -153,3 +153,35 @@
   .sn-en .en-pilot-footer span { display: block; margin-top: 8px; }
   .sn-en .en-footer .wrap { align-items: flex-start; flex-direction: column; }
 }
+
+/* Preview v4: compact mobile rhythm; preserve photography and desktop layout. */
+.sn-en .en-stage-grid a,.sn-en .en-company-book a { text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+@media screen and (max-width:640px) {
+  .sn-en .en-demo-banner { padding: 16px 0 !important; }
+  .sn-en .en-demo-banner .wrap { gap: 12px !important; }
+  .sn-en .en-demo-banner h2 { font-size: 1.45rem !important; margin-bottom: 8px !important; }
+  .sn-en .en-demo-banner .wrap > div > p { font-size: .88rem !important; line-height: 1.45 !important; }
+  .sn-en .en-demo-banner .wrap > a { padding: 12px 16px !important; font-size: 1rem !important; min-height: 44px; }
+  .sn-en .startup-section { padding: 44px 0; }
+  .sn-en .en-stage-grid article { grid-template-columns: 24px minmax(0,1fr); column-gap: 9px; padding: 17px 14px; }
+  .sn-en .en-stage-grid { gap: 10px; }
+  .sn-en .en-stage-grid p { margin-bottom: 12px; }
+  .sn-en .en-capability { padding: 20px 17px; }
+  .sn-en .en-capability .eyebrow { margin-bottom: 12px; }
+  .sn-en .en-capability p { margin-bottom: 16px; }
+  .sn-en .en-company-book { padding: 18px 16px; gap: 8px; }
+  .sn-en .en-company-model-grid div { min-height: 0; padding: 17px 18px; }
+  .sn-en .en-company-model-grid span { margin-bottom: 8px; }
+  .sn-en .en-pilot-grid article { min-height: 0; padding: 20px; }
+  .sn-en .en-pilot-grid article > span { margin-bottom: 13px; }
+  .sn-en .en-pilot-grid p { margin-bottom: 16px; }
+  .sn-en .en-evidence-flow div { min-height: 80px; gap: 10px; }
+  .sn-en .founder-action { gap: 12px; }
+}
+@media print {
+  .sn-en, .sn-en * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sn-en .startup-section { padding: 20px 0; }
+  .sn-en .en-capability, .sn-en .en-pilot-grid article, .sn-en .en-company-model-grid div { min-height: 0; }
+  .sn-en .en-stage-grid article, .sn-en .en-capability, .sn-en .en-company-book, .sn-en .en-company-model-grid div, .sn-en .en-pilot-grid article { break-inside: avoid; }
+  .sn-en h1,.sn-en h2,.sn-en h3 { break-after: avoid; }
+}
