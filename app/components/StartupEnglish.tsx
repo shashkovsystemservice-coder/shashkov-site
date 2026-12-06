@@ -98,6 +98,7 @@ export default function StartupEnglish() {
             <h2 style={{color:"#ffffff",fontSize:"clamp(1.8rem, 4vw, 3rem)",lineHeight:1.12,margin:"0 0 12px",fontWeight:750}}>Try the interactive product demo.</h2>
             <p style={{color:"#e3f2ef",fontSize:"1.05rem",lineHeight:1.5,margin:"0 0 8px"}}>Explore a sample company workspace, research, strategy, planning, budgeting and performance control.</p>
             <p style={{color:"#bde0d8",fontSize:"0.85rem",margin:0}}>English · No login required · Illustrative data and prepared research; live AI execution is not yet integrated.</p>
+            <p style={{margin:"12px 0 0",lineHeight:1.45,fontSize:"0.95rem"}}><a href="#research-collaboration" style={{color:"#d2fae9",fontWeight:700,textDecoration:"underline",textUnderlineOffset:3}}>Open to independent expert assessment →</a></p>
           </div>
           <a href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer" style={{display:"flex",alignItems:"center",justifyContent:"center",gap:"12px",flex:"1 1 250px",maxWidth:"420px",boxSizing:"border-box",background:"#d2fae9",color:"#103c36",textDecoration:"none",fontSize:"clamp(1.15rem, 2.2vw, 1.5rem)",fontWeight:800,textAlign:"center",padding:"24px 28px",borderRadius:"8px",lineHeight:1.25}}>LAUNCH INTERACTIVE DEMO <span aria-hidden="true">↗︎</span></a>
         </div>
@@ -134,10 +135,11 @@ export default function StartupEnglish() {
               <p><strong>Our innovation hypothesis:</strong> scale the professional process behind marketing results, not just the ability to generate answers. Our approach formalises marketing knowledge and methods so that they can govern AI-assisted work, evidence checks and connected decisions.</p>
               <div className="founder-action">
                 <a className="founder-secondary" href="#innovation">Innovation &amp; research <span aria-hidden="true">↓</span></a>
-                <a className="founder-secondary" href="#research-collaboration">Expert collaboration <span aria-hidden="true">→</span></a>
+                <a className="founder-secondary" href="#architecture">Explore the system <span aria-hidden="true">↓</span></a>
+                <a className="founder-secondary" href="#stage">Development &amp; evidence <span aria-hidden="true">↓</span></a>
+                <a className="founder-secondary" href="#research-collaboration">Independent expert review <span aria-hidden="true">→</span></a>
                 <a className="founder-secondary" href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Explore the demo <span aria-hidden="true">↗︎</span></a>
                 <a className="founder-secondary" href="#pilot">Discuss a pilot <span aria-hidden="true">→</span></a>
-                <a className="founder-secondary" href="#architecture">Explore the system <span aria-hidden="true">↓</span></a>
               </div>
             </div>
             <div className="hero-proof">
@@ -146,6 +148,13 @@ export default function StartupEnglish() {
                 Documented methodology, research protocols, algorithmic and spreadsheet-based tools, and an interactive demonstration prototype exist. AI integration is underway in a separate experimental research runtime; the full integrated product is not yet complete.
               </strong>
             </div>
+            <section aria-label="Documented development at a glance" style={{marginTop:20,padding:"clamp(16px,2.5vw,24px)",background:"#f4f7f1",border:"1px solid #cbd8cd"}}>
+              <p style={{margin:"0 0 12px",color:"#236b4d",fontSize:11,fontWeight:800,letterSpacing:".09em"}}>DOCUMENTED DEVELOPMENT AT A GLANCE</p>
+              <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(135px,100%),1fr))",gap:10}}>
+                {[["13","Marketing domains"],["185","Marketing entities"],["21","Draft professional operation specifications"],["AI runtime","Experimental integration · partial live test"]].map(([value,label])=><div key={value} style={{padding:"12px 10px",minWidth:0,background:"#e5efe3",borderTop:"2px solid #26734f"}}><strong style={{display:"block",color:"#173e32",fontSize:"clamp(18px,2.5vw,27px)",lineHeight:1.15}}>{value}</strong><small style={{display:"block",marginTop:6,color:"#496856",fontSize:12,lineHeight:1.4}}>{label}</small></div>)}
+              </div>
+              <p style={{margin:"14px 0 0",fontSize:14,lineHeight:1.5,color:"#365b49"}}>We welcome independent assessment of the innovation hypothesis, technological feasibility and experimental results. <a href="#research-collaboration" style={{fontWeight:700,color:"#175b43",textDecoration:"underline",textUnderlineOffset:3}}>Discuss an expert review →</a></p>
+            </section>
           </div>
         </div>
       </header>
