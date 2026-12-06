@@ -222,8 +222,79 @@ export default function StartupEnglish() {
             </div>
           </div>
           <div className="en-company-book"><strong>An illustrative business question: why are sales declining?</strong><p>The relevant work may concern customer needs, competing offers, product value, pricing, channels or delivery constraints. The intended system uses company context and professional operation rules to determine which investigations and checks are necessary, request missing information and return to earlier questions when evidence is insufficient. The route is not a fixed sequence. The user can inspect methods and evidence as needed and learn through their own business work.</p></div>
+          <figure className="ms-master-route" aria-labelledby="ms-master-route-title" style={{margin:"24px 0",padding:"clamp(16px, 3vw, 28px)",border:"1px solid #cbd8cd",borderRadius:12,background:"#fff",minWidth:0}}>
+            <style>{`
+              .ms-master-route .ms-master-wide {display:block;width:100%;height:auto;}
+              .ms-master-route .ms-master-narrow {display:none;}
+              .ms-master-route .ms-route-step {border:1px solid #b6cdbb;background:#edf4ed;border-radius:7px;padding:12px;text-align:center;}
+              .ms-master-route .ms-route-step small {display:block;margin-top:4px;color:#425f50;}
+              .ms-master-route .ms-route-gate {text-align:center;margin:8px 0;color:#78501d;}
+              .ms-master-route .ms-route-return {border-left:2px dashed #aa7735;padding:6px 10px;margin:6px 0 14px;color:#72501f;font-size:.88rem;}
+              @media screen and (max-width: 680px) {
+                .ms-master-route .ms-master-wide {display:none;}
+                .ms-master-route .ms-master-narrow {display:block;}
+              }
+              @media print {
+                .ms-master-route {break-inside:avoid;}
+                .ms-master-route .ms-master-wide {display:block;}
+                .ms-master-route .ms-master-narrow {display:none;}
+              }
+            `}</style>
+            <div className="eyebrow">MASTER v1.5 · DOCUMENTED METHODOLOGY</div>
+            <h3 id="ms-master-route-title" style={{margin:"8px 0 10px",fontSize:"clamp(19px, 2.2vw, 26px)"}}>A dependency graph, not a fixed sequence</h3>
+            <p style={{margin:"0 0 14px",lineHeight:1.6}}>Example: a company wants to make a credible promise that distinguishes its offer from alternatives. Each operation has defined inputs, a method, an output, acceptance criteria and a next step or return point.</p>
+            <svg className="ms-master-wide" viewBox="0 0 860 360" role="img" aria-labelledby="ms-master-svg-title ms-master-svg-desc">
+              <title id="ms-master-svg-title">MASTER professional route with research inputs, G1, G2 and G3 and targeted returns</title>
+              <desc id="ms-master-svg-desc">Research into company, market, customers and competitors informs product and customer outcome, ideal customer and job to be done, customer value and differentiation, and unique selling proposition and proof. G1 checks product and job fit, G2 checks significance and feasibility, and G3 checks evidence. Insufficient grounds require review of the affected operation.</desc>
+              <defs>
+                <marker id="ms-master-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#286e52"/></marker>
+                <marker id="ms-master-return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#a87532"/></marker>
+              </defs>
+              <g fontFamily="inherit">
+                <text x="20" y="19" fontSize="11" fontWeight="700" letterSpacing="1.1" fill="#476555">RESEARCH INPUTS</text>
+                {["Company","Market","Customers","Competitors"].map((label,i)=><g key={label}><rect x={20+i*210} y="29" width="190" height="38" rx="7" fill="#e8f0e9" stroke="#b6cdbb"/><text x={115+i*210} y="53" fontSize="14" fontWeight="600" textAnchor="middle" fill="#214b39">{label}</text><path d={`M ${115+i*210} 67 V 87`} fill="none" stroke="#719b83" strokeWidth="1.5" strokeDasharray="4 4"/></g>)}
+                <path d="M 115 87 H 745 M 115 87 V 119 M 325 87 V 119 M 535 87 V 119 M 745 87 V 119" fill="none" stroke="#719b83" strokeWidth="1.5" strokeDasharray="4 4"/>
+                <text x="20" y="110" fontSize="11" fontWeight="700" letterSpacing="1.1" fill="#476555">ILLUSTRATIVE OPERATIONAL ROUTE</text>
+                {[
+                  ["Product / outcome","What the customer receives"],
+                  ["ICP / JTBD","Customer and buying need"],
+                  ["CVP / differentiation","Value and alternatives"],
+                  ["USP / Proof Points","Promise and evidence"]
+                ].map(([label,sub],i)=><g key={label}><rect x={20+i*210} y="122" width="190" height="56" rx="8" fill="#e8f0e9" stroke="#8fb39b"/><text x={115+i*210} y="145" fontSize="14" fontWeight="700" textAnchor="middle" fill="#153c2d">{label}</text><text x={115+i*210} y="163" fontSize="11" textAnchor="middle" fill="#425f50">{sub}</text></g>)}
+                <path d="M 210 150 H 229 M 420 150 H 439 M 630 150 H 649" stroke="#286e52" strokeWidth="2" fill="none" markerEnd="url(#ms-master-arrow)"/>
+                {[
+                  ["G1","Product–Job Fit",325],
+                  ["G2","Significance & feasibility",535],
+                  ["G3","Evidence",745]
+                ].map(([label,sub,x])=><g key={label}><path d={`M ${x} 178 V 194`} stroke="#286e52" strokeWidth="1.8"/><path d={`M ${x} 194 l 34 22 -34 22 -34 -22 z`} fill="#fff3dc" stroke="#b78a4b" strokeWidth="1.5"/><text x={x} y="220" textAnchor="middle" fontSize="13" fontWeight="700" fill="#78501d">{label}</text><text x={x} y="255" textAnchor="middle" fontSize="11.5" fill="#78501d">{sub}</text></g>)}
+                <path d="M 291 216 H 115 V 180 M 501 216 H 430 V 195 H 385 V 180 M 711 216 H 620 V 273 H 535 V 259" fill="none" stroke="#a87532" strokeWidth="1.7" strokeDasharray="5 4" markerEnd="url(#ms-master-return)"/>
+                <text x="160" y="208" fontSize="10.5" fill="#78501d">return</text><text x="438" y="208" fontSize="10.5" fill="#78501d">return</text><text x="632" y="266" fontSize="10.5" fill="#78501d">return</text>
+                <path d="M 745 260 V 281" stroke="#286e52" strokeWidth="1.8" markerEnd="url(#ms-master-arrow)"/>
+                <rect x="615" y="286" width="225" height="38" rx="7" fill="#e8f0e9" stroke="#8fb39b"/><text x="727.5" y="310" textAnchor="middle" fontSize="12" fontWeight="600" fill="#214b39">Offer and market test</text>
+                <path d="M 20 342 H 47" stroke="#286e52" strokeWidth="2" markerEnd="url(#ms-master-arrow)"/><text x="55" y="346" fontSize="11.5" fill="#425f50">Dependencies / transitions</text>
+                <path d="M 280 342 H 308" stroke="#a87532" strokeWidth="1.7" strokeDasharray="5 4" markerEnd="url(#ms-master-return)"/><text x="316" y="346" fontSize="11.5" fill="#72501f">Targeted return when criteria are not met</text>
+              </g>
+            </svg>
+            <div className="ms-master-narrow">
+              <div className="ms-route-step"><strong>Research inputs</strong><small>Company · Market · Customers · Competitors</small></div>
+              <div style={{textAlign:"center",color:"#286e52",padding:"6px 0"}} aria-hidden="true">↓</div>
+              <div className="ms-route-step"><strong>Product / outcome</strong><small>What the customer receives</small></div>
+              <div style={{textAlign:"center",color:"#286e52",padding:"6px 0"}} aria-hidden="true">↓</div>
+              <div className="ms-route-step"><strong>ICP / JTBD</strong><small>Customer and buying need</small></div>
+              <div className="ms-route-gate"><strong>◇ G1 · Product–Job Fit</strong></div>
+              <div className="ms-route-return">If criteria are not met: review the product or customer need.</div>
+              <div className="ms-route-step"><strong>CVP / differentiation</strong><small>Value and competing alternatives</small></div>
+              <div className="ms-route-gate"><strong>◇ G2 · Significance and feasibility</strong></div>
+              <div className="ms-route-return">If criteria are not met: return to the affected value or customer definition.</div>
+              <div className="ms-route-step"><strong>USP / Proof Points</strong><small>Promise and supporting evidence</small></div>
+              <div className="ms-route-gate"><strong>◇ G3 · Evidence</strong></div>
+              <div className="ms-route-return">If criteria are not met: revisit the affected operation, qualify the claim or collect evidence.</div>
+              <div className="ms-route-step"><strong>Criteria met: offer and market test</strong></div>
+            </div>
+            <figcaption style={{fontSize:".85rem",color:"#425f50",lineHeight:1.6,marginTop:12}}>ICP: ideal customer profile · JTBD: job to be done · CVP: customer value proposition · USP: unique selling proposition. Simplified public extract from MASTER v1.5. Research may run in parallel or be repeated; the return point depends on the cause of the failed check. This illustrates documented methodological rules, not a completed client project or a validated autonomous execution engine.</figcaption>
+          </figure>
           <div className="en-stage-grid" style={{marginTop:22}}>
-            <article><span className="en-stage-mark">01</span><h3>Method-to-Evidence</h3><p>Professional operation contracts specify applicability, inputs, methods, outputs and evidence criteria. The proposed runtime selects and composes work, requests missing evidence and returns to unmet prerequisites rather than forcing a conclusion.</p><p><strong>Example from the documented MASTER v1.5:</strong> EVIDENCE PASS and OWNER APPROVAL are separate checks. Insufficient evidence calls for a hypothesis and a research task, not an approved conclusion. Evidence acceptance does not replace the owner&#39;s decision.</p><b>Documented rule · integrated automation not validated</b></article>
+            <article><span className="en-stage-mark">01</span><h3>Method-to-Evidence</h3><p>Professional operation contracts specify applicability, inputs, methods, outputs and evidence criteria. The proposed runtime selects and composes work, requests missing evidence and returns to unmet prerequisites rather than forcing a conclusion.</p><p><strong>Example from the documented MASTER v1.5:</strong> EVIDENCE PASS and OWNER APPROVAL are separate checks. Insufficient evidence calls for a hypothesis and a research task, not an approved conclusion. Evidence acceptance does not replace the owner&#39;s decision.</p><b style={{gridColumn:"2 / -1",minWidth:0}}>Documented rule · integrated automation not validated</b></article>
             <article><span className="en-stage-mark">02</span><h3>Decision Dependency &amp; Revision</h3><p>Marketing State is intended to retain company facts, hypotheses, evidence and decisions with explicit relationships. Changed evidence should flag affected decisions for review while preserving valid independent work.</p><b>Target mechanism</b></article>
             <article><span className="en-stage-mark">03</span><h3>Progressive Professional Disclosure</h3><p>Owners can seek a result or learn through their own business work. Optional access to methods, evidence, alternatives and decision grounds is designed to support understanding without making a marketing course a prerequisite. Explanations should reflect recorded professional work, not merely a generated justification.</p><b>User experience hypothesis</b></article>
             <article><span className="en-stage-mark">04</span><h3>Methodology, AI, software and human judgement</h3><p>The professional domain model and operation rules are intended to guide AI independently of a particular language model. Software coordinates checks and state; AI assists intellectual operations; people provide context and approve decisions.</p><b>Proposed execution architecture</b></article>
