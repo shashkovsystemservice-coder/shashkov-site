@@ -185,3 +185,12 @@
   .sn-en .en-stage-grid article, .sn-en .en-capability, .sn-en .en-company-book, .sn-en .en-company-model-grid div, .sn-en .en-pilot-grid article { break-inside: avoid; }
   .sn-en h1,.sn-en h2,.sn-en h3 { break-after: avoid; }
 }
+
+/* Research cards: keep every content row in the text column, regardless of paragraph count. */
+.sn-en #innovation .en-stage-grid article { grid-template-columns: 44px minmax(0,1fr); align-content: start; }
+.sn-en #innovation .en-stage-grid article > .en-stage-mark { grid-column: 1; grid-row: 1; }
+.sn-en #innovation .en-stage-grid article > :not(.en-stage-mark) { grid-column: 2; min-width: 0; }
+.sn-en #innovation .en-stage-grid article a { overflow-wrap: break-word; word-break: normal; }
+@media screen and (max-width:640px) {
+  .sn-en #innovation .en-stage-grid article { grid-template-columns: 24px minmax(0,1fr); }
+}
