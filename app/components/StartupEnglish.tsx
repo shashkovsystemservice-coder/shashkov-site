@@ -78,7 +78,7 @@ export default function StartupEnglish() {
           </a>
           <div className="nav-end">
             <div className="links">
-              <a href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Interactive demo ↗</a>
+              <a href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Interactive demo ↗︎</a>
               <a href="#innovation">Innovation</a>
               <a href="#architecture">Product</a>
               <a href="#map">Marketing Map</a>
@@ -91,7 +91,7 @@ export default function StartupEnglish() {
         </div>
       </nav>
 
-      <section aria-label="Interactive product demonstration" style={{background:"#103c36",color:"#ffffff",padding:"clamp(24px, 4vw, 48px) 0",borderBottom:"4px solid #50cbb0"}}>
+      <section className="en-demo-banner" aria-label="Interactive product demonstration" style={{background:"#103c36",color:"#ffffff",padding:"clamp(24px, 4vw, 48px) 0",borderBottom:"4px solid #50cbb0"}}>
         <div className="wrap" style={{display:"flex",alignItems:"center",justifyContent:"space-between",flexWrap:"wrap",gap:"24px"}}>
           <div style={{flex:"1 1 380px",minWidth:0}}>
             <p style={{color:"#a6efdc",fontSize:"0.8rem",fontWeight:700,letterSpacing:"0.12em",margin:"0 0 10px"}}>MARKETING STUDIO · EXPLORE THE PRODUCT</p>
@@ -99,7 +99,7 @@ export default function StartupEnglish() {
             <p style={{color:"#e3f2ef",fontSize:"1.05rem",lineHeight:1.5,margin:"0 0 8px"}}>Explore a sample company workspace, research, strategy, planning, budgeting and performance control.</p>
             <p style={{color:"#bde0d8",fontSize:"0.85rem",margin:0}}>English · No login required · Illustrative data and prepared research; live AI execution is not yet integrated.</p>
           </div>
-          <a href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer" style={{display:"flex",alignItems:"center",justifyContent:"center",gap:"12px",flex:"1 1 250px",maxWidth:"420px",boxSizing:"border-box",background:"#d2fae9",color:"#103c36",textDecoration:"none",fontSize:"clamp(1.15rem, 2.2vw, 1.5rem)",fontWeight:800,textAlign:"center",padding:"24px 28px",borderRadius:"8px",lineHeight:1.25}}>LAUNCH INTERACTIVE DEMO <span aria-hidden="true">↗</span></a>
+          <a href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer" style={{display:"flex",alignItems:"center",justifyContent:"center",gap:"12px",flex:"1 1 250px",maxWidth:"420px",boxSizing:"border-box",background:"#d2fae9",color:"#103c36",textDecoration:"none",fontSize:"clamp(1.15rem, 2.2vw, 1.5rem)",fontWeight:800,textAlign:"center",padding:"24px 28px",borderRadius:"8px",lineHeight:1.25}}>LAUNCH INTERACTIVE DEMO <span aria-hidden="true">↗︎</span></a>
         </div>
       </section>
 
@@ -135,7 +135,7 @@ export default function StartupEnglish() {
               <div className="founder-action">
                 <a className="founder-secondary" href="#innovation">Innovation &amp; research <span aria-hidden="true">↓</span></a>
                 <a className="founder-secondary" href="#research-collaboration">Expert collaboration <span aria-hidden="true">→</span></a>
-                <a className="founder-primary" href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer" style={{fontSize:"1.15rem",padding:"18px 28px",fontWeight:700}}>Launch interactive product demo <span aria-hidden="true">↗</span></a>
+                <a className="founder-secondary" href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Explore the demo <span aria-hidden="true">↗︎</span></a>
                 <a className="founder-secondary" href="#pilot">Discuss a pilot <span aria-hidden="true">→</span></a>
                 <a className="founder-secondary" href="#architecture">Explore the system <span aria-hidden="true">↓</span></a>
               </div>
@@ -158,10 +158,10 @@ export default function StartupEnglish() {
             <p>Access to expertise, information and digital tools is not the same as access to a professionally organised process. Our research question is whether formalised marketing methods, AI and explicit validation rules can make that process more accessible and reusable for SMEs.</p>
           </div>
           <div className="en-stage-grid">
-            <article><span className="en-stage-mark">01</span><h3>Access to professional expertise</h3><p>Specialists and consultants bring contextual judgement. A study of 1,202 English firms identifies cost and uncertainty about benefits as barriers to external advice; growing firms may need a broader range of expertise than they can employ. Marketing Studio proposes reusable professional methods and a business-question entry point.</p><a href="https://doi.org/10.1177/0263774X16665362" target="_blank" rel="noopener noreferrer">Mole, North &amp; Baldock (2017) ↗</a></article>
-            <article><span className="en-stage-mark">02</span><h3>From tools to professional work</h3><p>Specialised platforms provide valuable data and functions. Research on small B2B firms identifies resource and competence barriers to digital marketing. Our proposed approach organises applicable methods around the business problem and connects their outputs.</p><a href="https://doi.org/10.1016/j.indmarman.2022.01.022" target="_blank" rel="noopener noreferrer">Setkute &amp; Dibb (2022) ↗</a></article>
-            <article><span className="en-stage-mark">03</span><h3>Transparent professional collaboration</h3><p>External providers bring expertise, but information asymmetry and different expectations can complicate outsourcing relationships. Our proposed method and evidence records are designed to help owners understand, challenge and approve results.</p><a href="https://doi.org/10.1177/14413582241303978" target="_blank" rel="noopener noreferrer">Digital marketing outsourcing research (2024) ↗</a></article>
-            <article><span className="en-stage-mark">04</span><h3>Methodology-governed AI</h3><p>General AI and agent workflows offer substantial capabilities. Marketing knowledge tests covering more than 30,000 questions from 25 textbooks reveal challenges with complex reasoning, although newer reasoning models narrow the gap. A separate experiment involving 758 consultants found that AI assistance can improve some tasks while impairing others. Our hypothesis is to govern AI-assisted work through explicit methods, evidence requirements and decision dependencies.</p><div><a href="https://doi.org/10.1016/j.ijresmar.2026.09.006" target="_blank" rel="noopener noreferrer">Burke, Matthe &amp; Leykin (2026) ↗</a><br/><a href="https://doi.org/10.1287/orsc.2025.21838" target="_blank" rel="noopener noreferrer">Dell’Acqua et al. ↗</a></div></article>
+            <article><span className="en-stage-mark">01</span><h3>Access to professional expertise</h3><p>Specialists and consultants bring contextual judgement. A study of 1,202 English firms identifies cost and uncertainty about benefits as barriers to external advice; growing firms may need a broader range of expertise than they can employ.</p><a href="https://doi.org/10.1177/0263774X16665362" target="_blank" rel="noopener noreferrer">Mole, North &amp; Baldock (2017) ↗︎</a></article>
+            <article><span className="en-stage-mark">02</span><h3>From tools to professional work</h3><p>Specialised platforms provide valuable data and functions. Research on small B2B firms identifies resource and competence barriers to digital marketing.</p><a href="https://doi.org/10.1016/j.indmarman.2022.01.022" target="_blank" rel="noopener noreferrer">Setkute &amp; Dibb (2022) ↗︎</a></article>
+            <article><span className="en-stage-mark">03</span><h3>Transparent professional collaboration</h3><p>External providers bring expertise, but information asymmetry and different expectations can complicate outsourcing relationships. Our proposed method and evidence records are designed to help owners understand, challenge and approve results.</p><a href="https://doi.org/10.1177/14413582241303978" target="_blank" rel="noopener noreferrer">Digital marketing outsourcing research (2024) ↗︎</a></article>
+            <article><span className="en-stage-mark">04</span><h3>Methodology-governed AI</h3><p>General AI and agent workflows offer substantial capabilities. Marketing knowledge tests covering more than 30,000 questions from 25 textbooks reveal challenges with complex reasoning, although newer reasoning models narrow the gap. A separate experiment involving 758 consultants found that AI assistance can improve some tasks while impairing others.</p><div><a href="https://doi.org/10.1016/j.ijresmar.2026.09.006" target="_blank" rel="noopener noreferrer">Burke, Matthe &amp; Leykin (2026) ↗︎</a><br/><a href="https://doi.org/10.1287/orsc.2025.21838" target="_blank" rel="noopener noreferrer">Dell’Acqua et al. ↗︎</a></div></article>
           </div>
           <div className="en-company-book"><strong>Where we propose to innovate</strong><p>In the service and user experience, by starting from a business need; in the professional process, by formalising applicable work and quality criteria; and in technology, by designing an executable, company-specific system of methods, evidence and decisions. The economic hypothesis is repeatable delivery at a viable total cost. These studies substantiate the problem, not the superiority of Marketing Studio.</p></div>
           <div className="en-company-book"><strong>Beyond generic AI and isolated tools</strong><p>Integrated products such as <a href="https://maps-intelligence.com/en" target="_blank" rel="noopener noreferrer">MAPS Intelligence</a> and <a href="https://brandchef.ai/" target="_blank" rel="noopener noreferrer">BrandChef</a> already address related needs. Our differentiation hypothesis must be tested against such products, strong AI workflows and professional services on the same tasks: accepted quality, evidence coverage, selective revision, user effort and full delivery cost.</p></div>
@@ -230,7 +230,7 @@ export default function StartupEnglish() {
             <article><span className="en-stage-mark">03</span><h3>Progressive Professional Disclosure</h3><p>Owners can seek a result or learn through their own business work. Optional access to methods, evidence, alternatives and decision grounds is designed to support understanding without making a marketing course a prerequisite. Explanations should reflect recorded professional work, not merely a generated justification.</p><b>User experience hypothesis</b></article>
             <article><span className="en-stage-mark">04</span><h3>Methodology, AI, software and human judgement</h3><p>The professional domain model and operation rules are intended to guide AI independently of a particular language model. Software coordinates checks and state; AI assists intellectual operations; people provide context and approve decisions.</p><b>Proposed execution architecture</b></article>
           </div>
-          <div className="en-company-book"><strong>Learn through real work</strong><p>Learning by doing is an optional capability across the product: understand why a research question matters, how evidence is assessed, why a strategy is chosen and how execution is reviewed. The demonstration includes contextual learning pathways. Learning is optional, not a prerequisite for obtaining a professional result.</p></div>
+          <div className="en-company-book"><strong>Learn through real work</strong><p>The demonstration includes contextual learning pathways: why a research question matters, how evidence is assessed, why a strategy is chosen and how execution is reviewed. Learning through real business work is available by choice across all three modes of use.</p></div>
           <div className="en-architecture-note">
             <strong>Our methodological foundation · Marketing Map &amp; MASTER</strong>
             <p>
@@ -307,7 +307,7 @@ export default function StartupEnglish() {
           <div className="sectionhead">
             <div className="eyebrow">PRODUCT PROGRESS</div>
             <h2>Start with a business question or a self-assessment.</h2>
-            <p>The working web self-assessment prototype guides initial checks through five business scenarios or a general review of 13 marketing areas. It uses predefined routes and questions, not automated verification of external evidence. The research protocols and management instruments provide methodological and algorithmic foundations, including spreadsheet-based tools, for the next integration stage.</p>
+            <p>The working web self-assessment prototype guides initial checks through five business scenarios or a general review of 13 marketing areas. It uses predefined routes and questions, not automated verification of external evidence.</p>
           </div>
           <div className="en-architecture-note"><strong>Explore the current demonstration</strong><p>Follow a prepared company scenario from a business question to research, a strategic choice, a plan and a review. <a href="#stage" style={{color:"inherit",textDecoration:"underline"}}>See the development status and research evidence →</a></p></div>
         </div>
@@ -363,7 +363,7 @@ export default function StartupEnglish() {
             <div className="eyebrow">06 · CURRENT DEVELOPMENT STAGE</div>
             <h2>What exists today — and what is still being built.</h2>
             <p>
-              Marketing Studio is not presented as a finished SaaS platform. The current work combines documented methods, algorithmic and spreadsheet-based instruments, manually guided research experiments, specifications and a demonstration prototype.
+              The current evidence and next milestones are distinguished below.
             </p>
           </div>
           <div className="en-stage-grid">
@@ -423,7 +423,7 @@ export default function StartupEnglish() {
               <h2>Help test professional marketing tools against real SME challenges.</h2>
             </div>
             <p>
-              We are interested in speaking with business owners, SME managers, marketing professionals, consultants and potential technology partners. The next validation stage aims to interview 20 SMEs, implement one integrated workflow and test it with 3–5 pilot firms. We will compare decision quality and human effort against alternatives, test the impact of changed evidence and assess willingness to pay. These are planned targets, not achieved results.
+              We are interested in speaking with business owners, SME managers, marketing professionals, consultants and potential technology partners. The next validation stage targets 20 SME interviews and 3–5 pilot firms, using the planned integrated workflow. Comparative evaluation will include changed-evidence scenarios and willingness to pay.
             </p>
           </div>
           <div className="en-pilot-grid">
@@ -431,7 +431,7 @@ export default function StartupEnglish() {
             <article><span>02 / PROFESSIONALS</span><h3>For marketers and consultants</h3><p>Review the methodology, challenge the analytical logic and identify what would be needed for professional use.</p><a href="mailto:vladimir.v.shashkov@gmail.com?subject=Marketing%20Studio%20-%20Professional%20feedback">Share professional feedback →</a></article>
             <article><span>03 / PARTNERS</span><h3>For ecosystem and technology partners</h3><p>Explore collaboration around product development, access to SMEs, research and market validation.</p><a href="mailto:vladimir.v.shashkov@gmail.com?subject=Marketing%20Studio%20-%20Partnership">Explore collaboration →</a></article>
           </div>
-          <div className="en-company-book" id="research-collaboration" style={{marginTop:28,scrollMarginTop:24}}><strong>Professional &amp; research collaboration</strong><p>Marketing Studio welcomes independent assessment of its proposed innovation, methodological research, technical collaboration and validation of user and economic value. We are open to dialogue with the scientific, professional, technology and entrepreneurial communities. For an initial assessment, we welcome requests for selected methodological operation specifications, research examples and technical demonstration materials, alongside a discussion of the innovation hypothesis and validation plan. <a href="mailto:vladimir.v.shashkov@gmail.com?subject=Marketing%20Studio%20-%20Research%20collaboration">Discuss research and expert collaboration →</a></p><p><a href="mailto:vladimir.v.shashkov@gmail.com?subject=Marketing%20Studio%20-%20Expert%20review%20materials">Request materials for expert review →</a></p></div>
+          <div className="en-company-book" id="research-collaboration" style={{marginTop:28,scrollMarginTop:24}}><strong>Professional &amp; research collaboration</strong><p>We welcome independent assessment and research, methodological and technical collaboration with the scientific, professional, technology and entrepreneurial communities. Selected methodological operation specifications, research examples and technical demonstration materials are available for initial expert discussion.</p><p><a href="mailto:vladimir.v.shashkov@gmail.com?subject=Marketing%20Studio%20-%20Research%20collaboration">Discuss research and expert collaboration →</a></p><p><a href="mailto:vladimir.v.shashkov@gmail.com?subject=Marketing%20Studio%20-%20Expert%20review%20materials">Request materials for expert review →</a></p></div>
           <div className="en-pilot-footer">
             <strong>Start with one real business question.</strong>
             <span>Direct contact with the founder · No purchase commitment</span>
