@@ -243,53 +243,59 @@ export default function StartupEnglish() {
             <div className="eyebrow">MASTER v1.5 · DOCUMENTED METHODOLOGY</div>
             <h3 id="ms-master-route-title" style={{margin:"8px 0 10px",fontSize:"clamp(19px, 2.2vw, 26px)"}}>A dependency graph, not a fixed sequence</h3>
             <p style={{margin:"0 0 14px",lineHeight:1.6}}>Example: a company wants to make a credible promise that distinguishes its offer from alternatives. Each operation has defined inputs, a method, an output, acceptance criteria and a next step or return point.</p>
-            <svg className="ms-master-wide" viewBox="0 0 860 360" role="img" aria-labelledby="ms-master-svg-title ms-master-svg-desc">
-              <title id="ms-master-svg-title">MASTER professional route with research inputs, G1, G2 and G3 and targeted returns</title>
-              <desc id="ms-master-svg-desc">Research into company, market, customers and competitors informs product and customer outcome, ideal customer and job to be done, customer value and differentiation, and unique selling proposition and proof. G1 checks product and job fit, G2 checks significance and feasibility, and G3 checks evidence. Insufficient grounds require review of the affected operation.</desc>
+            <svg className="ms-master-wide" viewBox="0 0 860 344" role="img" aria-labelledby="ms-master-svg-title ms-master-svg-desc">
+              <title id="ms-master-svg-title">MASTER illustrative route with G1, G2 and G3 acceptance checks</title>
+              <desc id="ms-master-svg-desc">Company, market, customer and competitor evidence informs the route. Product outcome and customer need are checked at G1 before use in the value and differentiation work. G2 checks significance and feasibility before the promise and proof work. G3 checks evidence before an offer and market test. Each gate has a pass path and a targeted return to the affected operation or evidence, shown as an example rather than a universal sequence.</desc>
               <defs>
-                <marker id="ms-master-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#286e52"/></marker>
-                <marker id="ms-master-return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#a87532"/></marker>
+                <marker id="ms-master-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#286e52"/></marker>
+                <marker id="ms-master-return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#a87532"/></marker>
               </defs>
               <g fontFamily="inherit">
-                <text x="20" y="19" fontSize="11" fontWeight="700" letterSpacing="1.1" fill="#476555">RESEARCH INPUTS</text>
-                {["Company","Market","Customers","Competitors"].map((label,i)=><g key={label}><rect x={20+i*210} y="29" width="190" height="38" rx="7" fill="#e8f0e9" stroke="#b6cdbb"/><text x={115+i*210} y="53" fontSize="14" fontWeight="600" textAnchor="middle" fill="#214b39">{label}</text><path d={`M ${115+i*210} 67 V 87`} fill="none" stroke="#719b83" strokeWidth="1.5" strokeDasharray="4 4"/></g>)}
-                <path d="M 115 87 H 745 M 115 87 V 119 M 325 87 V 119 M 535 87 V 119 M 745 87 V 119" fill="none" stroke="#719b83" strokeWidth="1.5" strokeDasharray="4 4"/>
-                <text x="20" y="110" fontSize="11" fontWeight="700" letterSpacing="1.1" fill="#476555">ILLUSTRATIVE OPERATIONAL ROUTE</text>
+                <text x="20" y="17" fontSize="11" fontWeight="700" letterSpacing="1.1" fill="#476555">RESEARCH INPUTS</text>
+                {["Company","Market","Customers","Competitors"].map((label,i)=><g key={label}><rect x={20+i*210} y="27" width="190" height="34" rx="7" fill="#e8f0e9" stroke="#b6cdbb"/><text x={115+i*210} y="49" fontSize="13" fontWeight="600" textAnchor="middle" fill="#214b39">{label}</text><path d={`M ${115+i*210} 61 V 78`} fill="none" stroke="#719b83" strokeWidth="1.4" strokeDasharray="4 4"/></g>)}
+                <path d="M115 78 H745 M145 78 V116 M430 78 V116 M715 78 V116" fill="none" stroke="#719b83" strokeWidth="1.4" strokeDasharray="4 4"/>
+                <text x="20" y="105" fontSize="11" fontWeight="700" letterSpacing="1.1" fill="#476555">EXAMPLE OF CONTROLLED USE OF RESULTS</text>
                 {[
-                  ["Product / outcome","What the customer receives"],
-                  ["ICP / JTBD","Customer and buying need"],
-                  ["CVP / differentiation","Value and alternatives"],
-                  ["USP / Proof Points","Promise and evidence"]
-                ].map(([label,sub],i)=><g key={label}><rect x={20+i*210} y="122" width="190" height="56" rx="8" fill="#e8f0e9" stroke="#8fb39b"/><text x={115+i*210} y="145" fontSize="14" fontWeight="700" textAnchor="middle" fill="#153c2d">{label}</text><text x={115+i*210} y="163" fontSize="11" textAnchor="middle" fill="#425f50">{sub}</text></g>)}
-                <path d="M 210 150 H 229 M 420 150 H 439 M 630 150 H 649" stroke="#286e52" strokeWidth="2" fill="none" markerEnd="url(#ms-master-arrow)"/>
-                {[
-                  ["G1","Product–Job Fit",325],
-                  ["G2","Significance & feasibility",535],
-                  ["G3","Evidence",745]
-                ].map(([label,sub,x])=><g key={label}><path d={`M ${x} 178 V 194`} stroke="#286e52" strokeWidth="1.8"/><path d={`M ${x} 194 l 34 22 -34 22 -34 -22 z`} fill="#fff3dc" stroke="#b78a4b" strokeWidth="1.5"/><text x={x} y="220" textAnchor="middle" fontSize="13" fontWeight="700" fill="#78501d">{label}</text><text x={x} y="255" textAnchor="middle" fontSize="11.5" fill="#78501d">{sub}</text></g>)}
-                <path d="M 291 216 H 115 V 180 M 501 216 H 430 V 195 H 385 V 180 M 711 216 H 620 V 273 H 535 V 259" fill="none" stroke="#a87532" strokeWidth="1.7" strokeDasharray="5 4" markerEnd="url(#ms-master-return)"/>
-                <text x="160" y="208" fontSize="10.5" fill="#78501d">return</text><text x="438" y="208" fontSize="10.5" fill="#78501d">return</text><text x="632" y="266" fontSize="10.5" fill="#78501d">return</text>
-                <path d="M 745 260 V 281" stroke="#286e52" strokeWidth="1.8" markerEnd="url(#ms-master-arrow)"/>
-                <rect x="615" y="286" width="225" height="38" rx="7" fill="#e8f0e9" stroke="#8fb39b"/><text x="727.5" y="310" textAnchor="middle" fontSize="12" fontWeight="600" fill="#214b39">Offer and market test</text>
-                <path d="M 20 342 H 47" stroke="#286e52" strokeWidth="2" markerEnd="url(#ms-master-arrow)"/><text x="55" y="346" fontSize="11.5" fill="#425f50">Dependencies / transitions</text>
-                <path d="M 280 342 H 308" stroke="#a87532" strokeWidth="1.7" strokeDasharray="5 4" markerEnd="url(#ms-master-return)"/><text x="316" y="346" fontSize="11.5" fill="#72501f">Targeted return when criteria are not met</text>
+                  ["Product / outcome + ICP / JTBD","Customer outcome and buying need","G1","Product–Job Fit"],
+                  ["CVP / differentiation","Value and competing alternatives","G2","Significance & feasibility"],
+                  ["USP / Proof Points","Promise and supporting evidence","G3","Evidence"]
+                ].map(([label,sub,gate,check],i)=>{const x=145+i*285;return <g key={gate}>
+                  <rect x={x-125} y="120" width="250" height="62" rx="8" fill="#e8f0e9" stroke="#8fb39b"/>
+                  <text x={x} y="145" fontSize="13.5" fontWeight="700" textAnchor="middle" fill="#153c2d">{label}</text>
+                  <text x={x} y="164" fontSize="11.5" textAnchor="middle" fill="#425f50">{sub}</text>
+                  <path d={`M ${x} 182 V 194`} stroke="#286e52" strokeWidth="1.8" fill="none" markerEnd="url(#ms-master-arrow)"/>
+                  <path d={`M ${x} 196 l38 22 -38 22 -38 -22 Z`} fill="#fff3dc" stroke="#b78a4b" strokeWidth="1.5"/>
+                  <text x={x} y="222" textAnchor="middle" fontSize="13" fontWeight="700" fill="#78501d">{gate}</text>
+                  <text x={x} y="257" textAnchor="middle" fontSize="11.5" fill="#78501d">{check}</text>
+                  <path d={`M ${x-38} 218 H ${x-94} V 183`} fill="none" stroke="#a87532" strokeWidth="1.7" strokeDasharray="5 4" markerEnd="url(#ms-master-return)"/>
+                  <text x={x-67} y="209" textAnchor="middle" fontSize="10" fill="#78501d">NOT MET</text>
+                </g>})}
+                <path d="M183 218 H282 V151 H303" fill="none" stroke="#286e52" strokeWidth="2" markerEnd="url(#ms-master-arrow)"/>
+                <text x="229" y="209" fontSize="10.5" fontWeight="700" fill="#286e52">PASS</text>
+                <path d="M468 218 H567 V151 H588" fill="none" stroke="#286e52" strokeWidth="2" markerEnd="url(#ms-master-arrow)"/>
+                <text x="514" y="209" fontSize="10.5" fontWeight="700" fill="#286e52">PASS</text>
+                <path d="M753 218 H825 V277 H715 V282" fill="none" stroke="#286e52" strokeWidth="2" markerEnd="url(#ms-master-arrow)"/>
+                <text x="774" y="209" fontSize="10.5" fontWeight="700" fill="#286e52">PASS</text>
+                <rect x="590" y="286" width="250" height="36" rx="7" fill="#e8f0e9" stroke="#8fb39b"/>
+                <text x="715" y="309" textAnchor="middle" fontSize="12.5" fontWeight="600" fill="#214b39">Offer and market test</text>
+                <path d="M20 283 H47" stroke="#286e52" strokeWidth="2" markerEnd="url(#ms-master-arrow)"/><text x="55" y="287" fontSize="11.5" fill="#425f50">Accepted result may be used in subsequent work</text>
+                <path d="M20 306 H47" stroke="#a87532" strokeWidth="1.7" strokeDasharray="5 4" markerEnd="url(#ms-master-return)"/><text x="55" y="310" fontSize="11.5" fill="#72501f">Return to the affected operation or evidence</text>
               </g>
             </svg>
             <div className="ms-master-narrow">
               <div className="ms-route-step"><strong>Research inputs</strong><small>Company · Market · Customers · Competitors</small></div>
               <div style={{textAlign:"center",color:"#286e52",padding:"6px 0"}} aria-hidden="true">↓</div>
-              <div className="ms-route-step"><strong>Product / outcome</strong><small>What the customer receives</small></div>
-              <div style={{textAlign:"center",color:"#286e52",padding:"6px 0"}} aria-hidden="true">↓</div>
-              <div className="ms-route-step"><strong>ICP / JTBD</strong><small>Customer and buying need</small></div>
-              <div className="ms-route-gate"><strong>◇ G1 · Product–Job Fit</strong></div>
-              <div className="ms-route-return">If criteria are not met: review the product or customer need.</div>
-              <div className="ms-route-step"><strong>CVP / differentiation</strong><small>Value and competing alternatives</small></div>
-              <div className="ms-route-gate"><strong>◇ G2 · Significance and feasibility</strong></div>
-              <div className="ms-route-return">If criteria are not met: return to the affected value or customer definition.</div>
-              <div className="ms-route-step"><strong>USP / Proof Points</strong><small>Promise and supporting evidence</small></div>
-              <div className="ms-route-gate"><strong>◇ G3 · Evidence</strong></div>
-              <div className="ms-route-return">If criteria are not met: revisit the affected operation, qualify the claim or collect evidence.</div>
-              <div className="ms-route-step"><strong>Criteria met: offer and market test</strong></div>
+              {[
+                ["Product / outcome + ICP / JTBD","Customer outcome and buying need","G1 · Product–Job Fit","Review the product, customer need or supporting evidence."],
+                ["CVP / differentiation","Value and competing alternatives","G2 · Significance and feasibility","Revisit the affected value or customer definition."],
+                ["USP / Proof Points","Promise and supporting evidence","G3 · Evidence","Revisit the affected operation, qualify the claim or collect evidence."]
+              ].map(([label,sub,gate,returnText])=><div key={gate}>
+                <div className="ms-route-step"><strong>{label}</strong><small>{sub}</small></div>
+                <div className="ms-route-gate"><strong>◇ {gate}</strong></div>
+                <div className="ms-route-return"><strong>NOT MET ↶</strong> {returnText}</div>
+                <div style={{textAlign:"center",color:"#286e52",padding:"4px 0 10px",fontSize:".82rem",fontWeight:700}}>PASS ↓</div>
+              </div>)}
+              <div className="ms-route-step"><strong>Offer and market test</strong></div>
             </div>
             <figcaption style={{fontSize:".85rem",color:"#425f50",lineHeight:1.6,marginTop:12}}>ICP: ideal customer profile · JTBD: job to be done · CVP: customer value proposition · USP: unique selling proposition. Simplified public extract from MASTER v1.5. Research may run in parallel or be repeated; the return point depends on the cause of the failed check. This illustrates documented methodological rules, not a completed client project or a validated autonomous execution engine.</figcaption>
           </figure>
@@ -381,6 +387,32 @@ export default function StartupEnglish() {
           </div>
           <div className="en-cycle-line">STRATEGY <i>→</i> ANNUAL PLAN <i>→</i> BUDGET <i>→</i> MANAGEMENT &amp; CONTROL <i>→</i> REVIEW</div>
           <div className="en-company-book"><strong>Connected management decisions</strong><p>A strategic choice informs initiatives; initiatives inform annual actions and their resource requirements; actual results can trigger a review of earlier decisions. The proposed data architecture is designed to preserve the identity and grounds of these decisions across the instruments. The demonstration includes limited structured handoffs, checks of saved input snapshots and a manual revision request. The complete integrated management system remains under development.</p></div>
+          <figure className="en-company-book" aria-labelledby="ms-strategy-example-title" style={{margin:"18px 0 0",padding:"clamp(14px, 2.5vw, 24px)",minWidth:0}}>
+            <div className="eyebrow">STRATEGY CREATION TOOL v1.4.1 · DOCUMENTED METHOD</div>
+            <h3 id="ms-strategy-example-title" style={{margin:"8px 0",fontSize:"clamp(19px, 2.2vw, 25px)"}}>From provisional decisions to an agreed strategy</h3>
+            <p>Seven working blocks and eight professional checks. This extract shows why preliminary choices are not treated as final decisions.</p>
+            <div style={{display:"grid",gap:8,maxWidth:760,margin:"14px auto",textAlign:"center",fontSize:".92rem"}}>
+              <div style={{padding:10,border:"1px solid #b6cdbb",background:"#edf4ed",borderRadius:7}}><strong>Business objective · Evidence · Assumptions</strong><div>Candidate choices: segment, value, advantage and growth</div></div>
+              <div aria-hidden="true" style={{color:"#286e52"}}>↓</div>
+              <div style={{display:"grid",gridTemplateColumns:"repeat(3,minmax(0,1fr))",gap:6}}>{["S-A","S-B","S-C"].map(label=><div key={label} style={{padding:"8px 3px",background:"#edf4ed",border:"1px solid #b6cdbb",borderRadius:6}}><strong>{label}</strong><div>Alternative</div></div>)}</div>
+              <div aria-hidden="true" style={{color:"#286e52"}}>↓</div>
+              <div style={{padding:10,background:"#fff5e5",border:"1px solid #b78a4b",borderRadius:7,color:"#78501d"}}><strong>◇ Common evaluation &amp; strategic choice</strong><div>Evidence, strategic coherence, economics, risks and feasibility; no automatic sum of scores</div></div>
+              <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(210px,100%),1fr))",gap:8}}>
+                <div style={{border:"1px solid #b78a4b",borderRadius:6,padding:10,color:"#78501d"}}><strong>↶ Reconsider</strong><div>Revisit assumptions, provisional choices or alternatives if grounds are inadequate.</div></div>
+                <div style={{border:"1px solid #8fb39b",borderRadius:6,padding:10,color:"#214b39"}}><strong>↓ Management choice</strong><div>Record rationale, rejected alternatives and explicit non-choices.</div></div>
+              </div>
+              <div style={{color:"#286e52",fontWeight:600}}>From the chosen strategy ↓</div>
+              <div style={{padding:10,background:"#fff5e5",border:"1px solid #b78a4b",borderRadius:7,color:"#78501d"}}><strong>◇ Initiative Gate</strong><div>Fit, expected effect, resources, economics and evidence</div></div>
+              <div style={{display:"grid",gridTemplateColumns:"repeat(3,minmax(0,1fr))",gap:6}}>
+                { [["APPROVE","Continue","#214b39"],["HOLD","Resolve","#78501d"],["REJECT","Exclude","#973e36"]].map(([label,detail,color])=><div key={label} style={{border:"1px solid #cbd8cd",borderRadius:6,padding:"8px 3px",color}}><strong>{label}</strong><div>{detail}</div></div>) }
+              </div>
+              <div style={{color:"#286e52",fontWeight:600}}>Approved initiatives only ↓</div>
+              <div style={{padding:10,border:"1px solid #b6cdbb",borderRadius:7,background:"#edf4ed"}}><strong>Portfolio economics · KPI chain · Assumption re-test</strong><div>If critical assumptions fail, reconsider the affected choice.</div></div>
+              <div aria-hidden="true" style={{color:"#286e52"}}>↓</div>
+              <div style={{padding:10,border:"1px solid #8fb39b",borderRadius:7,background:"#edf4ed"}}><strong>Strategy summary → Annual Plan</strong><div>Initiatives, KPIs, targets, timing and decision grounds</div></div>
+            </div>
+            <figcaption style={{fontSize:".85rem",color:"#425f50",lineHeight:1.6}}>Public visual extract from the documented v1.4.1 Final Candidate workbook. The method synthesises established strategic marketing frameworks; the diagram illustrates their organisation and checks, not a validated autonomous strategic decision engine. The interactive demonstration uses prepared company data and limited structured handoffs.</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -410,6 +442,25 @@ export default function StartupEnglish() {
           <p className="en-evidence-note">
             A product catalogue does not prove sales. A project reference does not automatically establish who purchased the product. A hypothesis is not presented as a fact. Important findings should remain traceable to their sources and dates.
           </p>
+          <div className="en-company-book" style={{marginTop:18}}>
+            <div className="eyebrow">RESEARCH HARNESS · TWO DISTINCT CHECKS</div>
+            <h3 style={{margin:"8px 0 12px",fontSize:"clamp(19px, 2.2vw, 25px)"}}>When is research sufficient, and when may a result be accepted?</h3>
+            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(250px,100%),1fr))",gap:12}}>
+              <div style={{padding:14,border:"1px solid #b78a4b",borderRadius:7,background:"#fffaf0",minWidth:0}}>
+                <strong style={{color:"#78501d"}}>◇ STOP · documented research rule</strong>
+                <p>Understand the business and decision boundary, search distinct competitive mechanisms, challenge omissions and test decision stability. Eleven documented criteria govern whether stopping is authorised.</p>
+                <p><strong>Criteria met:</strong> stop with explicit limitations. <strong>Not met:</strong> address the affected evidence gap or report insufficiency. Finding more names alone does not determine whether research is complete.</p>
+                <small>Production Harness v1.1 candidate; formal convergence validation incomplete.</small>
+              </div>
+              <div style={{padding:14,border:"1px solid #8fb39b",borderRadius:7,background:"#edf4ed",minWidth:0}}>
+                <strong style={{color:"#214b39"}}>ACCEPT · observed offline test</strong>
+                <p><strong>Test condition:</strong> a critical source was explicitly marked unread, while an ACCEPT result was forced in the test.</p>
+                <p><strong>Observed result:</strong> the workflow blocked unconditional acceptance.</p>
+                <small>PILOT01 source-reading implementation report. Bounded technical test, not validation of the complete research workflow or STOP mechanism.</small>
+              </div>
+            </div>
+            <p style={{marginTop:12}}>The documented competitive business-research report template v10.0 carries significant findings into decision-oriented conclusions through shared evidence IDs, source dates, evidence status and explicit unknowns. The template and execution reports are available for independent review on request.</p>
+          </div>
         </div>
       </section>
 
