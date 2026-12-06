@@ -98,7 +98,7 @@ export default function StartupEnglish() {
             <div className="hero-mission">Professional marketing should not be a privilege of large companies.</div>
             <h1>Give a small business access to the work of a professional marketing team.</h1>
             <p className="en-overview-intro">Marketing Studio is developing a B2B software system to help SME owners obtain professional marketing results without having to define the specialist task or method in advance.</p>
-            <p className="en-overview-innovation"><strong>Our innovation hypothesis:</strong> a different way to determine, perform and check professional marketing work, retain its evidence and connect subsequent decisions. A formalised model of marketing and professional operation rules are intended to govern the use of AI in this process.</p>
+            <p className="en-overview-innovation"><strong>Our innovation hypothesis:</strong> reorganising professional marketing work so that a software system can determine what work an SME needs, govern its AI-assisted execution through professional methods and evidence checks, and preserve the grounds of results for selective review when information changes. The aim is to reduce the need for prior marketing expertise without simplifying the profession itself.</p>
             <div className="en-overview-actions">
               <a className="en-review-primary" href="#research-collaboration">Independent expert assessment <span aria-hidden="true">→</span></a>
               <a className="en-review-secondary" href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Explore interactive demo <span aria-hidden="true">↗︎</span></a>
