@@ -143,7 +143,7 @@ export default function StartupEnglish() {
             <div className="hero-proof">
               <span>DEVELOPMENT STATUS</span>
               <strong>
-                Documented methodology, research protocols, algorithmic and spreadsheet-based tools, and an interactive demonstration prototype exist. An integrated software product with live AI has not yet been implemented.
+                Documented methodology, research protocols, algorithmic and spreadsheet-based tools, and an interactive demonstration prototype exist. AI integration is underway in a separate experimental research runtime; the full integrated product is not yet complete.
               </strong>
             </div>
           </div>
@@ -368,8 +368,8 @@ export default function StartupEnglish() {
           </div>
           <div className="en-stage-grid">
             <article><span className="en-stage-mark">01</span><h3>Methodological foundations</h3><p>Marketing Map, MASTER, documented research protocols, strategy, annual planning and budget methodologies and spreadsheet-based instruments. A web self-assessment demonstration illustrates predefined routes.</p><b>Developed / documented</b></article>
-            <article><span className="en-stage-mark">02</span><h3>Research and analytical experiments</h3><p>Ten simulated cases tested the methodology. Manually guided research experiments using real company information revealed evidence gaps; these were not tests of autonomous Research Harness software. An independent industrial B2B marketing expert reviewed research outputs and product concepts; feedback informed improvements.</p><b>Developed / tested experimentally</b></article>
-            <article><span className="en-stage-mark">03</span><h3>Integrated product</h3><p>The next engineering milestone is one bounded workflow connecting professional research, explicit evidence checks and reusable company knowledge. Broader integration follows validation.</p><b>Planned implementation</b></article>
+            <article><span className="en-stage-mark">02</span><h3>Research and analytical experiments</h3><p>Ten simulated cases tested the methodology. Manually guided research experiments using real company information revealed evidence gaps; these are distinct from the experimental AI runtime tests. An independent industrial B2B marketing expert reviewed research outputs and product concepts; feedback informed improvements.</p><b>Developed / tested experimentally</b></article>
+            <article><span className="en-stage-mark">03</span><h3>AI integration and runtime development</h3><p>An experimental Research Harness runtime connects model calls, agent orchestration, web search and source reading, with persistent research records and validation rules. Offline checks and a partial live company-research run have been completed; the live run stopped at a model-call timeout before final review. The next milestone is a complete, validated workflow connecting research, evidence checks and reusable company knowledge.</p><b>Experimental implementation / integration in progress</b></article>
             <article><span className="en-stage-mark">04</span><h3>Commercial validation</h3><p>Customer discovery, pilot testing, willingness-to-pay research and refinement of the business model with SMEs.</p><b>Next validation stage</b></article>
           </div>
           <div className="en-company-book"><strong>Research informs the design</strong><p>Manually guided competitive research exposed missed competitors, late discovery of relevant product records, differences between search paths and persistent errors. These observations motivate proposed coverage checks, adaptive search, evidence tracking and independent verification. They are diagnostic findings, not performance benchmarks for an autonomous product.</p></div>
