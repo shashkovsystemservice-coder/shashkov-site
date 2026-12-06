@@ -35,21 +35,21 @@ const managementTools = [
     question: "Where should the company compete, and how?",
     detail: "Assess the business situation, markets, customers, value, positioning and strategic alternatives before choosing priorities.",
     result: "A reasoned strategic direction, priorities and initiatives.",
-    stage: "Separate tool developed; automated integration is pending.",
+    stage: "Documented methodology and spreadsheet-based instrument; software implementation and integration are pending.",
   },
   {
     name: "Annual plan",
     question: "What must happen during the year?",
     detail: "Translate strategic choices into objectives, initiatives, activities, responsibilities, timing, resources and measurable outcomes.",
     result: "An annual programme connected to strategic priorities.",
-    stage: "Separate tool developed; automated integration is pending.",
+    stage: "Documented methodology and spreadsheet-based instrument; software implementation and integration are pending.",
   },
   {
     name: "Budget",
     question: "What resources will the plan require?",
     detail: "Connect planned activities with quantities, costs, internal capacity, external spending and financial constraints.",
     result: "A resource plan and budget linked to activities.",
-    stage: "Separate budget tool developed; selected calculations tested. Integration is pending.",
+    stage: "Spreadsheet-based budget instrument; selected calculations tested. Integrated software implementation is pending.",
   },
   {
     name: "Management & control",
@@ -79,6 +79,7 @@ export default function StartupEnglish() {
           <div className="nav-end">
             <div className="links">
               <a href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Interactive demo ↗</a>
+              <a href="#innovation">Innovation</a>
               <a href="#architecture">Product</a>
               <a href="#map">Marketing Map</a>
               <a href="#management">Management</a>
@@ -115,7 +116,7 @@ export default function StartupEnglish() {
 
           <div className="new-status">
             <span className="new-status-dot" aria-hidden="true" />
-            TECHNOLOGY PROJECT IN DEVELOPMENT · OPEN TO PILOT COLLABORATION
+            PRE-SEED TECHNOLOGY PROJECT · OPEN TO PROFESSIONAL COLLABORATION
           </div>
 
           <div className="editorial-head">
@@ -139,12 +140,30 @@ export default function StartupEnglish() {
             <div className="hero-proof">
               <span>DEVELOPMENT STATUS</span>
               <strong>
-                Methodologies, research standards, structured tools and experimental prototypes exist. The fully integrated software platform is not yet operational.
+                Documented methodology, research protocols, algorithmic and spreadsheet-based tools, and an interactive demonstration prototype exist. An integrated software product with live AI has not yet been implemented.
               </strong>
             </div>
           </div>
         </div>
       </header>
+
+      <section className="startup-section en-evidence-section" id="innovation">
+        <div className="wrap">
+          <div className="sectionhead">
+            <div className="eyebrow">INNOVATION &amp; RESEARCH FOUNDATIONS</div>
+            <h2>Do not simplify the profession. Simplify access.</h2>
+            <p>Access to expertise, information and digital tools is not the same as access to a professionally organised process. Our research question is whether formalised marketing methods, AI and explicit validation rules can make that process more accessible and reusable for SMEs.</p>
+          </div>
+          <div className="en-stage-grid">
+            <article><span className="en-stage-mark">01</span><h3>Access to professional expertise</h3><p>Specialists and consultants bring contextual judgement. Smaller firms may struggle to access the breadth of expertise they need; cost and uncertain benefits can discourage external advice. Marketing Studio proposes reusable professional methods and a business-question entry point.</p><a href="https://doi.org/10.1177/0263774X16665362" target="_blank" rel="noopener noreferrer">Mole, North &amp; Baldock (2017) ↗</a></article>
+            <article><span className="en-stage-mark">02</span><h3>From tools to professional work</h3><p>Specialised platforms provide valuable data and functions. Research on small B2B firms identifies resource and competence barriers to digital marketing. Our proposed approach organises applicable methods around the business problem and connects their outputs.</p><a href="https://doi.org/10.1016/j.indmarman.2022.01.022" target="_blank" rel="noopener noreferrer">Setkute &amp; Dibb (2022) ↗</a></article>
+            <article><span className="en-stage-mark">03</span><h3>Transparent professional collaboration</h3><p>External providers bring expertise, but information asymmetry and different expectations can complicate outsourcing relationships. Our proposed method and evidence records are designed to help owners understand, challenge and approve results.</p><a href="https://doi.org/10.1177/14413582241303978" target="_blank" rel="noopener noreferrer">Digital marketing outsourcing research (2024) ↗</a></article>
+            <article><span className="en-stage-mark">04</span><h3>Methodology-governed AI</h3><p>General AI and agent workflows offer substantial capabilities. Research identifies variation in performance across professional tasks, including complex marketing reasoning. Our hypothesis is to govern AI-assisted work through explicit methods, evidence requirements and decision dependencies.</p><div><a href="https://doi.org/10.1016/j.ijresmar.2026.09.006" target="_blank" rel="noopener noreferrer">Burke, Matthe &amp; Leykin (2026) ↗</a><br/><a href="https://doi.org/10.1287/orsc.2025.21838" target="_blank" rel="noopener noreferrer">Dell’Acqua et al. ↗</a></div></article>
+          </div>
+          <div className="en-company-book"><strong>Where we propose to innovate</strong><p>In the service and user experience, by starting from a business need; in the professional process, by formalising applicable work and quality criteria; and in technology, by designing an executable, company-specific system of methods, evidence and decisions. The economic hypothesis is repeatable delivery at a viable total cost. These studies substantiate the problem, not the superiority of Marketing Studio.</p></div>
+          <div className="en-company-book"><strong>Beyond generic AI and isolated tools</strong><p>Integrated products such as <a href="https://maps-intelligence.com/en" target="_blank" rel="noopener noreferrer">MAPS Intelligence</a> and <a href="https://brandchef.ai/" target="_blank" rel="noopener noreferrer">BrandChef</a> already address related needs. Our differentiation hypothesis must be tested against such products, strong AI workflows and professional services on the same tasks: accepted quality, evidence coverage, selective revision, user effort and full delivery cost.</p></div>
+        </div>
+      </section>
 
       <section className="startup-section en-architecture" id="architecture">
         <div className="wrap">
@@ -184,10 +203,16 @@ export default function StartupEnglish() {
               <div className="en-output"><strong>Output</strong><span>Management decisions and plans connected to the same company model and supporting evidence.</span></div>
             </article>
           </div>
+          <div className="en-stage-grid" style={{marginTop:22}}>
+            <article><span className="en-stage-mark">01</span><h3>Method-to-Evidence</h3><p>Professional operation contracts specify applicability, inputs, methods, outputs and evidence criteria. The proposed runtime selects and composes work, requests missing evidence and returns to unmet prerequisites rather than forcing a conclusion.</p><b>Methodological design</b></article>
+            <article><span className="en-stage-mark">02</span><h3>Decision Dependency &amp; Revision</h3><p>Marketing State is intended to retain company facts, hypotheses, evidence and decisions with explicit relationships. Changed evidence should flag affected decisions for review while preserving valid independent work.</p><b>Target mechanism</b></article>
+            <article><span className="en-stage-mark">03</span><h3>Progressive Professional Disclosure</h3><p>Owners can seek a result or learn through their own business work. Optional access to methods, evidence and decision grounds is designed to support understanding without making a marketing course a prerequisite.</p><b>User experience hypothesis</b></article>
+            <article><span className="en-stage-mark">04</span><h3>Methodology, AI, software and human judgement</h3><p>The professional domain model and operation rules are intended to guide AI independently of a particular language model. Software coordinates checks and state; AI assists intellectual operations; people provide context and approve decisions.</p><b>Proposed execution architecture</b></article>
+          </div>
           <div className="en-architecture-note">
             <strong>MASTER · the methodological core</strong>
             <p>
-              MASTER defines 21 professional operations with inputs, dependencies and quality gates. The planned execution engine will select relevant work, track facts, hypotheses and evidence, withhold unsupported conclusions and identify dependent decisions for review when evidence changes. The integrated engine is not yet operational.
+              The current MASTER draft documents 21 professional operations with inputs, dependencies and quality gates. The planned execution engine will select relevant work, track facts, hypotheses and evidence, withhold unsupported conclusions and identify dependent decisions for review when evidence changes. The integrated engine is not yet operational.
             </p>
           </div>
         </div>
@@ -262,7 +287,7 @@ export default function StartupEnglish() {
             <h2>Start with a business question or a self-assessment.</h2>
             <p>The working web self-assessment prototype guides initial checks through five business scenarios or a general review of 13 marketing areas. It uses predefined routes and questions, not automated verification of external evidence. The separate research, strategy, annual planning and budget tools illustrate the components to be integrated during the next development stage.</p>
           </div>
-          <div className="en-architecture-note"><strong>Current product status</strong><p>The existing components are preliminary tools and prototypes. The integrated software platform is not yet operational.</p></div>
+          <div className="en-architecture-note"><strong>Current product status</strong><p>The research protocols and management instruments are methodological and algorithmic assets, including spreadsheets. The interactive demo illustrates the intended workflow; it is not an integrated MVP.</p></div>
         </div>
       </section>
 
@@ -316,19 +341,20 @@ export default function StartupEnglish() {
             <div className="eyebrow">06 · CURRENT DEVELOPMENT STAGE</div>
             <h2>What exists today — and what is still being built.</h2>
             <p>
-              Marketing Studio is not presented as a finished SaaS platform. The current work combines methodological assets, research experiments, specifications and early software components.
+              Marketing Studio is not presented as a finished SaaS platform. The current work combines documented methods, algorithmic and spreadsheet-based instruments, manually guided research experiments, specifications and a demonstration prototype.
             </p>
           </div>
           <div className="en-stage-grid">
-            <article><span className="en-stage-mark">01</span><h3>Methodological foundations</h3><p>Marketing Map, MASTER, separate strategy, annual planning and budget tools, and a working web self-assessment prototype. Technical audits verified selected calculations and identified integration gaps.</p><b>Developed / documented</b></article>
-            <article><span className="en-stage-mark">02</span><h3>Research and analytical experiments</h3><p>Ten simulated cases tested the methodology. Research Harness experiments on real companies revealed evidence gaps. An independent industrial B2B marketing expert reviewed research outputs and product concepts; feedback informed improvements.</p><b>Developed / tested experimentally</b></article>
+            <article><span className="en-stage-mark">01</span><h3>Methodological foundations</h3><p>Marketing Map, MASTER, documented research protocols, strategy, annual planning and budget methodologies and spreadsheet-based instruments. A web self-assessment demonstration illustrates predefined routes.</p><b>Developed / documented</b></article>
+            <article><span className="en-stage-mark">02</span><h3>Research and analytical experiments</h3><p>Ten simulated cases tested the methodology. Manually guided research experiments using real company information revealed evidence gaps; these were not tests of autonomous Research Harness software. An independent industrial B2B marketing expert reviewed research outputs and product concepts; feedback informed improvements.</p><b>Developed / tested experimentally</b></article>
             <article><span className="en-stage-mark">03</span><h3>Integrated product</h3><p>Connecting research, Marketing Map and management tools into one company-specific workflow, with reusable data and consistent decisions.</p><b>In development</b></article>
             <article><span className="en-stage-mark">04</span><h3>Commercial validation</h3><p>Customer discovery, pilot testing, willingness-to-pay research and refinement of the business model with SMEs.</p><b>Next validation stage</b></article>
           </div>
+          <div className="en-company-book"><strong>A bounded technical demonstration</strong><p>In a prepared fictional company model containing 27 records, a rule-based dependency experiment flagged three records for review after a hypothetical evidence change and left 24 unaffected. This illustrates selective revision on a fixed example; it does not establish general accuracy, automatic strategy revision or a deployed decision engine.</p></div>
           <div className="en-company-book en-commercial-model">
             <strong>Product-led commercial model</strong>
             <p>
-              The primary business-model hypothesis is a B2B software subscription. Reusable methods and accumulated company knowledge are intended to support repeat use without assigning a consultant to every company. Pricing, demand, human effort and delivery costs still need validation. There are no paying software customers or confirmed pilots yet.
+              The primary business-model hypothesis is scalable B2B software access, with individual professional results, connected work and optional ongoing management. Reusable methods and accumulated company knowledge are intended to support repeat use without assigning a consultant to every company. Pricing, demand, human effort and delivery costs still need validation. There are no paying software customers or confirmed pilots yet.
             </p>
           </div>
         </div>
@@ -374,6 +400,7 @@ export default function StartupEnglish() {
             <article><span>02 / PROFESSIONALS</span><h3>For marketers and consultants</h3><p>Review the methodology, challenge the analytical logic and identify what would be needed for professional use.</p><a href="mailto:vladimir.v.shashkov@gmail.com?subject=Marketing%20Studio%20-%20Professional%20feedback">Share professional feedback →</a></article>
             <article><span>03 / PARTNERS</span><h3>For ecosystem and technology partners</h3><p>Explore collaboration around product development, access to SMEs, research and market validation.</p><a href="mailto:vladimir.v.shashkov@gmail.com?subject=Marketing%20Studio%20-%20Partnership">Explore collaboration →</a></article>
           </div>
+          <div className="en-company-book" style={{marginTop:28}}><strong>Professional &amp; research collaboration</strong><p>Marketing Studio welcomes independent assessment of its proposed innovation, methodological research, technical collaboration and validation of user and economic value. We are open to dialogue with the scientific, professional, technology and entrepreneurial communities. <a href="mailto:vladimir.v.shashkov@gmail.com?subject=Marketing%20Studio%20-%20Research%20collaboration">Discuss research and expert collaboration →</a></p></div>
           <div className="en-pilot-footer">
             <strong>Start with one real business question.</strong>
             <span>Direct contact with the founder · No purchase commitment</span>
