@@ -133,6 +133,17 @@ export default function StartupEnglish() {
                 <p>The intended results range from a company diagnostic, market or competitor research and an evaluation of alternatives to strategy, annual plans, budgets and performance review. Owners need not organise the professional process themselves; they retain responsibility for business decisions.</p><p>For example, a company considering a new market could obtain a competitor comparison with source-linked findings, evidence gaps and implications for its decision.</p>
               </div>
             </div>
+            <section className="en-company-book" style={{margin:"24px 0"}} aria-labelledby="ms-three-outcomes">
+              <div className="eyebrow">THREE COMPLEMENTARY OUTCOMES</div>
+              <h2 id="ms-three-outcomes">Solve a business problem. Build knowledge. Develop expertise.</h2>
+              <p>Professional marketing work is the primary purpose. The same work is intended to produce three complementary outcomes:</p>
+              <div className="en-company-model-grid" style={{marginTop:16}}>
+                <div><span>01 · PROFESSIONAL RESULT</span><strong>Get the work done</strong><small>Research, analysis, strategy or a management decision supported by appropriate methods and evidence.</small></div>
+                <div><span>02 · COMPANY KNOWLEDGE</span><strong>Keep what has been learned</strong><small>Retain verified facts, assumptions, decision grounds and dependencies in Marketing State for subsequent work.</small></div>
+                <div><span>03 · USER CAPABILITY</span><strong>Learn through real work</strong><small>Optionally explore why a method was selected, how evidence was assessed and why a decision is justified, using the company's own business question.</small></div>
+              </div>
+              <p className="en-evidence-note">The third outcome is an educational hypothesis, not a demonstrated learning effect or a substitute for professional education.</p>
+            </section>
             <div className="en-overview-founder">
           <a className="founder-intro" href="#founder" aria-label="About the founder Vladimir Shashkov">
             <Image src="/about-photo.webp" alt="Vladimir Shashkov" width={80} height={80} />
@@ -306,7 +317,7 @@ export default function StartupEnglish() {
           <div className="en-stage-grid" style={{marginTop:22}}>
             <article><span className="en-stage-mark">01</span><h3>Method-to-Evidence</h3><p><strong>Example from the documented MASTER v1.5:</strong> EVIDENCE PASS and OWNER APPROVAL are separate checks. Insufficient evidence calls for a hypothesis and a research task, not an approved conclusion. Evidence acceptance does not replace the owner&#39;s decision.</p><b style={{gridColumn:"2 / -1",minWidth:0}}>Documented rule · integrated automation not validated</b></article>
             <article><span className="en-stage-mark">02</span><h3>Decision Dependency &amp; Revision</h3><p>Marketing State is intended to retain company facts, hypotheses, evidence and decisions with explicit relationships. Changed evidence should flag affected decisions for review while preserving valid independent work.</p><b>Target mechanism</b></article>
-            <article><span className="en-stage-mark">03</span><h3>Progressive Professional Disclosure</h3><p>Owners can seek a result or learn through their own business work, with optional access to methods, evidence and decision grounds. Explanations should reflect recorded professional work, not merely generated justifications. The demonstration includes contextual learning about research questions, evidence, strategic choices and execution review; the proposed product extends this across all three modes of use.</p><b>User experience hypothesis</b></article>
+            <article><span className="en-stage-mark">03</span><h3>Progressive Professional Disclosure</h3><p>A non-specialist should be able to obtain a professional result without first completing a marketing course. If the user chooses to explore further, the same work can reveal the professional reasoning: why an operation is necessary, how the method works, which evidence is sufficient and why alternatives were rejected. Explanations should reflect recorded professional work rather than merely generated justifications. The demonstration includes contextual learning about research questions, evidence, strategic choices and execution review; the proposed product extends this across all three modes of use. The hypothesis is that repeated engagement with real business tasks can develop the owner’s marketing understanding and ability to evaluate decisions.</p><b>User experience and learning hypothesis · educational effectiveness not validated</b></article>
             <article><span className="en-stage-mark">04</span><h3>Methodology, AI, software and human judgement</h3><p>The professional domain model and operation rules are intended to guide AI independently of a particular language model. Software coordinates checks and state; AI assists intellectual operations; people provide context and approve decisions.</p><b>Proposed execution architecture</b></article>
           </div>
         </div>
@@ -559,7 +570,7 @@ export default function StartupEnglish() {
               <h2>Help test professional marketing tools against real SME challenges.</h2>
             </div>
             <p>
-              We seek collaboration with SME owners, marketers, researchers and technology partners. The next stage plans customer interviews and 3–5 pilot firms, subject to implementation and recruitment. Compare the same tasks against existing alternatives on accepted result quality, evidence coverage, revision accuracy, human effort and full delivery cost. Commercial validation will measure client acceptance, willingness to pay and repeat use.
+              We seek collaboration with SME owners, marketers, researchers and technology partners. The next stage plans customer interviews and 3–5 pilot firms, subject to implementation and recruitment. Compare the same tasks against existing alternatives on accepted result quality, evidence coverage, revision accuracy, human effort and full delivery cost. Commercial validation will measure client acceptance, willingness to pay and repeat use. A separate proposed learning study would compare understanding, ability to explain decision grounds and performance on new tasks with reduced assistance; it must distinguish genuine competence development from reliance on the software.
             </p>
           </div>
           <div className="en-pilot-grid">
