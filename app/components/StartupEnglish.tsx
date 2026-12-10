@@ -103,7 +103,7 @@ export default function StartupEnglish() {
               <a className="en-review-primary" href="#research-collaboration">Independent expert assessment <span aria-hidden="true">→</span></a>
               <a className="en-review-secondary" href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Explore interactive demo <span aria-hidden="true">↗︎</span></a>
             </div>
-            <p className="en-evidence-note">Methodological specifications, prototypes and experimental reports available for independent review on request.</p>
+            <p className="en-evidence-note"><strong>Evidence at a glance:</strong> documented professional rules, an offline acceptance check and a bounded selective-revision experiment. <a href="#innovation-evidence">See findings and limits →</a></p>
             <section className="en-overview-evidence" aria-label="Documented development at a glance">
               <div className="en-overview-label">DOCUMENTED DEVELOPMENT AT A GLANCE</div>
               <div className="en-overview-metrics">
@@ -150,7 +150,7 @@ export default function StartupEnglish() {
 
       <section className="startup-section" id="professional-route">
         <div className="wrap">
-          <div className="sectionhead"><div className="eyebrow">THE CUSTOMER EXPERIENCE · TARGET SCENARIO</div><h2>What professional work could look like.</h2><p>The initial commercial hypothesis is a source-linked competitive research result for small technical and industrial B2B firms. The broader product is designed for individual work, connected work and ongoing marketing management.</p></div>
+          <div className="sectionhead en-route-intro"><div className="eyebrow">THE CUSTOMER EXPERIENCE · TARGET SCENARIO</div><h2>What professional work could look like.</h2><p>The initial commercial hypothesis is a source-linked competitive research result for small technical and industrial B2B firms. The broader product is designed for individual work, connected work and ongoing marketing management.</p></div>
           <figure className="en-connected-route-figure" aria-labelledby="en-connected-route-title" style={{margin:"24px 0",padding:"clamp(16px,3vw,28px)",border:"1px solid #cbd8cd",borderRadius:12,background:"#fff"}}>
             <style>{`@media print { .en-connected-route-figure {break-before:auto;page-break-before:auto;break-inside:avoid;page-break-inside:avoid;padding:10px !important;margin:12px 0 !important;} .en-connected-route-grid {grid-template-columns:repeat(2,minmax(0,1fr)) !important;column-gap:32px !important;row-gap:26px !important;break-inside:avoid;page-break-inside:avoid;} .en-connected-route-grid article {padding:8px !important;} .en-connected-route-figure p {font-size:9pt !important;line-height:1.25 !important;} }`}</style>
             <h3 id="en-connected-route-title" style={{marginTop:0}}>One business question, one connected professional route</h3>
@@ -174,6 +174,12 @@ export default function StartupEnglish() {
 
       <section className="startup-section en-evidence-section" id="innovation">
         <style>{`
+.en-mechanism-grid {display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:16px 0;}
+.en-mechanism-grid article {min-width:0;}
+.en-mechanism-grid h3 {font-size:clamp(1.05rem,1.7vw,1.3rem);line-height:1.25;margin:7px 0;overflow-wrap:normal;}
+.en-mechanism-grid p {margin:6px 0;}
+.en-mechanism-grid small {font-size:.7rem;letter-spacing:.04em;font-weight:700;}
+@media screen and (min-width:1000px) {.en-mechanism-grid {grid-template-columns:repeat(3,minmax(0,1fr));}}
 .en-innovation-comparison > div {border-radius:6px;}
 .en-innovation-comparison p {margin:6px 0 0;}
 .en-innovation-contribution strong {font-size:1.15em;}
@@ -226,6 +232,18 @@ export default function StartupEnglish() {
 .sn-en .en-strategy-print p,.sn-en .en-strategy-print figcaption {font-size:9pt !important;line-height:1.25 !important;}
 .sn-en .en-target-architecture > small {display:block;break-before:avoid;}
 .sn-en .en-capability {display:block !important;break-inside:avoid;page-break-inside:avoid;}
+.sn-en h1,.sn-en h2,.sn-en h3,.sn-en .eyebrow {break-inside:avoid;page-break-inside:avoid;break-after:avoid;page-break-after:avoid;}
+.sn-en .en-mechanism-grid {display:block !important;margin:8px 0 !important;}
+.sn-en .en-mechanism-grid article {display:block !important;break-inside:avoid;page-break-inside:avoid;margin:0 0 7px;padding:9px !important;}
+.sn-en .en-mechanism-grid h3 {font-size:12pt !important;line-height:1.2 !important;}
+.sn-en .en-mechanism-grid p {font-size:9pt !important;line-height:1.3 !important;}
+.sn-en .en-route-intro {break-inside:avoid;break-after:avoid;page-break-after:avoid;margin-bottom:6px !important;}
+.sn-en .en-connected-route-figure {break-inside:auto !important;page-break-inside:auto !important;}
+.sn-en .en-connected-route-grid {break-inside:avoid;page-break-inside:avoid;}
+.sn-en .en-founder-section .wrap {display:block !important;min-height:0 !important;}
+.sn-en .en-founder-section img {max-height:110px !important;width:auto !important;object-fit:contain !important;}
+.sn-en .founder-credentials > div {break-inside:avoid;page-break-inside:avoid;}
+
 }
 `}</style>
         <div className="wrap">
@@ -253,10 +271,10 @@ export default function StartupEnglish() {
           <div className="en-company-book" id="innovation-evidence">
             <div className="eyebrow">EVIDENCE FOR THE PROPOSED MECHANISMS</div>
             <h2>What has been documented and tested?</h2>
-            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(230px,100%),1fr))",gap:12,margin:"16px 0"}}>
+            <div className="en-mechanism-grid">
               <article style={{background:"#fff",border:"1px solid #cbd8cd",padding:16,borderRadius:6}}><small>DOCUMENTED METHOD · BOUNDED OFFLINE TEST</small><h3>Method-to-Evidence</h3><p>MASTER separates evidence acceptance from owner approval. In PILOT01 an explicitly unread critical source blocked unconditional acceptance in a forced ACCEPT test.</p><p><b>Limit:</b> this does not establish end-to-end research quality or validated adaptive routing.</p><a href="#research-evidence">Research evidence and limits →</a></article>
               <article style={{background:"#fff",border:"1px solid #cbd8cd",padding:16,borderRadius:6}}><small>BOUNDED RULE-BASED EXPERIMENT</small><h3>Decision Dependency &amp; Revision</h3><p>A hypothetical evidence change flagged 3 of 27 prepared fictional records, including the changed record itself; 24 were not flagged.</p><p><b>Limit:</b> this demonstrates selective flagging in a fixed example, not general accuracy or automatic strategy revision.</p><a href="#dependency-evidence">Experiment and limits →</a></article>
-              <article style={{background:"#fff",border:"1px solid #cbd8cd",padding:16,borderRadius:6}}><small>DEMONSTRATION · UX HYPOTHESIS</small><h3>Progressive Professional Disclosure</h3><p>The prepared demo illustrates access to professional methods, evidence and decision grounds while working on a business question.</p><p><b>Limit:</b> independent usability and professional quality comparisons are still needed.</p><a href="#stage">Development and validation status →</a></article>
+              <article style={{background:"#fff",border:"1px solid #cbd8cd",padding:16,borderRadius:6}}><small>DEMONSTRATION · UX HYPOTHESIS</small><h3>Progressive Professional Disclosure</h3><p>The prepared demo illustrates optional contextual learning about research questions, evidence, strategic choices and execution review. Explanations should reflect recorded work, not generated justifications.</p><p><b>Limit:</b> independent usability and professional quality comparisons are still needed.</p><a href="#stage">Development and validation status →</a></article>
             </div>
             <p>These are separate pieces of evidence, not proof of an integrated system or comparative superiority. The proposed comparative evaluation will measure accepted result quality, evidence coverage, revision accuracy, human effort and full delivery cost against strong alternatives.</p>
             <p><a href="#research-collaboration">Evidence register and request for independent review →</a></p>
@@ -403,11 +421,10 @@ export default function StartupEnglish() {
             </div>
             <figcaption style={{fontSize:".85rem",color:"#425f50",lineHeight:1.6,marginTop:12}}>ICP: ideal customer profile · JTBD: job to be done · CVP: customer value proposition · USP: unique selling proposition. Simplified public extract from MASTER v1.5. Research may run in parallel or be repeated; the return point depends on the cause of the failed check. This illustrates documented methodological rules, not a completed client project or a validated autonomous execution engine.</figcaption>
           </figure>
-          <div className="en-stage-grid" style={{marginTop:22}}>
-            <article><span className="en-stage-mark">01</span><h3>Method-to-Evidence</h3><p><strong>Example from the documented MASTER v1.5:</strong> EVIDENCE PASS and OWNER APPROVAL are separate checks. Insufficient evidence calls for a hypothesis and a research task, not an approved conclusion. Evidence acceptance does not replace the owner&#39;s decision.</p><b style={{gridColumn:"2 / -1",minWidth:0}}>Documented rule · integrated automation not validated</b></article>
-            <article><span className="en-stage-mark">02</span><h3>Decision Dependency &amp; Revision</h3><p>Marketing State is intended to retain company facts, hypotheses, evidence and decisions with explicit relationships. Changed evidence should flag affected decisions for review while preserving valid independent work.</p><b>Target mechanism</b></article>
-            <article><span className="en-stage-mark">03</span><h3>Progressive Professional Disclosure</h3><p>Owners can seek a result or learn through their own business work, with optional access to methods, evidence and decision grounds. Explanations should reflect recorded professional work, not merely generated justifications. The demonstration includes contextual learning about research questions, evidence, strategic choices and execution review; the proposed product extends this across all three modes of use.</p><b>User experience hypothesis</b></article>
-            <article><span className="en-stage-mark">04</span><h3>Methodology, AI, software and human judgement</h3><p>The professional domain model and operation rules are intended to guide AI independently of a particular language model. AI may assist interpretation of a business need, research, analysis, synthesis and comparison of alternatives; software coordinates structured state, dependencies and formal checks. Professional acceptance criteria govern the use of results; people supply context and approve business decisions. This division of responsibilities is a design objective; experimental AI integration currently concerns Research Harness.</p><b>Proposed execution architecture</b></article>
+          <div className="en-company-book en-execution-roles" style={{marginTop:22}}>
+            <strong>Methodology, AI, software and human judgement</strong>
+            <p>The professional domain model and operation rules are intended to guide AI independently of a particular language model. AI may assist interpretation, research, analysis, synthesis and comparison of alternatives; software coordinates structured state, dependencies and formal checks. People supply context and approve business decisions. This is a design objective; experimental AI integration currently concerns Research Harness.</p>
+            <p><a href="#innovation-evidence">Review the three innovation mechanisms and their evidence →</a></p>
           </div>
         </div>
       </section>
@@ -460,7 +477,7 @@ export default function StartupEnglish() {
             <div className="eyebrow">03 · MARKETING MANAGEMENT</div>
             <h2>From understanding the market to managing action.</h2>
             <p>
-              Four connected management instruments form a professional cycle. Each one depends on the decisions and information established before it.
+              The proposed management cycle connects four instruments. Strategy, annual planning and budgeting have documented methods and spreadsheet-based tools; management and control is still in development. Full software integration has not been validated.
             </p>
           </div>
           <div className="en-management-tabs" role="tablist" aria-label="Management instruments">
