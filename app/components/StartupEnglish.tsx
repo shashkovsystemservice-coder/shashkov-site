@@ -259,8 +259,9 @@ export default function StartupEnglish() {
             <article><span className="en-stage-mark">03</span><h3>General-purpose AI</h3><p><strong>Professional reliability depends on task formulation and verification.</strong> Access to AI does not guarantee appropriate task formulation, sound professional methods or a reliable result.</p><p>A pilot study of 81 B2B market-research outputs from ChatGPT, Gemini and Perplexity found differences by prompt design and tool, and proposed rules for accepting, reviewing or redoing work (<a href="https://doi.org/10.1108/jbim-07-2025-0700" target="_blank" rel="noopener noreferrer">Saxena &amp; Mahajan, 2026 ↗︎</a>). In scientific synthesis, a specialised retrieval architecture improved citation accuracy compared with a general-purpose model (<a href="https://pubmed.ncbi.nlm.nih.gov/41639446/" target="_blank" rel="noopener noreferrer">Asai et al., Nature, 2026 ↗︎</a>). A developer's study found that reasoning-model explanations could omit factors influencing the answer (<a href="https://www.anthropic.com/research/reasoning-models-dont-say-think" target="_blank" rel="noopener noreferrer">Anthropic research, 2025 ↗︎</a>).</p><p><strong>Our proposed response:</strong> professional operation contracts and evidence requirements govern AI-assisted work. Recorded methods, sources, checks and decision grounds support review, rather than relying on generated explanations alone.</p></article>
           </div>
           <div className="en-company-book">
-            <strong>The proposed innovation: reorganising professional marketing work</strong>
-            <p>The owner describes a business need rather than specifying a marketing task. The proposed system determines the necessary professional work, composes applicable methods, checks evidence and retains the grounds of results for selective revision.</p>
+            <strong>The proposed innovation: a method-governed system for professional marketing work</strong>
+            <p><strong>Not another tool that simply generates marketing advice.</strong> Marketing Studio's innovation hypothesis is a domain-specific system that translates a business need into relevant professional work. It connects a marketing knowledge model with formalised operations and specialised methods, checks evidence before accepting results, and retains the grounds of company decisions so that changed assumptions can trigger targeted review. The intended outcome is to make professional marketing work more accessible to SMEs without requiring the owner to define every expert task in advance.</p>
+            <p><strong>Important boundary:</strong> this is the proposed integrated mechanism. Its end-to-end implementation and comparative advantage have not yet been validated.</p>
             <div className="en-innovation-comparison" style={{display:"grid",gap:10,margin:"18px 0"}}>
               <div style={{background:"#fff",border:"1px solid #cbd8cd",padding:14}}><strong>Existing approaches</strong><p>MAPS Intelligence describes a marketing ontology and connected knowledge; Robotic Marketer offers a strategy-to-execution cycle. Professional workflows, company context and governance are not new in themselves.</p></div>
               <div className="en-innovation-contribution" style={{background:"#173e32",border:"1px solid #173e32",padding:"20px 18px",color:"#fff"}}><strong style={{color:"#fff"}}>Our proposed contribution</strong><p style={{color:"#e1ebe2"}}>Connect a formalised marketing domain with operation contracts, conditional method composition, evidence acceptance and selective revision. Reduce the need for prior expertise without simplifying professional work.</p></div>
@@ -280,6 +281,100 @@ export default function StartupEnglish() {
             <p><a href="#research-collaboration">Evidence register and request for independent review →</a></p>
           </div>
           <div className="en-company-book"><strong>Why now? From AI assistance to professional work</strong><p>AI creates a technological opportunity to scale parts of intellectual professional work. The challenge is not simply generating more answers, but determining the appropriate work, governing its execution and checking its results against professional requirements.</p><strong>Research informing the proposed architecture</strong><p>The MSI marketing-AI taxonomy identifies workflow redesign and the assessment of AI quality and value as directions for further development (<a href="https://msi.org/working-paper/tracking-progress-of-ai-adoption-a-marketing-applications-taxonomy-and-scorecard/" target="_blank" rel="noopener noreferrer">Keller, Kotler &amp; Richey, 2026 ↗︎</a>). An INSEAD/HBS field experiment with 515 startups highlights the value of information about reorganising workflows around AI (<a href="https://sites.insead.edu/facultyresearch/research/doc.cfm?did=75343" target="_blank" rel="noopener noreferrer">Kim et al., 2026 working paper ↗︎</a>). ESOMAR's professional guidance stresses validation and documentation in AI-assisted research (<a href="https://preview.esomar.org/resources/publications/10-questions-to-consider-when-using-ai-in-the-research-process" target="_blank" rel="noopener noreferrer">ESOMAR, 2026 ↗︎</a>).</p><p>These sources inform the proposed architecture; they do not establish Marketing Studio's originality, compliance or effectiveness.</p></div>
+          <div className="en-company-book" id="innovation-example">
+            <div className="eyebrow">ILLUSTRATIVE PROFESSIONAL ROUTE</div>
+            <h3 style={{margin:"8px 0 10px",fontSize:"clamp(19px, 2.2vw, 25px)"}}>One business question — a traceable chain of professional work</h3>
+            <p><strong>Example:</strong> a technical B2B SME sees fewer qualified opportunities convert into orders. The system should not jump straight to “increase advertising”. It should determine what professional work is relevant to the actual uncertainty.</p>
+            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(220px,100%),1fr))",gap:10,margin:"14px 0"}}>
+              {[
+                ["01","Define the business question","Where is conversion being lost, and what decision does the owner need to make?"],
+                ["02","Determine relevant work","Check segment fit, buyer needs, value proposition, differentiation, price and sales process — only where relevant."],
+                ["03","Select professional methods","For example: CRM funnel analysis, win/loss interviews, buyer research, competitor-offer comparison or unit economics."],
+                ["04","Establish the evidence","Connect findings to sources, dates and context. Distinguish verified facts, hypotheses, contradictions and missing evidence."],
+                ["05","Accept a bounded result","Present supported findings and decision options; keep unresolved questions visible rather than filling gaps with confident guesses."],
+                ["06","Update and review","Record accepted company knowledge and flag only those existing decisions whose assumptions depend on changed evidence."]
+              ].map(([number,title,detail])=><article key={number} style={{border:"1px solid #cbd8cd",background:"#fff",padding:14,borderRadius:6,minWidth:0}}>
+                <small style={{fontWeight:800,letterSpacing:".08em",color:"#476555"}}>{number} · PROPOSED STEP</small>
+                <h4 style={{margin:"7px 0",fontSize:"1rem",color:"#173e32"}}>{title}</h4>
+                <p style={{margin:0,lineHeight:1.55}}>{detail}</p>
+              </article>)}
+            </div>
+            <p><strong>What this illustrates:</strong> the proposed connection between business need, applicable professional operations, methods, evidence, accepted results, company state and decision review. It is an illustrative target route — not a completed customer case, a live autonomous workflow or proof of improved conversion.</p>
+          </div>
+
+          <div className="en-company-book" id="comparison-hypothesis">
+            <div className="eyebrow">ALTERNATIVES · COMPARATIVE HYPOTHESIS</div>
+            <h3 style={{margin:"8px 0 10px",fontSize:"clamp(19px, 2.2vw, 25px)"}}>The real test is against the ways SMEs can already get the work done</h3>
+            <p>The strongest substitute may be an experienced marketing professional using a general-purpose AI assistant. Marketing Studio must be compared with this practical alternative — not merely with isolated software features.</p>
+            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(230px,100%),1fr))",gap:10,margin:"14px 0"}}>
+              <article style={{border:"1px solid #cbd8cd",background:"#fff",padding:14,borderRadius:6}}>
+                <small>STRONGEST PRACTICAL SUBSTITUTE</small>
+                <h4 style={{margin:"7px 0",fontSize:"1rem"}}>Experienced marketer + general-purpose AI</h4>
+                <p style={{margin:0}}>Can combine professional judgement with flexible AI assistance. The comparison question is whether a formalised marketing domain, operation rules and evidence controls can make reliable work more accessible with less dependence on expert task-framing.</p>
+              </article>
+              <article style={{border:"1px solid #cbd8cd",background:"#fff",padding:14,borderRadius:6}}>
+                <small>SPECIALIST TOOLS</small>
+                <h4 style={{margin:"7px 0",fontSize:"1rem"}}>Research and competitive-intelligence platforms</h4>
+                <p style={{margin:0}}>Can support defined research, information and monitoring tasks. The comparison question is how research findings are carried into a reusable professional decision process and company-specific knowledge.</p>
+              </article>
+              <article style={{border:"1px solid #cbd8cd",background:"#fff",padding:14,borderRadius:6}}>
+                <small>MANAGEMENT SYSTEMS</small>
+                <h4 style={{margin:"7px 0",fontSize:"1rem"}}>Marketing planning and execution platforms</h4>
+                <p style={{margin:0}}>Can support planning, campaign execution, workflows and performance reporting. The comparison question is how the appropriate professional work and evidence requirements are determined before plans are produced.</p>
+              </article>
+              <article style={{border:"1px solid #cbd8cd",background:"#fff",padding:14,borderRadius:6}}>
+                <small>STRUCTURED DECISION SUPPORT</small>
+                <h4 style={{margin:"7px 0",fontSize:"1rem"}}>Innovation and decision-support systems</h4>
+                <p style={{margin:0}}>Can provide structured methods, assessments, stage gates and decision records. The comparison question is how marketing-specific knowledge, specialised methods and company-state dependencies are connected.</p>
+              </article>
+            </div>
+            <p><strong>Fair-comparison rule:</strong> these are comparison categories, not claims that any named provider lacks a capability. Public feature descriptions cannot establish absence. Functional overlap and differences must be checked through current documentation and hands-on tests.</p>
+          </div>
+
+          <div className="en-company-book" id="method-foundations">
+            <div className="eyebrow">RESEARCH FOUNDATIONS · DESIGN RATIONALE</div>
+            <h3 style={{margin:"8px 0 10px",fontSize:"clamp(19px, 2.2vw, 25px)"}}>The architecture draws on established research — and makes a specific integration hypothesis</h3>
+            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(260px,100%),1fr))",gap:10,margin:"14px 0"}}>
+              <div style={{border:"1px solid #cbd8cd",background:"#fff",padding:13,borderRadius:6}}>
+                <strong>Knowledge engineering</strong>
+                <p style={{margin:"6px 0"}}>Schreiber et al. (2000), <em>Knowledge Engineering and Management: The CommonKADS Methodology</em>.</p>
+                <small>Informs the separation of domain knowledge, task knowledge and inference knowledge — relevant to distinguishing Marketing Map, professional operations and task routes.</small>
+              </div>
+              <div style={{border:"1px solid #cbd8cd",background:"#fff",padding:13,borderRadius:6}}>
+                <strong>Marketing decision support</strong>
+                <p style={{margin:"6px 0"}}>van Bruggen &amp; Wierenga (2010), <em>Marketing Decision Making and Decision Support</em>.</p>
+                <small>Informs human-centred decision support and the use of different modes of professional problem-solving rather than assuming full automation.</small>
+              </div>
+              <div style={{border:"1px solid #cbd8cd",background:"#fff",padding:13,borderRadius:6}}>
+                <strong>Marketing planning and control</strong>
+                <p style={{margin:"6px 0"}}>Alsem (2024), <em>Strategic Marketing Planning</em>; McDonald, Wilson &amp; Chaffey (2024), <em>Marketing Plans</em>, 9th ed.</p>
+                <small>Informs the relationship between strategic choices, operational planning, implementation and review.</small>
+              </div>
+              <div style={{border:"1px solid #cbd8cd",background:"#fff",padding:13,borderRadius:6}}>
+                <strong>Enterprise and platform architecture</strong>
+                <p style={{margin:"6px 0"}}>Ross, Weill &amp; Robertson (2006), <em>Enterprise Architecture as Strategy</em>; Brinker (2016), <em>Hacking Marketing</em>.</p>
+                <small>Informs the distinction between integration and standardisation, and the use of modular, connected capabilities rather than one monolithic workflow.</small>
+              </div>
+              <div style={{border:"1px solid #cbd8cd",background:"#fff",padding:13,borderRadius:6}}>
+                <strong>Marketing capabilities</strong>
+                <p style={{margin:"6px 0"}}>Moorman &amp; Day (2016), <em>Organizing for Marketing Excellence</em>.</p>
+                <small>Informs the view of marketing as organisational capabilities, configuration and human capital — not only a collection of analytical tools.</small>
+              </div>
+            </div>
+            <p>These works provide conceptual and methodological foundations. They do not prove that Marketing Studio's particular combination is original, technically complete or effective. The contribution must be assessed at the level of the integrated marketing-specific mechanism and its observed outcomes.</p>
+          </div>
+
+          <div className="en-company-book" id="validation-plan">
+            <div className="eyebrow">VALIDATION PLAN · NOT YET COMPLETED</div>
+            <h3 style={{margin:"8px 0 10px",fontSize:"clamp(19px, 2.2vw, 25px)"}}>How we will test whether the difference is material</h3>
+            <p>The central hypothesis requires a fair comparison on the same real business problem, with the same source information and comparable time and resource limits.</p>
+            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(210px,100%),1fr))",gap:10,margin:"14px 0"}}>
+              <div style={{border:"1px solid #cbd8cd",padding:13,background:"#fff",borderRadius:6}}><strong>01 · Compare approaches</strong><p>Experienced marketer + general-purpose AI; relevant specialist tools; and the Marketing Studio prototype when the route is sufficiently integrated to test.</p></div>
+              <div style={{border:"1px solid #cbd8cd",padding:13,background:"#fff",borderRadius:6}}><strong>02 · Independent assessment</strong><p>Have independent marketing professionals assess anonymised outputs against a pre-agreed rubric, without assuming which approach produced each result.</p></div>
+              <div style={{border:"1px solid #cbd8cd",padding:13,background:"#fff",borderRadius:6}}><strong>03 · Measure the trade-offs</strong><p>Assess problem framing, method fit, evidence coverage, unsupported claims, decision quality, revision errors, owner effort, elapsed time and full delivery cost.</p></div>
+            </div>
+            <p><strong>Current status:</strong> this is a proposed evaluation design. Comparative results, independent validation, demonstrated willingness to pay and measured cost advantages are not yet established. The next empirical work should focus on a narrow initial use case in technical B2B SMEs, then test the route with real business needs and pilot users.</p>
+          </div>
         </div>
       </section>
 
