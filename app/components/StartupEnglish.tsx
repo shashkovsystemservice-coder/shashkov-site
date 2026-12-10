@@ -154,16 +154,16 @@ export default function StartupEnglish() {
 .en-innovation-contribution strong {font-size:1.15em;}
 #innovation .en-stage-grid article > p:last-child {border-left:3px solid #659081;padding:10px 12px;background:#edf4ed;margin-top:14px;}
 #innovation .en-stage-grid article > p {line-height:1.65;}
-.en-target-architecture > div[aria-hidden] {font-size:1.25rem;line-height:1;}
-.en-connected-route-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+.en-target-architecture > div[aria-hidden] {font-size:1.25rem;line-height:1;} @media print {.sn-en .en-target-architecture > div[aria-hidden] {font-size:8pt !important;line-height:1 !important;}}
+.en-connected-route-grid {grid-template-columns:repeat(2,minmax(0,1fr));column-gap:42px !important;row-gap:34px !important;}
 .en-connected-step-3 {grid-column:2;grid-row:2;}
 .en-connected-step-4 {grid-column:1;grid-row:2;}
 .en-connected-step-5 {grid-column:1;grid-row:3;}
 .en-connected-step-6 {grid-column:2;grid-row:3;}
-.en-route-arrow {position:absolute;display:block;color:#317554;font-size:20px;line-height:24px;font-weight:700;z-index:1;}
-.en-connected-step-1 .en-route-arrow,.en-connected-step-5 .en-route-arrow {right:-24px;top:calc(50% - 12px);transform:rotate(-90deg);}
-.en-connected-step-3 .en-route-arrow {left:-24px;top:calc(50% - 12px);transform:rotate(90deg);}
-.en-connected-step-2 .en-route-arrow,.en-connected-step-4 .en-route-arrow {bottom:-25px;left:calc(50% - 8px);}
+.en-route-arrow {position:absolute;display:block;width:24px;height:24px;text-align:center;color:#317554;font-size:20px;line-height:24px;font-weight:700;z-index:1;pointer-events:none;}
+.en-connected-step-1 .en-route-arrow,.en-connected-step-5 .en-route-arrow {right:-34px;top:calc(50% - 12px);transform:rotate(-90deg);}
+.en-connected-step-3 .en-route-arrow {left:-34px;top:calc(50% - 12px);transform:rotate(90deg);}
+.en-connected-step-2 .en-route-arrow,.en-connected-step-4 .en-route-arrow {bottom:-30px;left:calc(50% - 12px);}
 .en-stage-status {display:inline-block;padding:5px 9px;border-radius:4px;max-width:100%;line-height:1.4;}
 .en-status-documented {background:#e3eee5;color:#214d37 !important;}
 .en-status-tested {background:#e0eaf1;color:#294e69 !important;}
@@ -171,17 +171,36 @@ export default function StartupEnglish() {
 @media screen and (max-width:680px) {
 .en-connected-route-grid {grid-template-columns:minmax(0,1fr);}
 .en-connected-route-grid .en-connected-step {grid-column:auto;grid-row:auto;}
-.en-connected-route-grid .en-route-arrow {bottom:-25px;top:auto;left:calc(50% - 8px);right:auto;transform:none;}
+.en-connected-route-grid .en-route-arrow {bottom:-30px;top:auto;left:calc(50% - 12px);right:auto;transform:none;}
 .en-target-architecture {overflow-wrap:anywhere;}
 }
 @media print {
-.en-connected-route-grid {gap:20px !important;}
-.en-route-arrow {font-size:16px;line-height:18px;}
-.en-connected-step-1 .en-route-arrow,.en-connected-step-5 .en-route-arrow {right:-19px;}
-.en-connected-step-3 .en-route-arrow {left:-19px;}
-.en-connected-step-2 .en-route-arrow,.en-connected-step-4 .en-route-arrow {bottom:-19px;}
+.en-connected-route-grid {column-gap:32px !important;row-gap:26px !important;}
+.en-route-arrow {width:20px;height:20px;font-size:16px;line-height:20px;}
+.en-connected-step-1 .en-route-arrow,.en-connected-step-5 .en-route-arrow {right:-27px;top:calc(50% - 10px);}
+.en-connected-step-3 .en-route-arrow {left:-27px;top:calc(50% - 10px);}
+.en-connected-step-2 .en-route-arrow,.en-connected-step-4 .en-route-arrow {bottom:-24px;left:calc(50% - 10px);}
 .en-innovation-comparison > div {break-inside:avoid;}
 .en-innovation-contribution,.en-stage-status {print-color-adjust:exact;-webkit-print-color-adjust:exact;}
+.sn-en {overflow:visible !important;min-height:0 !important;}
+.sn-en .startup-section,.sn-en .startup-hero {min-height:0 !important;overflow:visible !important;padding-top:14px !important;padding-bottom:14px !important;}
+.sn-en .en-stage-grid {display:block !important;}
+.sn-en .en-stage-grid article {display:block !important;break-inside:avoid;page-break-inside:avoid;margin-bottom:8px;padding:12px !important;}
+.sn-en .en-stage-grid article > .en-stage-mark {display:block;margin-bottom:4px;}
+.sn-en .en-stage-grid p {margin-bottom:8px !important;line-height:1.4 !important;}
+.sn-en .en-stage-status {white-space:normal;break-before:avoid;}
+.sn-en .en-company-book {display:block !important;break-inside:auto;page-break-inside:auto;padding:14px !important;}
+.sn-en .en-company-book > strong {display:block;margin:0 0 6px;break-after:avoid;}
+.sn-en .en-company-book > p {margin:0 0 8px;}
+.sn-en .en-commercial-model {break-inside:avoid;page-break-inside:avoid;}
+.sn-en .en-strategy-print {break-inside:avoid !important;page-break-inside:avoid !important;font-size:9pt;padding:10px !important;}
+.sn-en .en-strategy-flow {display:block !important;max-width:none !important;margin:6px 0 !important;font-size:9pt !important;line-height:1.15 !important;}
+.sn-en .en-strategy-flow > div {margin:3px 0 !important;}
+.sn-en .en-strategy-flow div {padding:4px !important;}
+.sn-en .en-strategy-flow div[aria-hidden] {padding:0 !important;}
+.sn-en .en-strategy-print p,.sn-en .en-strategy-print figcaption {font-size:9pt !important;line-height:1.25 !important;}
+.sn-en .en-target-architecture > small {display:block;break-before:avoid;}
+.sn-en .en-capability {display:block !important;break-inside:avoid;page-break-inside:avoid;}
 }
 `}</style>
         <div className="wrap">
@@ -251,7 +270,7 @@ export default function StartupEnglish() {
           <div style={{marginTop:32}} aria-label="Proposed methodological and technological architecture">
             <div className="sectionhead" style={{marginBottom:16}}><div className="eyebrow">METHODOLOGICAL &amp; TECHNOLOGICAL INNOVATION</div><h2>Professional knowledge governs professional work.</h2><p><strong>The proposed mechanism uses formalised professional knowledge to govern the determination, composition, execution, validation and revision of work.</strong> Our methodological development synthesises academic marketing knowledge and professional practice through specification and experimental refinement. Marketing Map defines concepts and relationships; MASTER specifies the general professional operations and their conditions. Specialised algorithms supply concrete methods for those operations. The proposed execution layer determines which methods are necessary, how they can be combined and which prerequisites must be satisfied in the context of each company, whose facts, evidence and decisions are maintained separately in Marketing State. This is intended to extend professional capabilities by integrating validated methods into a shared architecture rather than building isolated tools for every new task. Alongside academic knowledge and specialised professional methods, we are studying professional marketing cases and practical problem-solving experience to explore how they can enrich the methodology and support the resolution of complex business problems.</p></div>
             <div className="en-target-architecture" style={{display:"grid",gap:10,border:"1px solid #cbd8cd",padding:"clamp(14px,3vw,28px)",background:"#f7f8f3"}}>
-              <style>{`@media print { .en-target-architecture { display:block !important; break-before:page; page-break-before:always; break-inside:avoid; page-break-inside:avoid; padding:8px !important; font-size:8pt; line-height:1.15; } .en-target-architecture > div {margin-bottom:4px !important;} .en-target-architecture div { padding:6px !important; } .en-target-architecture div[aria-hidden] { padding:0 !important; line-height:1; } .en-target-architecture p { font-size:inherit !important; line-height:1.25 !important; margin:3px 0 0 !important; } .en-target-architecture small { font-size:8pt; } .en-target-architecture .en-method-examples { padding:0 !important; gap:3px !important; } .en-method-examples span { padding:3px !important; font-size:8pt !important; } }`}</style>
+              <style>{`@media print { .en-target-architecture { display:block !important; break-before:auto; page-break-before:auto; break-inside:avoid; page-break-inside:avoid; padding:7px !important; font-size:8pt; line-height:1.1; } .en-target-architecture > div {margin-bottom:2px !important;} .en-target-architecture div { padding:4px !important; } .en-target-architecture div[aria-hidden] { padding:0 !important; line-height:1; } .en-target-architecture p { font-size:inherit !important; line-height:1.25 !important; margin:3px 0 0 !important; } .en-target-architecture small { font-size:8pt; } .en-target-architecture .en-method-examples { padding:0 !important; gap:3px !important; } .en-method-examples span { padding:3px !important; font-size:8pt !important; } }`}</style>
               <div style={{textAlign:"center",padding:12,background:"#e5efe3",color:"#173e32"}}><strong>Business question or self-assessment</strong><p style={{margin:"5px 0 0"}}>A specific question can enter directly; self-assessment can identify work areas and information gaps when the need is unclear.</p></div>
               <div aria-hidden="true" style={{textAlign:"center",color:"#317554"}}>↕</div>
               <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(220px,100%),1fr))",gap:12}}>
@@ -272,7 +291,7 @@ export default function StartupEnglish() {
             </div>
           </div>
           <figure className="en-connected-route-figure" aria-labelledby="en-connected-route-title" style={{margin:"24px 0",padding:"clamp(16px,3vw,28px)",border:"1px solid #cbd8cd",borderRadius:12,background:"#fff"}}>
-            <style>{`@media print { .en-connected-route-figure {break-before:page;page-break-before:always;break-inside:avoid;page-break-inside:avoid;padding:12px !important;margin:0 !important;} .en-connected-route-grid {grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:6px !important;break-inside:avoid;page-break-inside:avoid;} .en-connected-route-grid article {padding:8px !important;} .en-connected-route-figure p {font-size:9pt !important;line-height:1.25 !important;} }`}</style>
+            <style>{`@media print { .en-connected-route-figure {break-before:auto;page-break-before:auto;break-inside:avoid;page-break-inside:avoid;padding:10px !important;margin:12px 0 !important;} .en-connected-route-grid {grid-template-columns:repeat(2,minmax(0,1fr)) !important;column-gap:32px !important;row-gap:26px !important;break-inside:avoid;page-break-inside:avoid;} .en-connected-route-grid article {padding:8px !important;} .en-connected-route-figure p {font-size:9pt !important;line-height:1.25 !important;} }`}</style>
             <h3 id="en-connected-route-title" style={{marginTop:0}}>One business question, one connected professional route</h3>
             <div style={{background:"#173e32",color:"#fff",padding:14,textAlign:"center",borderRadius:6}}><small style={{color:"#e1ebe2"}}>ILLUSTRATIVE TARGET SCENARIO · TECHNICAL B2B COMPANY</small><p style={{color:"#fff",fontWeight:700,margin:"6px 0 0"}}>Should we enter a new market?</p></div>
             <div className="en-connected-route-grid" style={{display:"grid",gap:26,marginTop:24}}>
@@ -446,11 +465,11 @@ export default function StartupEnglish() {
           </div>
           <div className="en-cycle-line">STRATEGY <i>→</i> ANNUAL PLAN <i>→</i> BUDGET <i>→</i> MANAGEMENT &amp; CONTROL <i>→</i> REVIEW</div>
           <div className="en-company-book"><strong>Connected management decisions</strong><p>A strategic choice informs initiatives; initiatives inform annual actions and their resource requirements; actual results can trigger a review of earlier decisions. The proposed data architecture is designed to preserve the identity and grounds of these decisions across the instruments. The demonstration includes limited structured handoffs, checks of saved input snapshots and a manual revision request. The complete integrated management system remains under development.</p></div>
-          <figure className="en-company-book" aria-labelledby="ms-strategy-example-title" style={{margin:"18px 0 0",padding:"clamp(14px, 2.5vw, 24px)",minWidth:0}}>
+          <figure className="en-company-book en-strategy-print" aria-labelledby="ms-strategy-example-title" style={{margin:"18px 0 0",padding:"clamp(14px, 2.5vw, 24px)",minWidth:0}}>
             <div className="eyebrow">STRATEGY CREATION TOOL v1.4.1 · DOCUMENTED METHOD</div>
             <h3 id="ms-strategy-example-title" style={{margin:"8px 0",fontSize:"clamp(19px, 2.2vw, 25px)"}}>From provisional decisions to an agreed strategy</h3>
             <p>Seven working blocks and eight professional checks. This extract shows why preliminary choices are not treated as final decisions.</p>
-            <div style={{display:"grid",gap:8,maxWidth:760,margin:"14px auto",textAlign:"center",fontSize:".92rem"}}>
+            <div className="en-strategy-flow" style={{display:"grid",gap:8,maxWidth:760,margin:"14px auto",textAlign:"center",fontSize:".92rem"}}>
               <div style={{padding:10,border:"1px solid #b6cdbb",background:"#edf4ed",borderRadius:7}}><strong>Business objective · Evidence · Assumptions</strong><div>Candidate choices: segment, value, advantage and growth</div></div>
               <div aria-hidden="true" style={{color:"#286e52"}}>↓</div>
               <div style={{display:"grid",gridTemplateColumns:"repeat(3,minmax(0,1fr))",gap:6}}>{["S-A","S-B","S-C"].map(label=><div key={label} style={{padding:"8px 3px",background:"#edf4ed",border:"1px solid #b6cdbb",borderRadius:6}}><strong>{label}</strong><div>Alternative</div></div>)}</div>
