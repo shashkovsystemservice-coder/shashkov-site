@@ -98,7 +98,7 @@ export default function StartupEnglish() {
             <div className="hero-mission">Professional marketing should not be a privilege of large companies.</div>
             <h1>Give a small business access to the work of a professional marketing team.</h1>
             <p className="en-overview-intro">Marketing Studio is developing a B2B software system to help SME owners obtain professional marketing results without having to define the specialist task or method in advance.</p>
-            <p className="en-overview-innovation"><strong>Our innovation hypothesis: reorganising professional marketing work.</strong> A software system is designed to determine what work an SME needs, govern its AI-assisted execution through professional methods and evidence checks, and preserve the grounds of results for selective review when information changes. The aim is to reduce the need for prior marketing expertise without simplifying the profession itself.</p>
+            <p className="en-overview-innovation"><strong>Our innovation hypothesis: reorganising professional marketing work.</strong> A software system is designed to determine what work an SME needs, govern its AI-assisted execution through professional methods and evidence checks, and preserve the grounds of results for selective review when information changes. The aim is to reduce the need for prior marketing expertise without simplifying the profession itself, while helping SMEs build their own capacity to manage marketing.</p>
             <div className="en-overview-actions">
               <a className="en-review-primary" href="#research-collaboration">Independent expert assessment <span aria-hidden="true">→</span></a>
               <a className="en-review-secondary" href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Explore interactive demo <span aria-hidden="true">↗︎</span></a>
@@ -141,9 +141,9 @@ export default function StartupEnglish() {
               <div className="en-company-model-grid" style={{marginTop:16}}>
                 <div><span>01 · PROFESSIONAL RESULT</span><strong>Get the work done</strong><small>Research, analysis, strategy or a management decision supported by appropriate methods and evidence.</small></div>
                 <div><span>02 · COMPANY KNOWLEDGE</span><strong>Keep what has been learned</strong><small>Retain verified facts, assumptions, decision grounds and dependencies in Marketing State for subsequent work.</small></div>
-                <div><span>03 · USER CAPABILITY</span><strong>Learn through real work</strong><small>Optionally explore why a method was selected, how evidence was assessed and why a decision is justified, using the company's own business question.</small></div>
+                <div><span>03 · USER CAPABILITY</span><strong>Build professional autonomy through real work</strong><small>Optionally explore method selection, evidence and alternatives through the company's own business questions, with the aim of developing independent judgement and the ability to manage subsequent work.</small></div>
               </div>
-              <p className="en-evidence-note">The third outcome is an educational hypothesis, not a demonstrated learning effect or a substitute for professional education.</p>
+              <p className="en-evidence-note">The third outcome is a capability-development hypothesis, not a demonstrated learning effect or a substitute for professional education. The system is intended to strengthen human judgement, not replace it.</p>
             </section>
             <div className="en-overview-founder">
           <a className="founder-intro" href="#founder" aria-label="About the founder Vladimir Shashkov">
@@ -172,7 +172,7 @@ export default function StartupEnglish() {
                 ["02 · Compose methods","Use Marketing Map and MASTER to choose applicable operations, prerequisites and necessary evidence."],
                 ["03 · Execute","Research Harness, AI-assisted operations and specialised methods collect and compare relevant information."],
                 ["04 · Check acceptance","Insufficient evidence triggers a return, further research or a qualified conclusion rather than unconditional acceptance."],
-                ["05 · Support the decision","Present findings, alternatives and limitations. The owner chooses; Marketing State retains the supporting grounds."],
+                ["05 · Support the decision","Present findings, alternatives and limitations. The owner can examine the reasoning and makes the final choice; Marketing State retains the supporting grounds."],
                 ["06 · Respond to change","If a critical buyer requirement changes, flag dependent findings and decisions while retaining unaffected work."]
               ].map(([title,detail],i)=><article key={title} className={`en-connected-step en-connected-step-${i+1}`} style={{padding:14,border:"1px solid #cbd8cd",background:"#edf4ed",borderRadius:6,position:"relative"}}><strong>{title}</strong><p style={{margin:"6px 0 0"}}>{detail}</p>{i<5 && <span className="en-route-arrow" aria-hidden="true">↓</span>}</article>)}
             </div>
@@ -286,7 +286,7 @@ export default function StartupEnglish() {
             <div className="en-mechanism-grid">
               <article style={{background:"#fff",border:"1px solid #cbd8cd",padding:16,borderRadius:6}}><small>DOCUMENTED METHOD · BOUNDED OFFLINE TEST</small><h3>Method-to-Evidence</h3><p>MASTER separates evidence acceptance from owner approval. In PILOT01 an explicitly unread critical source blocked unconditional acceptance in a forced ACCEPT test.</p><p><b>Limit:</b> this does not establish end-to-end research quality or validated adaptive routing.</p><a href="#research-evidence">Research evidence and limits →</a></article>
               <article style={{background:"#fff",border:"1px solid #cbd8cd",padding:16,borderRadius:6}}><small>BOUNDED RULE-BASED EXPERIMENT</small><h3>Decision Dependency &amp; Revision</h3><p>A hypothetical evidence change flagged 3 of 27 prepared fictional records, including the changed record itself; 24 were not flagged.</p><p><b>Limit:</b> this demonstrates selective flagging in a fixed example, not general accuracy or automatic strategy revision.</p><a href="#dependency-evidence">Experiment and limits →</a></article>
-              <article style={{background:"#fff",border:"1px solid #cbd8cd",padding:16,borderRadius:6}}><small>DEMONSTRATION · UX HYPOTHESIS</small><h3>Progressive Professional Disclosure</h3><p>The prepared demo illustrates optional contextual learning about research questions, evidence, strategic choices and execution review. Explanations should reflect recorded work, not generated justifications.</p><p><b>Limit:</b> independent usability and professional quality comparisons are still needed.</p><a href="#stage">Development and validation status →</a></article>
+              <article style={{background:"#fff",border:"1px solid #cbd8cd",padding:16,borderRadius:6}}><small>DEMONSTRATION · UX HYPOTHESIS</small><h3>Progressive Professional Disclosure</h3><p>The prepared demo illustrates optional contextual learning about research questions, evidence, strategic choices and execution review. Explanations should reflect recorded work, not generated justifications, and help users understand and challenge the reasoning without requiring a separate course.</p><p><b>Limit:</b> independent usability and professional quality comparisons are still needed.</p><a href="#stage">Development and validation status →</a></article>
             </div>
             <p>These are separate pieces of evidence, not proof of an integrated system or comparative superiority. The proposed comparative evaluation will measure accepted result quality, evidence coverage, revision accuracy, human effort and full delivery cost against strong alternatives.</p>
             <p><a href="#research-collaboration">Evidence register and request for independent review →</a></p>
@@ -788,7 +788,7 @@ export default function StartupEnglish() {
               <h2>Help test professional marketing tools against real SME challenges.</h2>
             </div>
             <p>
-              We seek collaboration with SME owners, marketers, researchers and technology partners. The next stage plans customer interviews and 3–5 pilot firms, subject to implementation and recruitment. Compare the same tasks against existing alternatives on accepted result quality, evidence coverage, revision accuracy, human effort and full delivery cost. Commercial validation will measure client acceptance, willingness to pay and repeat use.
+              We seek collaboration with SME owners, marketers, researchers and technology partners. The next stage plans customer interviews and 3–5 pilot firms, subject to implementation and recruitment. Compare the same tasks against existing alternatives on accepted result quality, evidence coverage, revision accuracy, human effort and full delivery cost. Commercial validation will measure client acceptance, willingness to pay and repeat use. A separate proposed capability study would assess whether users can explain decisions, identify evidence gaps and handle comparable tasks with less assistance over time.
             </p>
           </div>
           <div className="en-pilot-grid">
