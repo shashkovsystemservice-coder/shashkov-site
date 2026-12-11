@@ -103,11 +103,11 @@ export default function StartupEnglish() {
               <a className="en-review-primary" href="#research-collaboration">Independent expert assessment <span aria-hidden="true">→</span></a>
               <a className="en-review-secondary" href="https://marketing-studio-product-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Explore interactive demo <span aria-hidden="true">↗︎</span></a>
             </div>
-            <p className="en-evidence-note">Methodological specifications, prototypes and experimental reports available for independent review on request.</p>
+            <p className="en-evidence-note"><strong>Evidence at a glance:</strong> documented professional rules, an offline acceptance check and a bounded selective-revision experiment. <a href="#innovation-evidence">See findings and limits →</a></p>
             <section className="en-overview-evidence" aria-label="Documented development at a glance">
               <div className="en-overview-label">DOCUMENTED DEVELOPMENT AT A GLANCE</div>
               <div className="en-overview-metrics">
-                {[["13","Marketing domains"],["185","Marketing entities"],["21","Draft professional operation specifications"],["AI runtime","Experimental integration · partial live test"]].map(([value,label])=><div key={value}><strong>{value}</strong><small>{label}</small></div>)}
+                {[["13","Marketing domains"],["185","Marketing entities"],["21","MASTER RC5 draft operation cards"],["AI runtime","Experimental integration · partial live test"]].map(([value,label])=><div key={value}><strong>{value}</strong><small>{label}</small></div>)}
               </div>
             <div className="hero-proof">
               <span>DEVELOPMENT STATUS</span>
@@ -117,6 +117,7 @@ export default function StartupEnglish() {
             </div>
             </section>
             <nav className="en-overview-links" aria-label="Explore the project in detail">
+              <a href="#professional-route">Customer scenario <span aria-hidden="true">↓</span></a>
               <a href="#innovation">Innovation &amp; research <span aria-hidden="true">↓</span></a>
               <a href="#architecture">Architecture <span aria-hidden="true">↓</span></a>
               <a href="#stage">Development &amp; evidence <span aria-hidden="true">↓</span></a>
@@ -158,7 +159,104 @@ export default function StartupEnglish() {
         </div>
       </header>
 
+      <section className="startup-section" id="professional-route">
+        <div className="wrap">
+          <div className="sectionhead en-route-intro"><div className="eyebrow">THE CUSTOMER EXPERIENCE · TARGET SCENARIO</div><h2>What professional work could look like.</h2><p>The initial commercial hypothesis is a source-linked competitive research result for small technical and industrial B2B firms. The broader product is designed for individual work, connected work and ongoing marketing management.</p></div>
+          <figure className="en-connected-route-figure" aria-labelledby="en-connected-route-title" style={{margin:"24px 0",padding:"clamp(16px,3vw,28px)",border:"1px solid #cbd8cd",borderRadius:12,background:"#fff"}}>
+            <style>{`@media print { .en-connected-route-figure {break-before:auto;page-break-before:auto;break-inside:avoid;page-break-inside:avoid;padding:10px !important;margin:12px 0 !important;} .en-connected-route-grid {grid-template-columns:repeat(2,minmax(0,1fr)) !important;column-gap:32px !important;row-gap:26px !important;break-inside:avoid;page-break-inside:avoid;} .en-connected-route-grid article {padding:8px !important;} .en-connected-route-figure p {font-size:9pt !important;line-height:1.25 !important;} }`}</style>
+            <h3 id="en-connected-route-title" style={{marginTop:0}}>One business question, one connected professional route</h3>
+            <div style={{background:"#173e32",color:"#fff",padding:14,textAlign:"center",borderRadius:6}}><small style={{color:"#e1ebe2"}}>ILLUSTRATIVE TARGET SCENARIO · TECHNICAL B2B COMPANY</small><p style={{color:"#fff",fontWeight:700,margin:"6px 0 0"}}>Should we enter a new market?</p></div>
+            <div className="en-connected-route-grid" style={{display:"grid",gap:26,marginTop:24}}>
+              {[
+                ["01 · Determine the work","Use the question, company context and, where useful, self-assessment to identify the relevant market and buying needs."],
+                ["02 · Compose methods","Use Marketing Map and MASTER to choose applicable operations, prerequisites and necessary evidence."],
+                ["03 · Execute","Research Harness, AI-assisted operations and specialised methods collect and compare relevant information."],
+                ["04 · Check acceptance","Insufficient evidence triggers a return, further research or a qualified conclusion rather than unconditional acceptance."],
+                ["05 · Support the decision","Present findings, alternatives and limitations. The owner chooses; Marketing State retains the supporting grounds."],
+                ["06 · Respond to change","If a critical buyer requirement changes, flag dependent findings and decisions while retaining unaffected work."]
+              ].map(([title,detail],i)=><article key={title} className={`en-connected-step en-connected-step-${i+1}`} style={{padding:14,border:"1px solid #cbd8cd",background:"#edf4ed",borderRadius:6,position:"relative"}}><strong>{title}</strong><p style={{margin:"6px 0 0"}}>{detail}</p>{i<5 && <span className="en-route-arrow" aria-hidden="true">↓</span>}</article>)}
+            </div>
+            <div style={{marginTop:10,border:"1px dashed #819b85",padding:10,textAlign:"center",fontSize:".85rem"}}>Feedback and return paths: insufficient grounds → affected prerequisite; changed evidence → dependent decision review.</div>
+            <figcaption className="en-evidence-note">Illustrative target scenario, not a completed client project or integrated runtime demonstration. Routes may branch or return. Comparative validation remains a development milestone.</figcaption>
+          </figure>
+
+        </div>
+      </section>
+
       <section className="startup-section en-evidence-section" id="innovation">
+        <style>{`
+.en-mechanism-grid {display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:16px 0;}
+.en-mechanism-grid article {min-width:0;}
+.en-mechanism-grid h3 {font-size:clamp(1.05rem,1.7vw,1.3rem);line-height:1.25;margin:7px 0;overflow-wrap:normal;}
+.en-mechanism-grid p {margin:6px 0;}
+.en-mechanism-grid small {font-size:.7rem;letter-spacing:.04em;font-weight:700;}
+@media screen and (min-width:1000px) {.en-mechanism-grid {grid-template-columns:repeat(3,minmax(0,1fr));}}
+.en-innovation-comparison > div {border-radius:6px;}
+.en-innovation-comparison p {margin:6px 0 0;}
+.en-innovation-contribution strong {font-size:1.15em;}
+#innovation .en-stage-grid article > p:last-child {border-left:3px solid #659081;padding:10px 12px;background:#edf4ed;margin-top:14px;}
+#innovation .en-stage-grid article > p {line-height:1.65;}
+.en-target-architecture > div[aria-hidden] {font-size:1.25rem;line-height:1;} @media print {.sn-en .en-target-architecture > div[aria-hidden] {font-size:8pt !important;line-height:1 !important;}}
+.en-connected-route-grid {grid-template-columns:repeat(2,minmax(0,1fr));column-gap:42px !important;row-gap:34px !important;}
+.en-connected-step-3 {grid-column:2;grid-row:2;}
+.en-connected-step-4 {grid-column:1;grid-row:2;}
+.en-connected-step-5 {grid-column:1;grid-row:3;}
+.en-connected-step-6 {grid-column:2;grid-row:3;}
+.en-route-arrow {position:absolute;display:block;width:24px;height:24px;text-align:center;color:#317554;font-size:20px;line-height:24px;font-weight:700;z-index:1;pointer-events:none;}
+.en-connected-step-1 .en-route-arrow,.en-connected-step-5 .en-route-arrow {right:-34px;top:calc(50% - 12px);transform:rotate(-90deg);}
+.en-connected-step-3 .en-route-arrow {left:-34px;top:calc(50% - 12px);transform:rotate(90deg);}
+.en-connected-step-2 .en-route-arrow,.en-connected-step-4 .en-route-arrow {bottom:-30px;left:calc(50% - 12px);}
+.en-stage-status {display:inline-block;padding:5px 9px;border-radius:4px;max-width:100%;line-height:1.4;}
+.en-status-documented {background:#e3eee5;color:#214d37 !important;}
+.en-status-tested {background:#e0eaf1;color:#294e69 !important;}
+.en-status-pending {background:#f2eadb;color:#795b27 !important;}
+@media screen and (max-width:680px) {
+.en-connected-route-grid {grid-template-columns:minmax(0,1fr);}
+.en-connected-route-grid .en-connected-step {grid-column:auto;grid-row:auto;}
+.en-connected-route-grid .en-route-arrow {bottom:-30px;top:auto;left:calc(50% - 12px);right:auto;transform:none;}
+.en-target-architecture {overflow-wrap:anywhere;}
+}
+@media print {
+.en-connected-route-grid {column-gap:32px !important;row-gap:26px !important;}
+.en-route-arrow {width:20px;height:20px;font-size:16px;line-height:20px;}
+.en-connected-step-1 .en-route-arrow,.en-connected-step-5 .en-route-arrow {right:-27px;top:calc(50% - 10px);}
+.en-connected-step-3 .en-route-arrow {left:-27px;top:calc(50% - 10px);}
+.en-connected-step-2 .en-route-arrow,.en-connected-step-4 .en-route-arrow {bottom:-24px;left:calc(50% - 10px);}
+.en-innovation-comparison > div {break-inside:avoid;}
+.en-innovation-contribution,.en-stage-status {print-color-adjust:exact;-webkit-print-color-adjust:exact;}
+.sn-en {overflow:visible !important;min-height:0 !important;}
+.sn-en .startup-section,.sn-en .startup-hero {min-height:0 !important;overflow:visible !important;padding-top:14px !important;padding-bottom:14px !important;}
+.sn-en .en-stage-grid {display:block !important;}
+.sn-en .en-stage-grid article {display:block !important;break-inside:avoid;page-break-inside:avoid;margin-bottom:8px;padding:12px !important;}
+.sn-en .en-stage-grid article > .en-stage-mark {display:block;margin-bottom:4px;}
+.sn-en .en-stage-grid p {margin-bottom:8px !important;line-height:1.4 !important;}
+.sn-en .en-stage-status {white-space:normal;break-before:avoid;}
+.sn-en .en-company-book {display:block !important;break-inside:auto;page-break-inside:auto;padding:14px !important;}
+.sn-en .en-company-book > strong {display:block;margin:0 0 6px;break-after:avoid;}
+.sn-en .en-company-book > p {margin:0 0 8px;}
+.sn-en .en-commercial-model {break-inside:avoid;page-break-inside:avoid;}
+.sn-en .en-strategy-print {break-inside:avoid !important;page-break-inside:avoid !important;font-size:9pt;padding:10px !important;}
+.sn-en .en-strategy-flow {display:block !important;max-width:none !important;margin:6px 0 !important;font-size:9pt !important;line-height:1.15 !important;}
+.sn-en .en-strategy-flow > div {margin:3px 0 !important;}
+.sn-en .en-strategy-flow div {padding:4px !important;}
+.sn-en .en-strategy-flow div[aria-hidden] {padding:0 !important;}
+.sn-en .en-strategy-print p,.sn-en .en-strategy-print figcaption {font-size:9pt !important;line-height:1.25 !important;}
+.sn-en .en-target-architecture > small {display:block;break-before:avoid;}
+.sn-en .en-capability {display:block !important;break-inside:avoid;page-break-inside:avoid;}
+.sn-en h1,.sn-en h2,.sn-en h3,.sn-en .eyebrow {break-inside:avoid;page-break-inside:avoid;break-after:avoid;page-break-after:avoid;}
+.sn-en .en-mechanism-grid {display:block !important;margin:8px 0 !important;}
+.sn-en .en-mechanism-grid article {display:block !important;break-inside:avoid;page-break-inside:avoid;margin:0 0 7px;padding:9px !important;}
+.sn-en .en-mechanism-grid h3 {font-size:12pt !important;line-height:1.2 !important;}
+.sn-en .en-mechanism-grid p {font-size:9pt !important;line-height:1.3 !important;}
+.sn-en .en-route-intro {break-inside:avoid;break-after:avoid;page-break-after:avoid;margin-bottom:6px !important;}
+.sn-en .en-connected-route-figure {break-inside:auto !important;page-break-inside:auto !important;}
+.sn-en .en-connected-route-grid {break-inside:avoid;page-break-inside:avoid;}
+.sn-en .en-founder-section .wrap {display:block !important;min-height:0 !important;}
+.sn-en .en-founder-section img {max-height:110px !important;width:auto !important;object-fit:contain !important;}
+.sn-en .founder-credentials > div {break-inside:avoid;page-break-inside:avoid;}
+
+}
+`}</style>
         <div className="wrap">
           <div className="sectionhead">
             <div className="eyebrow">INNOVATION &amp; RESEARCH FOUNDATIONS</div>
@@ -171,8 +269,123 @@ export default function StartupEnglish() {
             <article><span className="en-stage-mark">02</span><h3>Specialised tools and platforms</h3><p><strong>Choosing the right work and connecting tools.</strong> A tool may perform a specific task well without establishing whether that task is the work the company needs most. The owner may still need to select and connect tools.</p><p>The OECD's UK study identifies difficulty choosing digital tools that meet specific operational needs (<a href="https://www.oecd.org/en/publications/sme-technology-adoption-in-the-united-kingdom_5f25ce2a-en/full-report/main-findings-from-the-consultation-process_5320b0bc.html" target="_blank" rel="noopener noreferrer">OECD, 2026 ↗︎</a>). Research on engineering SME tool stacks identifies integration, human, organisational, methodological and cost factors affecting implementation (<a href="https://journals.sagepub.com/doi/10.1177/18479790251383180" target="_blank" rel="noopener noreferrer">Balder et al., 2025 ↗︎</a>).</p><p><strong>Our proposed response:</strong> determine applicable work from Marketing Map, MASTER and company context, then connect its results within a shared company model rather than requiring owners to coordinate every tool themselves.</p></article>
             <article><span className="en-stage-mark">03</span><h3>General-purpose AI</h3><p><strong>Professional reliability depends on task formulation and verification.</strong> Access to AI does not guarantee appropriate task formulation, sound professional methods or a reliable result.</p><p>A pilot study of 81 B2B market-research outputs from ChatGPT, Gemini and Perplexity found differences by prompt design and tool, and proposed rules for accepting, reviewing or redoing work (<a href="https://doi.org/10.1108/jbim-07-2025-0700" target="_blank" rel="noopener noreferrer">Saxena &amp; Mahajan, 2026 ↗︎</a>). In scientific synthesis, a specialised retrieval architecture improved citation accuracy compared with a general-purpose model (<a href="https://pubmed.ncbi.nlm.nih.gov/41639446/" target="_blank" rel="noopener noreferrer">Asai et al., Nature, 2026 ↗︎</a>). A developer's study found that reasoning-model explanations could omit factors influencing the answer (<a href="https://www.anthropic.com/research/reasoning-models-dont-say-think" target="_blank" rel="noopener noreferrer">Anthropic research, 2025 ↗︎</a>).</p><p><strong>Our proposed response:</strong> professional operation contracts and evidence requirements govern AI-assisted work. Recorded methods, sources, checks and decision grounds support review, rather than relying on generated explanations alone.</p></article>
           </div>
-          <div className="en-company-book"><strong>The proposed innovation: reorganising professional marketing work</strong><p>The proposed innovation concerns how professional marketing work is organised and how SMEs access it. We start from the discipline itself: Marketing Map describes its concepts and relationships; MASTER specifies when operations apply, what they require and what makes a result acceptable. Together with company-specific knowledge, these foundations are intended to determine the necessary and sufficient work for a non-specialist's business need, selecting and combining specialised professional methods with explicit prerequisites, evidence checks and returns when grounds are insufficient.</p><p>AI assists selected intellectual operations under professional rules, alongside software checks and human judgement. The aim is to reduce the owner's need for prior marketing expertise while retaining the grounds of results, connecting subsequent decisions and supporting learning through work. The owner retains responsibility for business choices.</p><p>Existing marketing operating systems also combine structured procedures, company context and governance. The proposed method of determining necessary work is our focus for comparative validation: result quality, human effort and total delivery cost. Superiority has not been established.</p><p>A further design objective is to extend the system's professional capabilities through the systematic study, validation and integration of specialised methods and professional problem-solving experience within a shared methodological architecture.</p></div>
-          <div className="en-company-book"><strong>Research informing the proposed architecture</strong><p>The MSI marketing-AI taxonomy identifies workflow redesign and the assessment of AI quality and value as directions for further development (<a href="https://msi.org/working-paper/tracking-progress-of-ai-adoption-a-marketing-applications-taxonomy-and-scorecard/" target="_blank" rel="noopener noreferrer">Keller, Kotler &amp; Richey, 2026 ↗︎</a>). An INSEAD/HBS field experiment with 515 startups highlights the value of information about reorganising workflows around AI (<a href="https://sites.insead.edu/facultyresearch/research/doc.cfm?did=75343" target="_blank" rel="noopener noreferrer">Kim et al., 2026 working paper ↗︎</a>). ESOMAR's professional guidance stresses validation and documentation in AI-assisted research (<a href="https://preview.esomar.org/resources/publications/10-questions-to-consider-when-using-ai-in-the-research-process" target="_blank" rel="noopener noreferrer">ESOMAR, 2026 ↗︎</a>).</p><p>These sources inform the proposed architecture; they do not establish Marketing Studio's originality, compliance or effectiveness.</p></div>
+          <div className="en-company-book">
+            <strong>The proposed innovation: a method-governed system for professional marketing work</strong>
+            <p><strong>Not another tool that simply generates marketing advice.</strong> Marketing Studio's innovation hypothesis is a domain-specific system that translates a business need into relevant professional work. It connects a marketing knowledge model with formalised operations and specialised methods, checks evidence before accepting results, and retains the grounds of company decisions so that changed assumptions can trigger targeted review. The intended outcome is to make professional marketing work more accessible to SMEs without requiring the owner to define every expert task in advance.</p>
+            <p><strong>Important boundary:</strong> this is the proposed integrated mechanism. Its end-to-end implementation and comparative advantage have not yet been validated.</p>
+            <div className="en-innovation-comparison" style={{display:"grid",gap:10,margin:"18px 0"}}>
+              <div style={{background:"#fff",border:"1px solid #cbd8cd",padding:14}}><strong>Existing approaches</strong><p>MAPS Intelligence describes a marketing ontology and connected knowledge; Robotic Marketer offers a strategy-to-execution cycle. Professional workflows, company context and governance are not new in themselves.</p></div>
+              <div className="en-innovation-contribution" style={{background:"#173e32",border:"1px solid #173e32",padding:"20px 18px",color:"#fff"}}><strong style={{color:"#fff"}}>Our proposed contribution</strong><p style={{color:"#e1ebe2"}}>Connect a formalised marketing domain with operation contracts, conditional method composition, evidence acceptance and selective revision. Reduce the need for prior expertise without simplifying professional work.</p></div>
+              <div style={{background:"#fff",border:"1px solid #cbd8cd",padding:14}}><strong>What must be demonstrated</strong><p>Whether this combination provides a more appropriate professional result with less owner coordination and acceptable total cost. Comparative superiority has not been established.</p></div>
+            </div>
+            <p><b>Documented own work:</b> Marketing Map RC3, MASTER v1.5 and draft RC5 operation specifications, research acceptance rules and management methodologies. Established marketing methods, graph and workflow techniques and external AI models are enabling foundations, not inventions claimed by the project. AI assists intellectual operations; the owner retains responsibility for decisions.</p>
+          </div>
+          <div className="en-company-book" id="innovation-evidence">
+            <div className="eyebrow">EVIDENCE FOR THE PROPOSED MECHANISMS</div>
+            <h2>What has been documented and tested?</h2>
+            <div className="en-mechanism-grid">
+              <article style={{background:"#fff",border:"1px solid #cbd8cd",padding:16,borderRadius:6}}><small>DOCUMENTED METHOD · BOUNDED OFFLINE TEST</small><h3>Method-to-Evidence</h3><p>MASTER separates evidence acceptance from owner approval. In PILOT01 an explicitly unread critical source blocked unconditional acceptance in a forced ACCEPT test.</p><p><b>Limit:</b> this does not establish end-to-end research quality or validated adaptive routing.</p><a href="#research-evidence">Research evidence and limits →</a></article>
+              <article style={{background:"#fff",border:"1px solid #cbd8cd",padding:16,borderRadius:6}}><small>BOUNDED RULE-BASED EXPERIMENT</small><h3>Decision Dependency &amp; Revision</h3><p>A hypothetical evidence change flagged 3 of 27 prepared fictional records, including the changed record itself; 24 were not flagged.</p><p><b>Limit:</b> this demonstrates selective flagging in a fixed example, not general accuracy or automatic strategy revision.</p><a href="#dependency-evidence">Experiment and limits →</a></article>
+              <article style={{background:"#fff",border:"1px solid #cbd8cd",padding:16,borderRadius:6}}><small>DEMONSTRATION · UX HYPOTHESIS</small><h3>Progressive Professional Disclosure</h3><p>The prepared demo illustrates optional contextual learning about research questions, evidence, strategic choices and execution review. Explanations should reflect recorded work, not generated justifications.</p><p><b>Limit:</b> independent usability and professional quality comparisons are still needed.</p><a href="#stage">Development and validation status →</a></article>
+            </div>
+            <p>These are separate pieces of evidence, not proof of an integrated system or comparative superiority. The proposed comparative evaluation will measure accepted result quality, evidence coverage, revision accuracy, human effort and full delivery cost against strong alternatives.</p>
+            <p><a href="#research-collaboration">Evidence register and request for independent review →</a></p>
+          </div>
+          <div className="en-company-book"><strong>Why now? From AI assistance to professional work</strong><p>AI creates a technological opportunity to scale parts of intellectual professional work. The challenge is not simply generating more answers, but determining the appropriate work, governing its execution and checking its results against professional requirements.</p><strong>Research informing the proposed architecture</strong><p>The MSI marketing-AI taxonomy identifies workflow redesign and the assessment of AI quality and value as directions for further development (<a href="https://msi.org/working-paper/tracking-progress-of-ai-adoption-a-marketing-applications-taxonomy-and-scorecard/" target="_blank" rel="noopener noreferrer">Keller, Kotler &amp; Richey, 2026 ↗︎</a>). An INSEAD/HBS field experiment with 515 startups highlights the value of information about reorganising workflows around AI (<a href="https://sites.insead.edu/facultyresearch/research/doc.cfm?did=75343" target="_blank" rel="noopener noreferrer">Kim et al., 2026 working paper ↗︎</a>). ESOMAR's professional guidance stresses validation and documentation in AI-assisted research (<a href="https://preview.esomar.org/resources/publications/10-questions-to-consider-when-using-ai-in-the-research-process" target="_blank" rel="noopener noreferrer">ESOMAR, 2026 ↗︎</a>).</p><p>These sources inform the proposed architecture; they do not establish Marketing Studio's originality, compliance or effectiveness.</p></div>
+          <div className="en-company-book" id="innovation-example">
+            <div className="eyebrow">ILLUSTRATIVE PROFESSIONAL ROUTE</div>
+            <h3 style={{margin:"8px 0 10px",fontSize:"clamp(19px, 2.2vw, 25px)"}}>One business question — a traceable chain of professional work</h3>
+            <p><strong>Example:</strong> a technical B2B SME sees fewer qualified opportunities convert into orders. The system should not jump straight to “increase advertising”. It should determine what professional work is relevant to the actual uncertainty.</p>
+            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(220px,100%),1fr))",gap:10,margin:"14px 0"}}>
+              {[
+                ["01","Define the business question","Where is conversion being lost, and what decision does the owner need to make?"],
+                ["02","Determine relevant work","Check segment fit, buyer needs, value proposition, differentiation, price and sales process — only where relevant."],
+                ["03","Select professional methods","For example: CRM funnel analysis, win/loss interviews, buyer research, competitor-offer comparison or unit economics."],
+                ["04","Establish the evidence","Connect findings to sources, dates and context. Distinguish verified facts, hypotheses, contradictions and missing evidence."],
+                ["05","Accept a bounded result","Present supported findings and decision options; keep unresolved questions visible rather than filling gaps with confident guesses."],
+                ["06","Update and review","Record accepted company knowledge and flag only those existing decisions whose assumptions depend on changed evidence."]
+              ].map(([number,title,detail])=><article key={number} style={{border:"1px solid #cbd8cd",background:"#fff",padding:14,borderRadius:6,minWidth:0}}>
+                <small style={{fontWeight:800,letterSpacing:".08em",color:"#476555"}}>{number} · PROPOSED STEP</small>
+                <h4 style={{margin:"7px 0",fontSize:"1rem",color:"#173e32"}}>{title}</h4>
+                <p style={{margin:0,lineHeight:1.55}}>{detail}</p>
+              </article>)}
+            </div>
+            <p><strong>What this illustrates:</strong> the proposed connection between business need, applicable professional operations, methods, evidence, accepted results, company state and decision review. It is an illustrative target route — not a completed customer case, a live autonomous workflow or proof of improved conversion.</p>
+          </div>
+
+          <div className="en-company-book" id="comparison-hypothesis">
+            <div className="eyebrow">ALTERNATIVES · COMPARATIVE HYPOTHESIS</div>
+            <h3 style={{margin:"8px 0 10px",fontSize:"clamp(19px, 2.2vw, 25px)"}}>The real test is against the ways SMEs can already get the work done</h3>
+            <p>The strongest substitute may be an experienced marketing professional using a general-purpose AI assistant. Marketing Studio must be compared with this practical alternative — not merely with isolated software features.</p>
+            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(230px,100%),1fr))",gap:10,margin:"14px 0"}}>
+              <article style={{border:"1px solid #cbd8cd",background:"#fff",padding:14,borderRadius:6}}>
+                <small>STRONGEST PRACTICAL SUBSTITUTE</small>
+                <h4 style={{margin:"7px 0",fontSize:"1rem"}}>Experienced marketer + general-purpose AI</h4>
+                <p style={{margin:0}}>Can combine professional judgement with flexible AI assistance. The comparison question is whether a formalised marketing domain, operation rules and evidence controls can make reliable work more accessible with less dependence on expert task-framing.</p>
+              </article>
+              <article style={{border:"1px solid #cbd8cd",background:"#fff",padding:14,borderRadius:6}}>
+                <small>SPECIALIST TOOLS</small>
+                <h4 style={{margin:"7px 0",fontSize:"1rem"}}>Research and competitive-intelligence platforms</h4>
+                <p style={{margin:0}}>Can support defined research, information and monitoring tasks. The comparison question is how research findings are carried into a reusable professional decision process and company-specific knowledge.</p>
+              </article>
+              <article style={{border:"1px solid #cbd8cd",background:"#fff",padding:14,borderRadius:6}}>
+                <small>MANAGEMENT SYSTEMS</small>
+                <h4 style={{margin:"7px 0",fontSize:"1rem"}}>Marketing planning and execution platforms</h4>
+                <p style={{margin:0}}>Can support planning, campaign execution, workflows and performance reporting. The comparison question is how the appropriate professional work and evidence requirements are determined before plans are produced.</p>
+              </article>
+              <article style={{border:"1px solid #cbd8cd",background:"#fff",padding:14,borderRadius:6}}>
+                <small>STRUCTURED DECISION SUPPORT</small>
+                <h4 style={{margin:"7px 0",fontSize:"1rem"}}>Innovation and decision-support systems</h4>
+                <p style={{margin:0}}>Can provide structured methods, assessments, stage gates and decision records. The comparison question is how marketing-specific knowledge, specialised methods and company-state dependencies are connected.</p>
+              </article>
+            </div>
+            <p><strong>Fair-comparison rule:</strong> these are comparison categories, not claims that any named provider lacks a capability. Public feature descriptions cannot establish absence. Functional overlap and differences must be checked through current documentation and hands-on tests.</p>
+          </div>
+
+          <div className="en-company-book" id="method-foundations">
+            <div className="eyebrow">RESEARCH FOUNDATIONS · DESIGN RATIONALE</div>
+            <h3 style={{margin:"8px 0 10px",fontSize:"clamp(19px, 2.2vw, 25px)"}}>The architecture draws on established research — and makes a specific integration hypothesis</h3>
+            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(260px,100%),1fr))",gap:10,margin:"14px 0"}}>
+              <div style={{border:"1px solid #cbd8cd",background:"#fff",padding:13,borderRadius:6}}>
+                <strong>Knowledge engineering</strong>
+                <p style={{margin:"6px 0"}}>Schreiber et al. (2000), <em>Knowledge Engineering and Management: The CommonKADS Methodology</em>.</p>
+                <small>Informs the separation of domain knowledge, task knowledge and inference knowledge — relevant to distinguishing Marketing Map, professional operations and task routes.</small>
+              </div>
+              <div style={{border:"1px solid #cbd8cd",background:"#fff",padding:13,borderRadius:6}}>
+                <strong>Marketing decision support</strong>
+                <p style={{margin:"6px 0"}}>van Bruggen &amp; Wierenga (2010), <em>Marketing Decision Making and Decision Support</em>.</p>
+                <small>Informs human-centred decision support and the use of different modes of professional problem-solving rather than assuming full automation.</small>
+              </div>
+              <div style={{border:"1px solid #cbd8cd",background:"#fff",padding:13,borderRadius:6}}>
+                <strong>Marketing planning and control</strong>
+                <p style={{margin:"6px 0"}}>Alsem (2024), <em>Strategic Marketing Planning</em>; McDonald, Wilson &amp; Chaffey (2024), <em>Marketing Plans</em>, 9th ed.</p>
+                <small>Informs the relationship between strategic choices, operational planning, implementation and review.</small>
+              </div>
+              <div style={{border:"1px solid #cbd8cd",background:"#fff",padding:13,borderRadius:6}}>
+                <strong>Enterprise and platform architecture</strong>
+                <p style={{margin:"6px 0"}}>Ross, Weill &amp; Robertson (2006), <em>Enterprise Architecture as Strategy</em>; Brinker (2016), <em>Hacking Marketing</em>.</p>
+                <small>Informs the distinction between integration and standardisation, and the use of modular, connected capabilities rather than one monolithic workflow.</small>
+              </div>
+              <div style={{border:"1px solid #cbd8cd",background:"#fff",padding:13,borderRadius:6}}>
+                <strong>Marketing capabilities</strong>
+                <p style={{margin:"6px 0"}}>Moorman &amp; Day (2016), <em>Organizing for Marketing Excellence</em>.</p>
+                <small>Informs the view of marketing as organisational capabilities, configuration and human capital — not only a collection of analytical tools.</small>
+              </div>
+            </div>
+            <p>These works provide conceptual and methodological foundations. They do not prove that Marketing Studio's particular combination is original, technically complete or effective. The contribution must be assessed at the level of the integrated marketing-specific mechanism and its observed outcomes.</p>
+          </div>
+
+          <div className="en-company-book" id="validation-plan">
+            <div className="eyebrow">VALIDATION PLAN · NOT YET COMPLETED</div>
+            <h3 style={{margin:"8px 0 10px",fontSize:"clamp(19px, 2.2vw, 25px)"}}>How we will test whether the difference is material</h3>
+            <p>The central hypothesis requires a fair comparison on the same real business problem, with the same source information and comparable time and resource limits.</p>
+            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(210px,100%),1fr))",gap:10,margin:"14px 0"}}>
+              <div style={{border:"1px solid #cbd8cd",padding:13,background:"#fff",borderRadius:6}}><strong>01 · Compare approaches</strong><p>Experienced marketer + general-purpose AI; relevant specialist tools; and the Marketing Studio prototype when the route is sufficiently integrated to test.</p></div>
+              <div style={{border:"1px solid #cbd8cd",padding:13,background:"#fff",borderRadius:6}}><strong>02 · Independent assessment</strong><p>Have independent marketing professionals assess anonymised outputs against a pre-agreed rubric, without assuming which approach produced each result.</p></div>
+              <div style={{border:"1px solid #cbd8cd",padding:13,background:"#fff",borderRadius:6}}><strong>03 · Measure the trade-offs</strong><p>Assess problem framing, method fit, evidence coverage, unsupported claims, decision quality, revision errors, owner effort, elapsed time and full delivery cost.</p></div>
+            </div>
+            <p><strong>Current status:</strong> this is a proposed evaluation design. Comparative results, independent validation, demonstrated willingness to pay and measured cost advantages are not yet established. The next empirical work should focus on a narrow initial use case in technical B2B SMEs, then test the route with real business needs and pilot users.</p>
+          </div>
         </div>
       </section>
 
@@ -216,9 +429,9 @@ export default function StartupEnglish() {
           </div>
           <div style={{marginTop:32}} aria-label="Proposed methodological and technological architecture">
             <div className="sectionhead" style={{marginBottom:16}}><div className="eyebrow">METHODOLOGICAL &amp; TECHNOLOGICAL INNOVATION</div><h2>Professional knowledge governs professional work.</h2><p><strong>The proposed mechanism uses formalised professional knowledge to govern the determination, composition, execution, validation and revision of work.</strong> Our methodological development synthesises academic marketing knowledge and professional practice through specification and experimental refinement. Marketing Map defines concepts and relationships; MASTER specifies the general professional operations and their conditions. Specialised algorithms supply concrete methods for those operations. The proposed execution layer determines which methods are necessary, how they can be combined and which prerequisites must be satisfied in the context of each company, whose facts, evidence and decisions are maintained separately in Marketing State. This is intended to extend professional capabilities by integrating validated methods into a shared architecture rather than building isolated tools for every new task. Alongside academic knowledge and specialised professional methods, we are studying professional marketing cases and practical problem-solving experience to explore how they can enrich the methodology and support the resolution of complex business problems.</p></div>
-            <div className="en-target-architecture" style={{display:"grid",gap:12,border:"1px solid #cbd8cd",padding:"clamp(14px,3vw,28px)",background:"#f7f8f3"}}>
-              <style>{`@media print { .en-target-architecture { break-inside:avoid; page-break-inside:avoid; gap:5px !important; padding:10px !important; font-size:9pt; line-height:1.25; } .en-target-architecture div { padding:6px !important; } .en-target-architecture div[aria-hidden] { padding:0 !important; line-height:1; } .en-target-architecture p { font-size:inherit !important; line-height:1.25 !important; margin:3px 0 0 !important; } .en-target-architecture small { font-size:8pt; } .en-target-architecture .en-method-examples { padding:0 !important; gap:3px !important; } .en-method-examples span { padding:3px !important; font-size:8pt !important; } }`}</style>
-              <div style={{textAlign:"center",padding:12,background:"#e5efe3",color:"#173e32",fontWeight:700}}>Business question or self-assessment</div>
+            <div className="en-target-architecture" style={{display:"grid",gap:10,border:"1px solid #cbd8cd",padding:"clamp(14px,3vw,28px)",background:"#f7f8f3"}}>
+              <style>{`@media print { .en-target-architecture { display:block !important; break-before:auto; page-break-before:auto; break-inside:avoid; page-break-inside:avoid; padding:7px !important; font-size:8pt; line-height:1.1; } .en-target-architecture > div {margin-bottom:2px !important;} .en-target-architecture div { padding:4px !important; } .en-target-architecture div[aria-hidden] { padding:0 !important; line-height:1; } .en-target-architecture p { font-size:inherit !important; line-height:1.25 !important; margin:3px 0 0 !important; } .en-target-architecture small { font-size:8pt; } .en-target-architecture .en-method-examples { padding:0 !important; gap:3px !important; } .en-method-examples span { padding:3px !important; font-size:8pt !important; } }`}</style>
+              <div style={{textAlign:"center",padding:12,background:"#e5efe3",color:"#173e32"}}><strong>Business question or self-assessment</strong><p style={{margin:"5px 0 0"}}>A specific question can enter directly; self-assessment can identify work areas and information gaps when the need is unclear.</p></div>
               <div aria-hidden="true" style={{textAlign:"center",color:"#317554"}}>↕</div>
               <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(220px,100%),1fr))",gap:12}}>
                 <div style={{border:"1px solid #cbd8cd",padding:16,background:"#fff"}}><strong>Marketing Map · domain knowledge</strong><p style={{margin:"6px 0 0"}}>Concepts, entities, relationships and applicable professional knowledge.</p></div>
@@ -227,14 +440,14 @@ export default function StartupEnglish() {
               <div aria-hidden="true" style={{textAlign:"center",color:"#317554"}}>↕</div>
               <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(220px,100%),1fr))",gap:12,alignItems:"stretch"}}>
                 <div style={{background:"#173e32",color:"#fff",padding:16,gridColumn:"1 / -1"}}><strong style={{color:"#fff"}}>Proposed execution layer · determines the work</strong><p style={{color:"#e1ebe2",margin:"6px 0 0"}}>Use professional rules and company context to select only applicable operations, resolve prerequisites and compose methods. Check evidence; return, revise or stop when necessary. For example, a pricing question may require customer research and unit economics rather than a complete marketing strategy.</p></div>
-                <div style={{border:"1px solid #cbd8cd",padding:16,background:"#fff"}}><strong>Specialised professional algorithms · supply the methods</strong><p style={{margin:"6px 0 0"}}>Methods connect to operation contracts through applicability conditions, inputs, outputs and evidence requirements. Specialised routes may combine operations, branch and return to earlier prerequisites.</p><div className="en-method-examples" style={{display:"grid",gridTemplateColumns:"repeat(2,minmax(0,1fr))",gap:5,marginTop:8}}>{["Market research","Competitive analysis","Segmentation","Customer research","Pricing","Positioning","Unit economics","Marketing audit","Growth planning","Performance evaluation"].map(method=><span key={method} style={{border:"1px solid #cbd8cd",background:"#edf4ed",padding:5,fontSize:".8rem",lineHeight:1.2}}>{method}</span>)}</div><div style={{border:"1px dashed #819b85",padding:6,marginTop:6,textAlign:"center",fontSize:".8rem"}}>+ Further methods, subject to validation</div><small style={{display:"block",marginTop:6}}>Illustrative method categories, not implemented modules. Method mapping and integration under development.</small></div><div style={{border:"1px solid #cbd8cd",padding:16,background:"#fff"}}><strong>Professional problem-solving experience</strong><p style={{margin:"6px 0 0"}}>Research into professional cases and how practical marketing problems are solved.</p><div className="en-method-examples" style={{display:"grid",gridTemplateColumns:"repeat(2,minmax(0,1fr))",gap:5,marginTop:8}}>{["Professional case studies","Practical marketing problems","Documented solutions","Professional assessment criteria"].map(item=><span key={item} style={{border:"1px solid #cbd8cd",background:"#edf4ed",padding:5,fontSize:".8rem",lineHeight:1.2}}>{item}</span>)}</div><small style={{display:"block",marginTop:6}}>Research in progress. Potential integration into professional methods and decision processes is being explored.</small></div>
+                <div style={{border:"1px solid #cbd8cd",padding:16,background:"#fff"}}><strong>Specialised professional algorithms · supply the methods</strong><p style={{margin:"6px 0 0"}}>Methods connect to operation contracts through applicability conditions, inputs, outputs and evidence requirements. Specialised routes may combine operations, branch and return to earlier prerequisites.</p><div className="en-method-examples" style={{display:"grid",gridTemplateColumns:"repeat(2,minmax(0,1fr))",gap:5,marginTop:8}}>{["Market research","Competitive analysis","Segmentation","Customer research","Pricing","Positioning","Unit economics","Marketing audit","Growth planning","Performance evaluation"].map(method=><span key={method} style={{border:"1px solid #cbd8cd",background:"#edf4ed",padding:5,fontSize:".8rem",lineHeight:1.2}}>{method}</span>)}</div><div style={{border:"1px dashed #819b85",padding:6,marginTop:6,textAlign:"center",fontSize:".8rem"}}>+ Further methods, subject to validation</div><small style={{display:"block",marginTop:6}}>Illustrative method categories, not implemented modules. Method mapping and integration under development.</small></div><div style={{border:"1px solid #cbd8cd",padding:16,background:"#fff"}}><strong>Professional problem-solving experience</strong><p style={{margin:"6px 0 0"}}>Research into structured knowledge from professional cases to recognise decision situations, compare alternatives and identify evidence gaps. Previous answers cannot substitute for evidence about the company.</p><div className="en-method-examples" style={{display:"grid",gridTemplateColumns:"repeat(2,minmax(0,1fr))",gap:5,marginTop:8}}>{["Professional case studies","Practical marketing problems","Documented solutions","Professional assessment criteria"].map(item=><span key={item} style={{border:"1px solid #cbd8cd",background:"#edf4ed",padding:5,fontSize:".8rem",lineHeight:1.2}}>{item}</span>)}</div><small style={{display:"block",marginTop:6}}>Research in progress. Potential integration into professional methods and decision processes is being explored.</small></div>
               </div>
-              <div style={{textAlign:"center",fontSize:".85rem",color:"#425f50"}}>Selection and composition ↔ method execution and evidence checks · Research Harness, AI assistance, software checks and human judgement as applicable</div>
+              <div aria-hidden="true" style={{textAlign:"center",color:"#317554"}}>↕</div><div style={{border:"1px solid #a9c4b0",borderTop:"3px solid #659081",padding:12,background:"#fff",textAlign:"center"}}><strong>Method execution and evidence checks · Research Harness and other applicable methods</strong><p style={{margin:"5px 0 0",fontSize:".85rem"}}>AI can assist interpretation, research, analysis and synthesis across the workflow. Professional rules, software checks and human judgement govern acceptance as applicable.</p></div>
               <div aria-hidden="true" style={{textAlign:"center",color:"#317554"}}>↕</div>
-              <div style={{border:"1px solid #a9c4b0",padding:16,background:"#e5efe3",textAlign:"center"}}><strong>Marketing State · company-specific knowledge</strong><p style={{margin:"6px 0 0"}}>Facts, hypotheses, evidence, decisions and dependencies · reuse valid knowledge · flag affected decisions for review.</p></div>
+              <div style={{border:"2px solid #659081",padding:16,background:"#e5efe3",textAlign:"center"}}><strong>Marketing State · company-specific knowledge</strong><p style={{margin:"6px 0 0"}}>Facts, hypotheses, evidence, decisions and dependencies · reuse knowledge after checking relevance, currency and provenance · flag affected decisions for review.</p></div>
               <div aria-hidden="true" style={{textAlign:"center",color:"#317554"}}>↕</div>
               <div style={{textAlign:"center",padding:12,background:"#fff",border:"1px solid #cbd8cd"}}><strong>Professional results · strategy · plan · budget · control</strong><p style={{margin:"6px 0 0"}}>New observations feed back into knowledge and decisions.</p></div>
-              <small>Target functional architecture. Routes may branch, run in parallel or return to missing prerequisites. Method integration, routing and integrated execution require validation. The role and integration of case-derived knowledge remain research questions.</small>
+              <div style={{border:"1px dashed #819b85",borderLeft:"4px solid #659081",background:"#edf4ed",padding:10,textAlign:"center",color:"#173e32",fontSize:".85rem"}}><strong>↺ Feedback to work determination and execution</strong><p style={{margin:"4px 0 0"}}>Marketing State supplies relevant, validated company context to the execution layer for the next question or revision.</p></div><small>Target functional architecture. Routes may branch, run in parallel or return to missing prerequisites. Method integration, routing and integrated execution require validation. The role and integration of case-derived knowledge remain research questions.</small>
             </div>
           </div>
           <figure className="ms-master-route" aria-labelledby="ms-master-route-title" style={{margin:"24px 0",padding:"clamp(16px, 3vw, 28px)",border:"1px solid #cbd8cd",borderRadius:12,background:"#fff",minWidth:0}}>
@@ -314,11 +527,10 @@ export default function StartupEnglish() {
             </div>
             <figcaption style={{fontSize:".85rem",color:"#425f50",lineHeight:1.6,marginTop:12}}>ICP: ideal customer profile · JTBD: job to be done · CVP: customer value proposition · USP: unique selling proposition. Simplified public extract from MASTER v1.5. Research may run in parallel or be repeated; the return point depends on the cause of the failed check. This illustrates documented methodological rules, not a completed client project or a validated autonomous execution engine.</figcaption>
           </figure>
-          <div className="en-stage-grid" style={{marginTop:22}}>
-            <article><span className="en-stage-mark">01</span><h3>Method-to-Evidence</h3><p><strong>Example from the documented MASTER v1.5:</strong> EVIDENCE PASS and OWNER APPROVAL are separate checks. Insufficient evidence calls for a hypothesis and a research task, not an approved conclusion. Evidence acceptance does not replace the owner&#39;s decision.</p><b style={{gridColumn:"2 / -1",minWidth:0}}>Documented rule · integrated automation not validated</b></article>
-            <article><span className="en-stage-mark">02</span><h3>Decision Dependency &amp; Revision</h3><p>Marketing State is intended to retain company facts, hypotheses, evidence and decisions with explicit relationships. Changed evidence should flag affected decisions for review while preserving valid independent work.</p><b>Target mechanism</b></article>
-            <article><span className="en-stage-mark">03</span><h3>Progressive Professional Disclosure</h3><p>A non-specialist should be able to obtain a professional result without first completing a marketing course. If the user chooses to explore further, the same work can reveal the professional reasoning: why an operation is necessary, how the method works, which evidence is sufficient and why alternatives were rejected. Explanations should reflect recorded professional work rather than merely generated justifications. The demonstration includes contextual learning about research questions, evidence, strategic choices and execution review; the proposed product extends this across all three modes of use. The hypothesis is that repeated engagement with real business tasks can develop the owner’s marketing understanding and ability to evaluate decisions.</p><b>User experience and learning hypothesis · educational effectiveness not validated</b></article>
-            <article><span className="en-stage-mark">04</span><h3>Methodology, AI, software and human judgement</h3><p>The professional domain model and operation rules are intended to guide AI independently of a particular language model. Software coordinates checks and state; AI assists intellectual operations; people provide context and approve decisions.</p><b>Proposed execution architecture</b></article>
+          <div className="en-company-book en-execution-roles" style={{marginTop:22}}>
+            <strong>Methodology, AI, software and human judgement</strong>
+            <p>The professional domain model and operation rules are intended to guide AI independently of a particular language model. AI may assist interpretation, research, analysis, synthesis and comparison of alternatives; software coordinates structured state, dependencies and formal checks. People supply context and approve business decisions. This is a design objective; experimental AI integration currently concerns Research Harness.</p>
+            <p><a href="#innovation-evidence">Review the three innovation mechanisms and their evidence →</a></p>
           </div>
         </div>
       </section>
@@ -371,7 +583,7 @@ export default function StartupEnglish() {
             <div className="eyebrow">03 · MARKETING MANAGEMENT</div>
             <h2>From understanding the market to managing action.</h2>
             <p>
-              Four connected management instruments form a professional cycle. Each one depends on the decisions and information established before it.
+              The proposed management cycle connects four instruments. Strategy, annual planning and budgeting have documented methods and spreadsheet-based tools; management and control is still in development. Full software integration has not been validated.
             </p>
           </div>
           <div className="en-management-tabs" role="tablist" aria-label="Management instruments">
@@ -395,11 +607,11 @@ export default function StartupEnglish() {
           </div>
           <div className="en-cycle-line">STRATEGY <i>→</i> ANNUAL PLAN <i>→</i> BUDGET <i>→</i> MANAGEMENT &amp; CONTROL <i>→</i> REVIEW</div>
           <div className="en-company-book"><strong>Connected management decisions</strong><p>A strategic choice informs initiatives; initiatives inform annual actions and their resource requirements; actual results can trigger a review of earlier decisions. The proposed data architecture is designed to preserve the identity and grounds of these decisions across the instruments. The demonstration includes limited structured handoffs, checks of saved input snapshots and a manual revision request. The complete integrated management system remains under development.</p></div>
-          <figure className="en-company-book" aria-labelledby="ms-strategy-example-title" style={{margin:"18px 0 0",padding:"clamp(14px, 2.5vw, 24px)",minWidth:0}}>
+          <figure className="en-company-book en-strategy-print" aria-labelledby="ms-strategy-example-title" style={{margin:"18px 0 0",padding:"clamp(14px, 2.5vw, 24px)",minWidth:0}}>
             <div className="eyebrow">STRATEGY CREATION TOOL v1.4.1 · DOCUMENTED METHOD</div>
             <h3 id="ms-strategy-example-title" style={{margin:"8px 0",fontSize:"clamp(19px, 2.2vw, 25px)"}}>From provisional decisions to an agreed strategy</h3>
             <p>Seven working blocks and eight professional checks. This extract shows why preliminary choices are not treated as final decisions.</p>
-            <div style={{display:"grid",gap:8,maxWidth:760,margin:"14px auto",textAlign:"center",fontSize:".92rem"}}>
+            <div className="en-strategy-flow" style={{display:"grid",gap:8,maxWidth:760,margin:"14px auto",textAlign:"center",fontSize:".92rem"}}>
               <div style={{padding:10,border:"1px solid #b6cdbb",background:"#edf4ed",borderRadius:7}}><strong>Business objective · Evidence · Assumptions</strong><div>Candidate choices: segment, value, advantage and growth</div></div>
               <div aria-hidden="true" style={{color:"#286e52"}}>↓</div>
               <div style={{display:"grid",gridTemplateColumns:"repeat(3,minmax(0,1fr))",gap:6}}>{["S-A","S-B","S-C"].map(label=><div key={label} style={{padding:"8px 3px",background:"#edf4ed",border:"1px solid #b6cdbb",borderRadius:6}}><strong>{label}</strong><div>Alternative</div></div>)}</div>
@@ -431,7 +643,7 @@ export default function StartupEnglish() {
         </div>
       </section>
 
-      <section className="startup-section en-evidence-section">
+      <section className="startup-section en-evidence-section" id="research-evidence">
         <div className="wrap">
           <div className="sectionhead">
             <div className="eyebrow">04 · EVIDENCE AND TRACEABILITY</div>
@@ -486,7 +698,7 @@ export default function StartupEnglish() {
             <div><span>LEARNING</span><strong>Results &amp; change</strong><small>Performance, assumptions, revisions</small></div>
           </div>
           <div className="en-company-book">
-            <strong>The Marketing Book of the Company</strong>
+            <strong>Two distinct knowledge resources</strong><div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(220px,100%),1fr))",gap:10,margin:"10px 0"}}><div style={{border:"1px solid #cbd8cd",background:"#fff",padding:12}}><strong>General professional knowledge</strong><p>Marketing Map, MASTER, specialised methods and candidate case-derived knowledge can be developed and validated for reuse across companies.</p></div><div style={{border:"1px solid #cbd8cd",background:"#fff",padding:12}}><strong>Company-specific knowledge</strong><p>Accepted findings, evidence and decisions accumulate in Marketing State and may support subsequent work after relevance, currency and provenance checks.</p></div></div><p>The intended cumulative value is less repeated work and better continuity of decisions; the net savings and quality effects remain to be tested. A customer can stop after any useful standalone result.</p><strong>The Marketing Book of the Company</strong>
             <p>
               A proposed consolidated view of the company's marketing model — a way to understand its current state, decisions, evidence and priorities. It is a product concept under development, not a finished automated feature.
             </p>
@@ -504,13 +716,13 @@ export default function StartupEnglish() {
             </p>
           </div>
           <div className="en-stage-grid">
-            <article><span className="en-stage-mark">01</span><h3>Methodological foundations</h3><p>Marketing Map, MASTER, documented research protocols, strategy, annual planning and budget methodologies and spreadsheet-based instruments. A working web self-assessment prototype covers five business scenarios or a general review of 13 marketing areas, using predefined routes rather than automated evidence verification.</p><b>Developed / documented</b></article>
-            <article><span className="en-stage-mark">02</span><h3>Research and analytical experiments</h3><p>Ten simulated cases tested the methodology. Manually guided research experiments using real company information revealed evidence gaps; these are distinct from the experimental AI runtime tests. An independent industrial B2B marketing expert reviewed research outputs and product concepts; feedback informed improvements.</p><b>Developed / tested experimentally</b></article>
-            <article><span className="en-stage-mark">03</span><h3>AI integration and runtime development</h3><p>An experimental Research Harness runtime connects model calls, agent orchestration, web search and source reading, with persistent research records and validation rules. Offline checks and a partial live company-research run have been completed; the live run stopped at a model-call timeout before final review. The next milestone is a complete, validated workflow connecting research, evidence checks and reusable company knowledge.</p><b>Experimental implementation / integration in progress</b></article>
-            <article><span className="en-stage-mark">04</span><h3>Commercial validation</h3><p>Customer discovery, pilot testing, willingness-to-pay research and refinement of the business model with SMEs.</p><b>Next validation stage</b></article>
+            <article><span className="en-stage-mark">01</span><h3>Methodological foundations</h3><p>Marketing Map, MASTER, documented research protocols, strategy, annual planning and budget methodologies and spreadsheet-based instruments. A working web self-assessment prototype covers five business scenarios or a general review of 13 marketing areas. Its intended role is to help translate an owner's business concern into relevant professional work areas and identify further information needs. The prototype uses predefined routes rather than validated adaptive routing or automated evidence verification.</p><b className="en-stage-status en-status-documented">Developed / documented</b></article>
+            <article><span className="en-stage-mark">02</span><h3>Research and analytical experiments</h3><p>Ten simulated cases tested the methodology. Manually guided research experiments using real company information revealed evidence gaps; these are distinct from the experimental AI runtime tests. A marketing practitioner provided documented feedback on a competitive-analysis reporting concept, including segmentation and comparability of product offers. This was formative professional feedback, not independent validation of the integrated system.</p><b className="en-stage-status en-status-tested">Developed / tested experimentally</b></article>
+            <article><span className="en-stage-mark">03</span><h3>AI integration and runtime development</h3><p>An experimental Research Harness runtime connects model calls, agent orchestration, web search and source reading, with persistent research records and validation rules. Offline checks and a partial live company-research run have been completed; the live run stopped at a model-call timeout before final review. The next milestone is a complete, validated workflow connecting research, evidence checks and reusable company knowledge.</p><b className="en-stage-status en-status-tested">Experimental implementation / integration in progress</b></article>
+            <article><span className="en-stage-mark">04</span><h3>Commercial validation</h3><p>Customer discovery, pilot testing, willingness-to-pay research and refinement of the business model with SMEs.</p><b className="en-stage-status en-status-pending">Next validation stage</b></article>
           </div>
-          <div className="en-company-book"><strong>Research informs the design</strong><p>Manually guided competitive research exposed missed competitors, late discovery of relevant product records, differences between search paths and persistent errors. These observations motivate proposed coverage checks, adaptive search, evidence tracking and independent verification. They are diagnostic findings, not performance benchmarks for an autonomous product.</p></div><div className="en-company-book"><strong>Extending professional knowledge</strong><p>Research into specialised professional routes and case-derived knowledge is in progress. Candidate methods and synthesised decision patterns require academic review, applicability checks and integration testing before they can support professional work.</p></div>
-          <div className="en-company-book"><strong>A bounded technical demonstration</strong><p>In a prepared fictional company model containing 27 records, a rule-based dependency experiment flagged three records for review (including the changed record itself) after a hypothetical evidence change; the other 24 were not flagged in this test. This illustrates selective revision on a fixed example; it does not establish general accuracy, automatic strategy revision or a deployed decision engine. The management handoff demonstration and this dependency experiment are separate implementations; a complete automated revision workflow has not been validated.</p></div>
+          <div className="en-company-book"><strong>Research informs the design</strong><p>Manually guided competitive research exposed missed competitors, late discovery of relevant product records, differences between search paths and persistent errors. These observations motivate proposed coverage checks, adaptive search, evidence tracking and independent verification. They are diagnostic findings, not performance benchmarks for an autonomous product.</p></div><div className="en-company-book"><strong>Extending professional knowledge</strong><p>Research into specialised professional routes and case-derived knowledge is in progress. One strand explores candidate methods, recurring decision situations, alternatives and common errors to support work under MASTER rules. A separate strand, the Professional Benchmark, develops independent tasks and assessment criteria to test professional performance. Candidate methods require academic review, applicability checks and integration testing. Independent evaluation tasks and reference solutions are to be reserved for testing, separate from development materials; comparative performance remains unestablished.</p></div>
+          <div className="en-company-book" id="dependency-evidence"><strong>A bounded technical demonstration</strong><p>In a prepared fictional company model containing 27 records, a rule-based dependency experiment flagged three records for review (including the changed record itself) after a hypothetical evidence change; the other 24 were not flagged in this test. This illustrates selective revision on a fixed example; it does not establish general accuracy, automatic strategy revision or a deployed decision engine. The management handoff demonstration and this dependency experiment are separate implementations; a complete automated revision workflow has not been validated.</p></div>
           <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(180px,100%),1fr))",gap:10,marginTop:12}} aria-label="Illustrative dependency experiment">{["Buyer evidence changes","Advantage hypothesis requires review","Dependent growth decision requires review"].map((label,i)=><div key={label} style={{border:"1px solid #cbd8cd",padding:14,background:"#fff"}}><small>0{i+1}</small><p style={{margin:"5px 0 0"}}><strong>{label}</strong></p></div>)}</div>
           <div className="sectionhead" style={{marginTop:32,marginBottom:16}}><div className="eyebrow">THREE INDEPENDENT SCALES OF USE</div><h2>Start where your business needs help.</h2></div>
           <div className="en-company-model-grid">
@@ -522,7 +734,7 @@ export default function StartupEnglish() {
           <div className="en-company-book en-commercial-model">
             <strong>Product-led commercial model</strong>
             <p>
-              The first commercial hypothesis is a bounded competitive research service for small technical and industrial B2B firms: identify relevant competitors, compare their offers against customer needs, and deliver a source-linked report with findings, limitations and decision implications. Validate this paid result before expanding to connected work and optional ongoing software access. Reusable methods and accumulated company knowledge are intended to support repeat use without assigning a consultant to every company. Pricing, demand, human effort and delivery costs still need validation. There are no paying software customers or confirmed pilots yet.
+              The first commercial hypothesis is a bounded competitive research service for small technical and industrial B2B firms: identify relevant competitors, compare their offers against customer needs, and deliver a source-linked report with findings, limitations and decision implications. Validate this paid result before expanding to connected work and optional ongoing software access. The scaling hypothesis is that reusable professional operations, validated methods and accumulated company knowledge could reduce repeated specialist coordination while preserving required quality. The first service is intended to test whether that advantage survives the full cost of research, AI, software checks and human review. Pricing, demand, human effort and delivery costs still need validation. There are no paying software customers or confirmed pilots yet.
             </p>
           </div>
         </div>
@@ -570,7 +782,7 @@ export default function StartupEnglish() {
               <h2>Help test professional marketing tools against real SME challenges.</h2>
             </div>
             <p>
-              We seek collaboration with SME owners, marketers, researchers and technology partners. The next stage plans customer interviews and 3–5 pilot firms, subject to implementation and recruitment. Compare the same tasks against existing alternatives on accepted result quality, evidence coverage, revision accuracy, human effort and full delivery cost. Commercial validation will measure client acceptance, willingness to pay and repeat use. A separate proposed learning study would compare understanding, ability to explain decision grounds and performance on new tasks with reduced assistance; it must distinguish genuine competence development from reliance on the software.
+              We seek collaboration with SME owners, marketers, researchers and technology partners. The next stage plans customer interviews and 3–5 pilot firms, subject to implementation and recruitment. Compare the same tasks against existing alternatives on accepted result quality, evidence coverage, revision accuracy, human effort and full delivery cost. Commercial validation will measure client acceptance, willingness to pay and repeat use.
             </p>
           </div>
           <div className="en-pilot-grid">
