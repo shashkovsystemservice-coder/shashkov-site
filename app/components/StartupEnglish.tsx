@@ -758,6 +758,12 @@ export default function StartupEnglish() {
               <div>Experience leading multidisciplinary teams, selecting suppliers and managing external delivery quality</div>
               <div>Experience across industrial, technology, consumer and service businesses</div>
             </div>
+            <div style={{marginTop:24,marginBottom:24}}>
+              <h3>My professional philosophy</h3>
+              <p>I believe that the value of professional expertise lies not only in solving problems, but also in enabling others to develop the capacity to solve them independently.</p>
+              <p>Throughout my career, I have sought to transform fragmented activities, knowledge and experience into coherent, understandable and sustainable management systems. A well-designed system should not depend on the permanent presence or authority of its creator. It should make professional knowledge accessible, decision-making transparent and continuous improvement possible.</p>
+              <p>I see technology and methodology as instruments for strengthening human judgement, rather than replacing it. Marketing Studio is a continuation of this philosophy: an attempt to scale not only access to marketing expertise, but also the capacity to think, decide and act professionally.</p>
+            </div>
             <div className="founder-name">Vladimir Shashkov <span>· Founder</span></div>
             <a href="mailto:vladimir.v.shashkov@gmail.com?subject=Marketing%20Studio%20-%20SME%20pilot">Contact the founder →</a>
           </div>
