@@ -97,6 +97,7 @@ export default function StartupEnglish() {
             <div className="new-status"><span className="new-status-dot" aria-hidden="true" />PRE-SEED TECHNOLOGY PROJECT</div>
             <div className="hero-mission">Professional marketing should not be a privilege of large companies.</div>
             <h1>Give a small business access to the work of a professional marketing team.</h1>
+            <p className="en-overview-intro" style={{marginBottom:12}}><strong>Our focus is professional research, evidence-based commercial decisions and marketing management, rather than automating promotion.</strong></p>
             <p className="en-overview-intro">Marketing Studio is developing a B2B software system to help SME owners obtain professional marketing results without having to define the specialist task or method in advance.</p>
             <p className="en-overview-innovation"><strong>Our innovation hypothesis: reorganising professional marketing work.</strong> A software system is designed to determine what work an SME needs, govern its AI-assisted execution through professional methods and evidence checks, and preserve the grounds of results for selective review when information changes. The aim is to reduce the need for prior marketing expertise without simplifying the profession itself.</p>
             <div className="en-overview-actions">
