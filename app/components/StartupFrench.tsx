@@ -135,6 +135,17 @@ export default function StartupFrench() {
                 <p>Les résultats visés vont du diagnostic d’entreprise, de l’étude du marché ou des concurrents et de l’évaluation des alternatives à la stratégie, aux plans annuels, aux budgets et au suivi des performances. Les dirigeants n’ont pas à organiser eux-mêmes le processus professionnel ; ils restent responsables des décisions de l’entreprise.</p><p>Par exemple, une entreprise envisageant un nouveau marché pourrait obtenir une comparaison de concurrents comprenant des constats reliés aux sources, les lacunes des preuves et les implications pour sa décision.</p>
               </div>
             </div>
+            <section className="en-market-scope" id="marketing-scope" aria-labelledby="ms-marketing-scope">
+              <div className="en-context-label">NOTRE VISION DU MARKETING</div>
+              <h2 id="ms-marketing-scope">Le marketing ne se limite pas à la promotion.</h2>
+              <p>Le marketing est un travail professionnel qui consiste à comprendre les marchés et les clients, à définir la valeur qui leur est proposée et à organiser les activités permettant de traduire les décisions commerciales en résultats. Nous distinguons trois domaines de travail interdépendants.</p>
+              <div className="en-company-model-grid en-market-scope-grid">
+                <div className="en-market-scope-focus"><span>01 · CŒUR DE MARKETING STUDIO</span><strong>Études et décisions commerciales</strong><small>Comprendre les marchés, les clients et les concurrents. Évaluer les alternatives, choisir les segments cibles, préciser l’offre, le positionnement et les prix.</small></div>
+                <div className="en-market-scope-focus"><span>02 · CŒUR DE MARKETING STUDIO</span><strong>Pilotage du marketing</strong><small>Relier les choix stratégiques aux plans annuels, aux budgets et aux objectifs ; examiner les résultats et réviser les décisions si nécessaire.</small></div>
+                <div className="en-market-scope-related"><span>03 · DOMAINE CONNEXE</span><strong>Exécution opérationnelle</strong><small>Diffuser des publicités, créer du contenu, gérer les canaux, automatiser le CRM, acquérir et fidéliser les clients.</small></div>
+              </div>
+              <p className="en-evidence-note"><strong>Notre périmètre :</strong> Marketing Studio est développé pour les deux premiers domaines. Les décisions et les plans peuvent orienter le travail opérationnel, mais l’exécution directe des campagnes, le déploiement de CRM et l’acquisition automatisée de clients ne font pas partie du produit actuellement implémenté. La recherche et l’aide à la décision sont partiellement implémentées ; la stratégie, la planification et la budgétisation disposent d’outils documentés, et le contrôle intégré reste en développement.</p>
+            </section>
             <section className="en-company-book" style={{margin:"24px 0"}} aria-labelledby="ms-three-outcomes">
               <div className="eyebrow">TROIS RÉSULTATS COMPLÉMENTAIRES</div>
               <h2 id="ms-three-outcomes">Résoudre un problème. Capitaliser les connaissances. Développer les compétences.</h2>

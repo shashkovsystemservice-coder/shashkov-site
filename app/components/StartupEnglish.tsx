@@ -133,6 +133,17 @@ export default function StartupEnglish() {
                 <p>The intended results range from a company diagnostic, market or competitor research and an evaluation of alternatives to strategy, annual plans, budgets and performance review. Owners need not organise the professional process themselves; they retain responsibility for business decisions.</p><p>For example, a company considering a new market could obtain a competitor comparison with source-linked findings, evidence gaps and implications for its decision.</p>
               </div>
             </div>
+            <section className="en-market-scope" id="marketing-scope" aria-labelledby="ms-marketing-scope">
+              <div className="en-context-label">OUR VIEW OF MARKETING</div>
+              <h2 id="ms-marketing-scope">Marketing is more than promotion.</h2>
+              <p>Marketing is the professional work of understanding markets and customers, defining value for them and organising the activities that turn commercial decisions into results. We distinguish three interconnected areas of that work.</p>
+              <div className="en-company-model-grid en-market-scope-grid">
+                <div className="en-market-scope-focus"><span>01 · MARKETING STUDIO FOCUS</span><strong>Research and commercial decisions</strong><small>Understand markets, customers and competitors. Assess alternatives, choose target segments, clarify offers, positioning and pricing.</small></div>
+                <div className="en-market-scope-focus"><span>02 · MARKETING STUDIO FOCUS</span><strong>Marketing management</strong><small>Connect strategic choices to annual plans, budgets and objectives; review results and revise decisions when necessary.</small></div>
+                <div className="en-market-scope-related"><span>03 · RELATED AREA</span><strong>Operational execution</strong><small>Run advertising, create content, manage channels, automate CRM, acquire and retain customers.</small></div>
+              </div>
+              <p className="en-evidence-note"><strong>Our scope:</strong> Marketing Studio is being developed for the first two areas. These decisions and plans can guide operational work, but direct campaign execution, CRM implementation and automated customer acquisition are not part of the currently implemented product. Research and decision support are partly implemented; strategy, planning and budgeting have documented tools, and integrated control remains in development.</p>
+            </section>
             <section className="en-company-book" style={{margin:"24px 0"}} aria-labelledby="ms-three-outcomes">
               <div className="eyebrow">THREE COMPLEMENTARY OUTCOMES</div>
               <h2 id="ms-three-outcomes">Solve a business problem. Build knowledge. Develop expertise.</h2>
